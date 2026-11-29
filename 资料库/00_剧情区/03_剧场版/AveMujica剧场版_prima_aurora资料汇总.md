@@ -120,11 +120,13 @@
 - **2026-10-16**：日本院线与台湾院线预定同日上映；日本官网已公开从北海道至冲绳的上映馆清单。同日预定发售官方场刊。
 - **2026-10-17**：官方安排新宿 Wald 9 两场舞台挨拶，Ave Mujica 五名主要声优预定全部登台。
 - **2026-10-21**：迷你专辑《神の名を》预定发售。
-- **2027-01**：《It's MyGO!!!!! / Ave Mujica》续篇 TV 动画预定开播。
+- **2026-11-28**：官方哔哩哔哩账号 MyGO_AveMujica 上线本片，限时公开至 2026-12-14 00:00（北京时间）。
+- **2027-01-08（周五）**：续篇 TV 动画《BanG Dream! MyGO!!!!! // Ave Mujica》预定开播，日本电视台 FRIDAY ANIME NIGHT 枠，日本媒体报道为周五 23:30 起（播出时间可能调整）。
+- **2027-05-29（周六）、05-30（周日）**：Ave Mujica 8th LIVE「Discrimen Fati」，Kアリーナ横浜。DAY1 开场 17:00、开演 18:30，DAY2 开场 16:00、开演 17:30（均为预定）；官方称这是 Ave Mujica 迄今规模最大的单独 LIVE。
 
 ### 与 2027 年 TV 动画的关系
 
-官方把本片称为《It's MyGO!!!!! / Ave Mujica》的新作续篇；2027 年 1 月开播的新 TV 动画则位于电影之后。
+官方把本片称为《It's MyGO!!!!! / Ave Mujica》的新作续篇；2027 年 1 月 8 日开播的新 TV 动画则位于电影之后。
 
 ### 日本与海外发行现状
 
@@ -252,6 +254,8 @@ Introduction 以“发誓成为神”制造悬念，祥子角色页则写她要�
 - [日本上映馆清单](https://avemujica-movie.bang-dream.com/theater/)
 - [2026-09-14 第二弹 Movie Ticket](https://avemujica-movie.bang-dream.com/news/post-4)
 - [本 PV](https://www.youtube.com/watch?v=Sr1w-prNbH0)
+- [官方哔哩哔哩账号上线的本片（2026-11-28 起，限时公开至 2026-12-14）](https://www.bilibili.com/video/BV1YbyUzXEWs)
+- [Ave Mujica 8th LIVE「Discrimen Fati」官方活动页](https://bang-dream.com/events/avemujica-8th/)
 - [首映舞台挨拶](https://bang-dream.com/news/2406/)
 - [《A Song Of Romance》官方唱片页](https://bang-dream.com/discographies/4266/)
 - [迷你专辑《神の名を》官方唱片页](https://bang-dream.com/discographies/4238/)
@@ -268,6 +272,8 @@ Introduction 以“发誓成为神”制造悬念，祥子角色页则写她要�
 - [Anime News Network（2026-09-14，本 PV 与插曲）](https://www.animenewsnetwork.com/news/2026-09-14/bang-dream-ave-mujica-film-trailer-previews-new-song/.241772)
 - [Bushiroad / PR TIMES 本 PV 新闻稿（亦明确 2027 TV 是“同作的续篇”）](https://prtimes.jp/main/html/rd/p/000009745.000014827.html)
 - [Tower Records（上映日、PV 与《神の名を》）](https://tower.jp/article/news/2026/08/03/tg008)
+- [Anime Corner（续篇 TV 动画 2027-01-08 播出）](https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-january-8-2027-release-date/)
+- [公募ガイド（续篇 TV 动画的日本电视台播出枠）](https://koubo.jp/article/134740)
 - [4Gamers（木棉花台湾、香港发行公告）](https://www.4gamers.com.tw/news/detail/81032/bang-dream-ave-mujica-prima-aurora-release-in-taiwan)
 - [Comic Natalie（本 PV 与舞台挨拶）](https://natalie.mu/comic/news/689574)
 - [Cinema Sunshine（发行简介标注“会員制のマスカレード〔ルビ：シークレットマスカレード〕”）](https://www.cinemasunshine.co.jp/movies/2470)

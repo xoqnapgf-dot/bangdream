@@ -22,7 +22,8 @@ Ave Mujica 由三角初华、若叶睦、八幡海铃、祐天寺若麦和丰川
 | 2026-10-16 | 电影《BanG Dream! Ave Mujica prima aurora》预定在日本上映 |
 | 2026-10-21 | Mini Album《神の名を》预定发售 |
 | 2026-10-24—25 | Ave Mujica 7th LIVE「Virtus」预定举行 |
-| 2027-01 | 《BanG Dream! It's MyGO!!!!! / Ave Mujica》续篇 TV 动画预定开播 |
+| 2027-01-08 | 续篇 TV 动画《BanG Dream! MyGO!!!!! // Ave Mujica》预定开播（日本电视台 FRIDAY ANIME NIGHT 枠，周五） |
+| 2027-05-29—30 | Ave Mujica 8th LIVE「Discrimen Fati」预定在 Kアリーナ横浜举行 |
 
 ## 成员、舞台名与现实演奏者
 
@@ -145,8 +146,8 @@ Ave Mujica 7th LIVE「Virtus」定于 10 月 24—25 日在京王 Arena TOKYO �
 - **2026-10-21**：Mini Album《神の名を》发售，收录电影插入曲。
 - **2026-10-24—25**：7th LIVE「Virtus」，京王 Arena TOKYO。
 - **2026-12-01、02、04**：预定参加 EVANESCENCE 2026 JAPAN 东京、大阪公演。
-- **2027-01**：MyGO!!!!! / Ave Mujica 续篇 TV 动画开播。
-- **2027 年春**：Ave Mujica 单独 Live 预定举行，日期与会场尚未公开。
+- **2027-01-08**：MyGO!!!!! // Ave Mujica 续篇 TV 动画开播。
+- **2027-05-29—30**：Ave Mujica 8th LIVE「Discrimen Fati」，Kアリーナ横浜。官方称这是 Ave Mujica 迄今规模最大的单独 LIVE，两天公演。
 
 ## 资料来源
 
@@ -168,6 +169,7 @@ Ave Mujica 7th LIVE「Virtus」定于 10 月 24—25 日在京王 Arena TOKYO �
 - BanG Dream! Project，2026-09-24：[《Abracadabra (Cover)》配信信息](https://bang-dream.com/discographies/4277/)
 - BanG Dream! Project，2026：[Mini Album《神の名を》](https://bang-dream.com/discographies/4238/)
 - BanG Dream! Project，2026：[Ave Mujica 7th LIVE「Virtus」](https://bang-dream.com/events/avemujica_7th/)
+- BanG Dream! Project，2026：[Ave Mujica 8th LIVE「Discrimen Fati」](https://bang-dream.com/events/avemujica-8th/)
 - BanG Dream! Project，2026-09-14：[电影舞台问候及 Live Viewing](https://bang-dream.com/news/2406/)
 - BanG Dream! Project，2026-03-01：[续篇 TV 动画于 2027 年 1 月开播](https://anime.bang-dream.com/mygo-avemujica/news/post-1/)
 - OurNotesOfficial，2026-09-11：[Ave Mujica STORY LINK 官方 PV](https://www.bilibili.com/video/BV1V1Yj6pEnR/)
