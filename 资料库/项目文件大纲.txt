@@ -26,6 +26,7 @@ MyGO!!!!! × Ave Mujica 资料库 项目文件大纲
   03_剧场版/
     MyGO剧场版_资料汇总.md
     AveMujica剧场版_prima_aurora资料汇总.md
+    AveMujica剧场版_prima_aurora剧情.md
   04_漫画游戏/
     MyGO_漫画游戏情节汇总.md
     AveMujica漫画游戏情节汇总.md
