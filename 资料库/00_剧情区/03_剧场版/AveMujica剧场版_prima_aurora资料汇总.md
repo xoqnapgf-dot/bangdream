@@ -6,6 +6,8 @@
 
 @[bilibili](BV1xtYC6UEwN "《BanG Dream! Ave Mujica prima aurora》官方主 PV")
 
+正片剧情见《AveMujica剧场版_prima_aurora剧情.md》。
+
 ---
 
 ## 一、基本信息

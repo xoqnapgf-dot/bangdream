@@ -28,6 +28,7 @@ DISPLAY_FILE_ORDER = {
     for rank, path in enumerate((
         "00_剧情区/03_剧场版/MyGO剧场版_资料汇总.md",
         "00_剧情区/03_剧场版/AveMujica剧场版_prima_aurora资料汇总.md",
+        "00_剧情区/03_剧场版/AveMujica剧场版_prima_aurora剧情.md",
         "00_剧情区/04_漫画游戏/MyGO_漫画游戏情节汇总.md",
         "00_剧情区/04_漫画游戏/AveMujica漫画游戏情节汇总.md",
         "00_剧情区/04_漫画游戏/MyGO剧情对白_英文版.md",
