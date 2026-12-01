@@ -21,12 +21,10 @@ MyGO!!!!! × Ave Mujica 资料库 项目文件大纲
     13_唯一能相信的只有自己.txt
   02_AveMujica动画/
     AveMujica_剧情总纲_整合版.md
-    故事情节（睦视角）.txt（已废弃，仅作素材来源）
-    故事情节（祥子视角）.txt（已废弃，仅作素材来源）
   03_剧场版/
     MyGO剧场版_资料汇总.md
-    AveMujica剧场版_prima_aurora资料汇总.md
-    AveMujica剧场版_prima_aurora剧情.md
+    AveMujica剧场版_作品介绍.md
+    AveMujica剧场版_正片剧情.md
   04_漫画游戏/
     MyGO_漫画游戏情节汇总.md
     AveMujica漫画游戏情节汇总.md

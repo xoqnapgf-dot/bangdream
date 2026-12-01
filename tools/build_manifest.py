@@ -27,8 +27,8 @@ DISPLAY_FILE_ORDER = {
     path: rank
     for rank, path in enumerate((
         "00_剧情区/03_剧场版/MyGO剧场版_资料汇总.md",
-        "00_剧情区/03_剧场版/AveMujica剧场版_prima_aurora资料汇总.md",
-        "00_剧情区/03_剧场版/AveMujica剧场版_prima_aurora剧情.md",
+        "00_剧情区/03_剧场版/AveMujica剧场版_作品介绍.md",
+        "00_剧情区/03_剧场版/AveMujica剧场版_正片剧情.md",
         "00_剧情区/04_漫画游戏/MyGO_漫画游戏情节汇总.md",
         "00_剧情区/04_漫画游戏/AveMujica漫画游戏情节汇总.md",
         "00_剧情区/04_漫画游戏/MyGO剧情对白_英文版.md",
@@ -92,9 +92,6 @@ def natural_key(name: str):
 # 排在所在目录最后的文件（顺序即这里的先后）。
 DISPLAY_LAST = (
     "00_剧情区/02_AveMujica动画/AveMujica_剧情总纲_整合版.md",
-    # 两份视角稿已标为旧版，放到最后。
-    "00_剧情区/02_AveMujica动画/故事情节（睦视角）.txt",
-    "00_剧情区/02_AveMujica动画/故事情节（祥子视角）.txt",
 )
 
 
