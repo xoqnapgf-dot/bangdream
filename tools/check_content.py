@@ -31,8 +31,8 @@ def main() -> None:
     tree = manifest["tree"]
     assert_order(tree, "00_剧情区/03_剧场版", [
         "MyGO剧场版_资料汇总.md",
-        "AveMujica剧场版_prima_aurora资料汇总.md",
-        "AveMujica剧场版_prima_aurora剧情.md",
+        "AveMujica剧场版_作品介绍.md",
+        "AveMujica剧场版_正片剧情.md",
     ])
     assert_order(tree, "00_剧情区/04_漫画游戏", [
         "MyGO_漫画游戏情节汇总.md",

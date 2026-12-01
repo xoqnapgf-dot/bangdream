@@ -1,12 +1,12 @@
-# 电影《BanG Dream! Ave Mujica prima aurora》资料汇总
+# 电影《BanG Dream! Ave Mujica prima aurora》作品介绍
 
-电影将于 2026-10-16 在日本上映，故事发生在 Ave Mujica 再次出道半年后的春天。
+电影于 2026-10-16 在日本上映，片长 56 分钟，故事发生在 Ave Mujica 再次出道半年后的春天。2027 年 1 月开播的续篇 TV 动画接在本片之后。
 
 ![《BanG Dream! Ave Mujica prima aurora》官方主视觉图](https://avemujica-movie.bang-dream.com/wordpress/wp-content/themes/avemujica-movie/assets/webp/common/index/img_kv_02.webp)
 
 @[bilibili](BV1xtYC6UEwN "《BanG Dream! Ave Mujica prima aurora》官方主 PV")
 
-正片剧情见《AveMujica剧场版_prima_aurora剧情.md》。
+本文只收作品资料、发行信息与讨论，正片情节见《AveMujica剧场版_正片剧情.md》。
 
 ---
 
@@ -16,8 +16,11 @@
 | --- | --- |
 | 完整片名 | 映画「BanG Dream! Ave Mujica prima aurora」 |
 | 作品性质 | 《BanG Dream! It's MyGO!!!!! / Ave Mujica》的新作续篇电影 |
-| 日本上映 | 2026-10-16（周五）；日本全国上映馆名单已公开 |
-| 海外院线 | 台湾确定与日本同日上映；香港已宣布上映，日期待定 |
+| 日本上映 | 2026-10-16（周五） |
+| 片长 | 56 分钟 |
+| 海外院线 | 台湾 2026-10-16 与日本同日上映；香港 2026-10-22 上映（均由木棉花代理） |
+| 网络公开 | 2026-11-28 起在官方哔哩哔哩账号限时公开，至 2026-12-14 00:00（北京时间） |
+| Blu-ray | 2026-12-23 发售 |
 | 故事时间 | Ave Mujica 再次出道超过半年后的春天 |
 | 乐队状态 | 人气进一步上升，五名成员各自的活动也步入正轨 |
 | 核心舞台 | 祥子提出的会员制 masquerade；公开发行资料标注读作 Secret Masquerade（シークレットマスカレード） |
@@ -26,8 +29,8 @@
 | 脚本 | 后藤绿、和场明子 |
 | 动画制作 | ニチカライン（Nichicaline；SANZIGEN 的工作室品牌） |
 | 日本发行 | Bushiroad Move |
-| 已公开插曲 | 《A Song Of Romance》 |
-| 插曲专辑 | 迷你专辑《神の名を》，2026-10-21 发售，预告收录 4 首新曲 |
+| 插曲 | 《神の名を》《A Song Of Romance Pt.2》《BADDY BADDY》《A Song Of Romance》，按片中演唱顺序 |
+| 插曲专辑 | 迷你专辑《神の名を》，2026-10-21 发售，收录以上 4 首 |
 
 ### 动画制作署名
 
@@ -119,10 +122,15 @@
 - **2026-07-30**：公布 2026-10-16 的具体上映日、最新 PV 与 key visual；同日公开首轮预售相关信息，并宣布收录电影插曲的迷你专辑《神の名を》。
 - **2026-08-13**：更新上映影院、预售票与附商品预售票信息。
 - **2026-09-14 至 09-15**：本 PV 公开；PV 使用插曲《A Song Of Romance》。歌曲于 9 月 14 日 18:00（JST）起全球配信，部分服务自次日起陆续上线；第二弹 Movie Ticket 与首映舞台挨拶信息同时进入宣传期。第二弹 Movie Ticket 于 9 月 19 日起在日本上映馆及网络销售，票价 1,700 日元。
-- **2026-10-16**：日本院线与台湾院线预定同日上映；日本官网已公开从北海道至冲绳的上映馆清单。同日预定发售官方场刊。
-- **2026-10-17**：官方安排新宿 Wald 9 两场舞台挨拶，Ave Mujica 五名主要声优预定全部登台。
-- **2026-10-21**：迷你专辑《神の名を》预定发售。
+- **2026-10-16**：日本与台湾同日上映，官方场刊同日发售。日本影院同时上映「Ave Mujica マナー講座劇場」（观影礼仪短片）。第 1 周入场者特典为信泽收绘制的色纸风卡片（全 5 种，10-16 至 10-22）；前 5 周另发放可在「Our Notes」使用的序列码。
+- **2026-10-17**：新宿 Wald 9 舞台挨拶，Ave Mujica 五名主要声优登台，并有 Live Viewing。之后舞台挨拶在全国共 4 地举行，包括 11-02 的熊本场。
+- **2026-10-21**：迷你专辑《神の名を》发售，Oricon 专辑榜最高第 9 位。
+- **2026-10-22**：香港上映。木棉花的香港场次在正片后附约 28 分钟的声优访谈，全长 82 分钟。
+- **2026-10-23 至 10-29**：第 2 周入场者特典，From Tokyo 绘制的插画卡（全 3 种，随机发放）。
+- **2026-10-30 至 11-05**：第 3 周入场者特典，特制 SD 角色贴纸。
+- **2026-11-03**：木棉花公布台湾票房突破 940 万新台币。
 - **2026-11-28**：官方哔哩哔哩账号 MyGO_AveMujica 上线本片，限时公开至 2026-12-14 00:00（北京时间）。
+- **2026-12-23**：Blu-ray 发售（见下文「Blu-ray」）。
 - **2027-01-08（周五）**：续篇 TV 动画《BanG Dream! MyGO!!!!! // Ave Mujica》预定开播，日本电视台 FRIDAY ANIME NIGHT 枠，日本媒体报道为周五 23:30 起（播出时间可能调整）。
 - **2027-05-29（周六）、05-30（周日）**：Ave Mujica 8th LIVE「Discrimen Fati」，Kアリーナ横浜。DAY1 开场 17:00、开演 18:30，DAY2 开场 16:00、开演 17:30（均为预定）；官方称这是 Ave Mujica 迄今规模最大的单独 LIVE。
 
@@ -130,11 +138,12 @@
 
 官方把本片称为《It's MyGO!!!!! / Ave Mujica》的新作续篇；2027 年 1 月 8 日开播的新 TV 动画则位于电影之后。
 
-### 日本与海外发行现状
+### 日本与海外发行
 
-- **日本**：电影官网已公开从北海道至冲绳的上映馆列表。
-- **台湾**：代理方木棉花已确认 **2026-10-16 与日本同步上映**，并发布繁体中文宣传 PV。
-- **香港**：木棉花已宣布本片将在香港上映，具体日期与影院表待公布。
+- **日本**：2026-10-16 上映，发行 Bushiroad Move。截至 2026-12 初，Filmarks 上仍有少数影院在映。
+- **台湾**：木棉花代理，2026-10-16 与日本同步上映。截至 11-03，票房突破 940 万新台币。
+- **香港**：木棉花代理，2026-10-22 上映，场次附约 28 分钟声优访谈，现已下映。
+- **中国大陆**：未在院线上映，2026-11-28 起在官方哔哩哔哩账号限时公开。
 
 ---
 
@@ -142,7 +151,7 @@
 
 ### 5.1 《A Song Of Romance》
 
-- 电影插曲，也是 2026-09-14 公开的本 PV 使用曲。
+- 电影插曲，片中第四首、也是最后一首演唱的歌，也是 2026-09-14 公开的本 PV 使用曲。
 - 2026-09-14 18:00（JST）起全球配信，部分平台 9 月 15 日起陆续上线。
 - 作词：Diggy-MO'
 - 作曲：Diggy-MO'、ÐIK
@@ -152,7 +161,8 @@
 
 - 发售日：2026-10-21。
 - 版本与定价：5,000 张限定特装版 18,700 日元（BRMM-11071）、附 Blu-ray 限定版 8,800 日元（BRMM-11072）、通常版 2,200 日元（BRMM-11073）。
-- CD 预定收录 4 首曲目，第 4 轨为《A Song Of Romance》。
+- CD 收录 4 首：《神の名を》《A Song Of Romance Pt.2》《BADDY BADDY》《A Song Of Romance》，曲序与片中演唱顺序一致。
+- Oricon 专辑榜最高第 9 位，上榜 3 周。
 - 两种附 Blu-ray 版本收录 Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- 影像；5,000 张限定版另收录 DAY1，并附五人亚克力立牌套装。
 
 @[gallery]
@@ -163,6 +173,14 @@
 ### 5.3 官方场刊
 
 电影场刊由 Bushiroad Works 制作发行，**2026-10-16 发售，定价 1,430 日元，A4 尺寸、32 页**。内容包括成员介绍、故事介绍及 cast & staff interviews。
+
+### 5.4 Blu-ray
+
+- 发售日：2026-12-23（周三）。
+- 定价 11,000 日元（含税），品番 BRMM-11117，Blu-ray + CD。
+- 影像收录正片，以及「Ave Mujica マナー講座劇場」、特别舞台挨拶、声优谈话节目（Blu-ray ver.）。
+- 附原声 CD。
+- 字幕：无障碍日语、英语、韩语、繁体中文、简体中文。
 
 ---
 
@@ -203,13 +221,13 @@
 
 拉丁语 *aurora* 可指“黎明”，*prima* 是与阴性名词配合的“最初/第一”，所以片名可理解为“最初的黎明”或“第一道曙光”。电影设定在再出道半年后的春天，这个名字带有重新开始的意味，也与 Ave Mujica 一贯的暗色舞台形成反差。
 
-### 7.2 会员制假面舞会
+### 7.2 秘密假面舞会
 
-Ave Mujica 的面具原本用于分隔舞台身份与私人身份，电影又给观看者设置了“会员制”门槛。这样一来，谁能进入舞会、谁制定规则，就成了比“是否继续戴面具”更直接的问题。五人此时也各有偶像、演员、视频投稿、幕后运营和创作工作，乐队承诺与个人事业之间是否冲突，可能会成为故事压力。
+上映前，Introduction 只写祥子提出了一场「会员制假面舞会」。正片里，祥子在例会上提出 Ave Mujica 今后不再出演音乐和资讯节目，改办会员制的封闭式演唱会，并让成员靠个人活动吸引新会员。海铃随后提议以「命运和执念」为主题。片尾祥子宣布乐队将从 Win-Wing Production 独立。秘密假面舞会本身没有在片中上演。
 
 ### 7.3 “神”与责任
 
-Introduction 以“发誓成为神”制造悬念，祥子角色页则写她要“履行作为 Ave Mujica 之神的责任”。两处文字放在一起看，“神”既可能代表舞台和乐队的主导权，也包含承担成员与演出后果的责任。电影的悬念正落在她会如何行动、又将付出什么代价。
+祥子角色页写她要「履行作为 Ave Mujica 之神的责任」。正片里，她得知祖父丰川定治即将辞去会长职务，乐队失去后盾，于是对初华说「现在的 Mujica，就是在大人们利益的惊涛骇浪中随波逐流的方舟」，决定带乐队从事务所独立。片名中的「最初的黎明」，可以对应这次重新出发。
 
 ---
 
@@ -228,12 +246,15 @@ Introduction 以“发誓成为神”制造悬念，祥子角色页则写她要�
 
 ---
 
-## 九、上映前的讨论焦点
+## 九、上映后的评价与讨论
 
-- **观看资格与真实身份**：观看者为何需要资格，以及已经公开身份的 Ave Mujica 为什么再次强调“假面”。
-- **个人事业与乐队承诺**：五人的个人活动都已步入正轨，档期、公众形象与乐队主导权可能形成新的矛盾。
-- **“余生”与“神”**：宣传引句要求成员交出余生，祥子角色页又强调“神”的责任，形成契约、控制与保护之间的张力。
-- **电影与 2027 TV 的衔接**：电影位于 2027 年续篇 TV 动画之前，两部作品会如何衔接也是关注焦点。
+以下是观众评价和社区讨论，不是官方说法。
+
+- **评分**：截至 2026-12-02，Filmarks 平均 3.6 分，380 条评价。
+- **演出部分评价最高**：前半段的四首歌和舞台剧被普遍称赞，有观众说现场感强到想跟着鼓掌，《BADDY BADDY》的表演尤其常被提到。
+- **剧情偏短，像续篇序章**：不少评价认为去掉演出后剧情只有半小时左右，后半段节奏仓促，更像 2027 年 TV 动画的「第 0 话」。也有观众认为舞台剧部分有助于理解 Ave Mujica 的世界观。
+- **结尾的悬念**：丰川家祖父失势、事务所易主、乐队宣布独立，几名成员各自的去留（若麦和睦被劝留下、海铃被天美挖角）成为讨论重点。
+- **人物变化**：有观众注意到初华比 TV 动画时安定得多，和祥子的关系也缓和了。她为帮祥子退出 sumimi 的选择被广泛讨论。
 
 ---
 
@@ -256,6 +277,11 @@ Introduction 以“发誓成为神”制造悬念，祥子角色页则写她要�
 - [日本上映馆清单](https://avemujica-movie.bang-dream.com/theater/)
 - [2026-09-14 第二弹 Movie Ticket](https://avemujica-movie.bang-dream.com/news/post-4)
 - [本 PV](https://www.youtube.com/watch?v=Sr1w-prNbH0)
+- [映画「BanG Dream! Ave Mujica prima aurora」Blu-ray 官方唱片页](https://bang-dream.com/discographies/4287/)
+- [第 3 周入场者特典公告](https://avemujica-movie.bang-dream.com/news/post-14)
+- [第 2 周入场者特典公告](https://avemujica-movie.bang-dream.com/news/post-10)
+- [第 1 周入场者特典与礼仪短片公告（PR TIMES）](https://prtimes.jp/main/html/rd/p/000009787.000014827.html)
+- [木棉花香港上映公告](https://www.e-muse.com.hk/hk/news/bang-dream_movies_00396)
 - [官方哔哩哔哩账号上线的本片（2026-11-28 起，限时公开至 2026-12-14）](https://www.bilibili.com/video/BV1YbyUzXEWs)
 - [Ave Mujica 8th LIVE「Discrimen Fati」官方活动页](https://bang-dream.com/events/avemujica-8th/)
 - [首映舞台挨拶](https://bang-dream.com/news/2406/)
@@ -283,4 +309,11 @@ Introduction 以“发誓成为神”制造悬念，祥子角色页则写她要�
 - [Reddit r/anime key visual / synopsis 讨论（英语社区样本）](https://www.reddit.com/r/anime/comments/1vatp5t/bang_dream_ave_mujica_prima_aurora_key_visual/)
 - [《A Song Of Romance》日语歌词解读样本](https://pvmv.uta5.com/entry/2026/09/15/003613)
 - [MultiAnime（西语媒体对 Romance 与暗色舞台反差的解读样本）](https://multianime.com.mx/2026/09/14/ave-mujica-prima-aurora-revela-trailer-oficial-con-la-nueva-cancion-a-song-of-romance-antes-de-su-estreno-anime-avemujica-bangdream-cine/)
+- [Filmarks 评分与评价](https://filmarks.com/movies/126789)
+- [HMV Blu-ray 发售资讯](https://www.hmv.co.jp/news/article/261022108/)
+- [Oricon Ave Mujica 资料页（《神の名を》排名）](https://www.oricon.co.jp/prof/911969/)
+- [巴哈姆特：木棉花台湾票房公告（截至 2026-11-03）](https://forum.gamer.com.tw/C.php?bsn=47099&snA=6624)
+- [Enjoy Movie Blog（香港上映与 28 分钟声优访谈）](https://blog.enjoymovie.net/bang-dream-ave-mujica-prima-aurora-hk-release/)
+- [note：上映后观感样本（得能大辅）](https://note.com/tokunohdaisuke_/n/na16c98f58574)
+- [vocus：上映后观感样本（繁中）](https://vocus.cc/article/6adb8212fd897800016c50f5)
 - [*aurora* 词源参考](https://www.etymonline.com/word/aurora)
