@@ -75,8 +75,11 @@ def summarize(text: str, limit: int = 90) -> str:
         line = raw.strip()
         if not line:
             continue
-        if line.startswith(("#", ">", "|", "-", "*", "`", "=")):
+        # 图片行、@[...] 指令、分隔线和只写读音的行不是摘要。
+        if line.startswith(("#", ">", "|", "-", "*", "`", "=", "![", "@[", "→", "日文读音：")):
             continue
+        # 链接只留文字，去掉地址。
+        line = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", line)
         line = re.sub(r"[*`_\[\]]", "", line)
         if len(line) >= 12:
             return line[:limit]
