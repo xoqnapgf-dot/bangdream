@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css" media="print" onload="this.media='all'" onerror="this.onerror=null;this.href='https://fastly.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css'">
 <!-- 暗色主题的西文标题字体：Eagle Lake（OFL 开源，仅拉丁字符，约 20KB）。异步加载，失败时退回衬线体 -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/eagle-lake@5.2.5/latin-400.css" media="print" onload="this.media='all'" onerror="this.onerror=null;this.href='https://fastly.jsdelivr.net/npm/@fontsource/eagle-lake@5.2.5/latin-400.css'">
-<link rel="stylesheet" href="assets/style.css?v=20261202033349">
+<link rel="stylesheet" href="assets/style.css?v=20261204053638">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎸</text></svg>">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -53,7 +53,7 @@
   <aside class="sidebar" id="sidebar">
     <div class="search-wrap">
       <svg class="search-ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input type="search" id="search" placeholder="搜索文件…" autocomplete="off" spellcheck="false">
+      <input type="search" id="search" placeholder="搜索文件名或标题…" autocomplete="off" spellcheck="false">
       <button class="clear-btn" id="clearBtn" aria-label="清除" hidden>&times;</button>
     </div>
 
@@ -118,6 +118,19 @@
     </footer>
   </section>
 
+  <!-- ───────── 本文大纲：右栏隐藏的窄屏上，由右下角「大纲」打开 ───────── -->
+  <div class="tp-scrim" id="outlineScrim"></div>
+  <section class="type-sheet outline-sheet" id="outlineSheet" role="dialog" aria-labelledby="osTitle" aria-hidden="true">
+    <div class="tp-grip" aria-hidden="true"></div>
+    <header class="tp-head">
+      <h2 id="osTitle">本文大纲</h2>
+      <button class="tp-close" id="outlineClose" type="button" aria-label="关闭">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <nav class="os-list" id="outlineList" aria-label="本文大纲"></nav>
+  </section>
+
   <!-- ───────── 主区：内容 ───────── -->
   <main class="main" id="main">
     <div class="crumb" id="crumb"></div>
@@ -132,12 +145,19 @@
 <!-- 右下角按需返回：正文有本页跳转或跨文件跳转时才出现，窄屏（右侧大纲隐藏时）可见 -->
 <div class="fab-stack" id="fabStack">
   <button class="fab back-fab" id="backFab" type="button" aria-label="返回上一页" title="返回上一页" hidden>上一页</button>
+  <button class="fab outline-fab" id="outlineFab" type="button" aria-label="本文大纲" aria-haspopup="dialog" aria-expanded="false" aria-controls="outlineSheet" title="本文大纲" hidden>大纲</button>
   <button class="fab contents-fab" id="contentsFab" type="button" aria-label="返回本文目录" title="返回本文目录" hidden>目录</button>
 </div>
 
-<!-- 直接加载离线数据，兼容 file://、content:// 及浏览器的本地文件查看模式。 -->
-<script src="assets/offline-data.js?v=20261202033349"></script>
-<script src="assets/app.js?v=20261202033349"></script>
+<!-- 本地直接打开（file://、content:// 等）没有网络可取文件，必须同步读入离线包；
+     联网访问时不再先下载约 5 MB 的全库包：目录清单和文章按需读取，
+     离线包只在断网时由 app.js 补载（Service Worker 已预缓存）。 -->
+<script>
+if (!/^https?:$/.test(location.protocol)) {
+  document.write('<script src="assets/offline-data.js?v=20261204053638"><\/script>');
+}
+</script>
+<script src="assets/app.js?v=20261204053638"></script>
 <script>
 /* 添加到主屏幕后的离线缓存；file:// 等本地打开方式不支持，会自动跳过。 */
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {

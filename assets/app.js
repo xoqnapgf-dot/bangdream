@@ -75,6 +75,29 @@
 
   /* ─────────── 工具 ─────────── */
 
+  /* 离线包（全库文本，约 5 MB）只在需要时补载：本地打开由 index.html 同步读入，
+     联网时不预先下载，断网才从 Service Worker 的缓存里取。 */
+  var SELF_VERSION = (function () {
+    var src = document.currentScript && document.currentScript.src || '';
+    var m = /[?&]v=([^&]+)/.exec(src);
+    return m ? m[1] : '';
+  })();
+  var offlineLoading = null;
+  function loadOfflinePack() {
+    if (window.__BD_OFFLINE_DATA__) return Promise.resolve(window.__BD_OFFLINE_DATA__);
+    if (offlineLoading) return offlineLoading;
+    offlineLoading = new Promise(function (resolve, reject) {
+      var el = document.createElement('script');
+      el.src = 'assets/offline-data.js' + (SELF_VERSION ? '?v=' + SELF_VERSION : '');
+      el.onload = function () {
+        window.__BD_OFFLINE_DATA__ ? resolve(window.__BD_OFFLINE_DATA__) : reject(new Error('离线包为空'));
+      };
+      el.onerror = function () { offlineLoading = null; reject(new Error('离线包不可用')); };
+      document.head.appendChild(el);
+    });
+    return offlineLoading;
+  }
+
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -96,7 +119,7 @@
   }
 
   function displayDirName(name) {
-    return name.replace(/^\d+_/, '').replace(/^次要角色_/, '');
+    return name.replace(/^\d+_/, '').replace(/^次要角色_/, '').replace(/^AveMujica/, 'Ave Mujica ');
   }
 
   /* MyGO 动画剧本用文件名前缀表示集数；展示时明确写成“第 X 集”，
@@ -105,7 +128,7 @@
     var name = typeof file === 'string' ? file : file.name;
     var path = typeof file === 'string' ? '' : (file.path || '');
     var m = /^00_剧情区\/01_MyGO动画\/(\d{2})_(.+)\.(md|txt)$/i.exec(path);
-    if (m) return '第' + m[1] + '集 · ' + m[2];
+    if (m) return '第 ' + parseInt(m[1], 10) + ' 集 · ' + m[2];
     return prettyName(name);
   }
 
@@ -188,7 +211,8 @@
       '<img src="$2" alt="$1" loading="lazy" referrerpolicy="no-referrer">');
     s = s.replace(/\[([^\]]+)\]\(([^)\s]+)[^)]*\)/g, function (_, t, h) {
       var ext = /^(https?:)?\/\//.test(h) ? ' target="_blank" rel="noopener"' : '';
-      return '<a href="' + esc(h) + '"' + ext + '>' + t + '</a>';
+      // h 来自已经 esc 过的整串，这里不能再转义一次，否则 ' 和 & 会变成字面量实体
+      return '<a href="' + h + '"' + ext + '>' + t + '</a>';
     });
     s = s.replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>');
     s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
@@ -382,13 +406,17 @@
         while (i < lines.length && /\|/.test(lines[i]) && lines[i].trim()) {
           body.push(splitRow(lines[i])); i++;
         }
-        var t = '<table><thead><tr>';
+        /* 五列及以上的宽表：窄屏改成「栏目名：内容」的卡片行，不用在表内横向拖动。 */
+        var wide = head.length >= 5;
+        var t = '<table' + (wide ? ' class="stack-sm"' : '') + '><thead><tr>';
         head.forEach(function (c, k) { t += '<th' + (align[k] || '') + '>' + inline(c) + '</th>'; });
         t += '</tr></thead><tbody>';
         body.forEach(function (r) {
           t += '<tr>';
           for (var k = 0; k < head.length; k++) {
-            t += '<td' + (align[k] || '') + '>' + inline(r[k] || '') + '</td>';
+            t += '<td' + (align[k] || '') +
+              (wide ? ' data-label="' + esc(head[k].replace(/[*`_]/g, '')) + '"' : '') +
+              '>' + inline(r[k] || '') + '</td>';
           }
           t += '</tr>';
         });
@@ -729,16 +757,12 @@
       img.addEventListener('error', function () {
         if (img.dataset.failed) return;
         img.dataset.failed = '1';
-        var a = document.createElement('a');
+        // 原地址已经失败，再给一个指向它的链接只会得到同一个错误；只留一行说明。
+        var a = document.createElement('span');
         a.className = 'media-fallback';
-        a.href = img.src;
-        a.target = '_blank';
-        a.rel = 'noopener';
         // 带上图注，图挂了也知道这里本来是什么
         var label = (img.getAttribute('alt') || '').trim();
-        a.textContent = label
-          ? label + '（图片未能载入，点击打开原图）'
-          : '配图暂时无法载入，点击打开原图';
+        a.textContent = label ? label + '（图片暂不可用）' : '配图暂不可用';
         img.replaceWith(a);
       });
     });
@@ -768,9 +792,11 @@
     wrap.className = 'node';
     wrap.dataset.path = node.path;
 
-    var row = document.createElement('div');
+    /* 文件行是真正的链接（可聚焦、Enter 打开、可在新标签页打开）；目录行是可操作的按钮。 */
+    var row = document.createElement(node.type === 'dir' ? 'div' : 'a');
     row.className = 'row ' + (node.type === 'dir' ? 'dir' : 'file');
     row.dataset.path = node.path;
+    if (node.type === 'file') row.href = '#/' + encPath(node.path);
 
     if (node.type === 'dir') {
       var n = countFiles(node);
@@ -790,10 +816,18 @@
       var kids = document.createElement('div');
       kids.className = 'children';
       orderedChildren(node.children).forEach(function (c) { kids.appendChild(nodeEl(c, depth + 1)); });
-      row.addEventListener('click', function (e) {
+      row.setAttribute('role', 'button');
+      row.tabIndex = 0;
+      row.setAttribute('aria-expanded', 'false');
+      function toggleDir(e) {
         e.stopPropagation();
         wrap.classList.toggle('open');
+        row.setAttribute('aria-expanded', wrap.classList.contains('open') ? 'true' : 'false');
         go(node.path);
+      }
+      row.addEventListener('click', toggleDir);
+      row.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleDir(e); }
       });
       wrap.appendChild(row);
       wrap.appendChild(kids);
@@ -804,7 +838,6 @@
       row.title = node.title || node.name;
       row.addEventListener('click', function (e) {
         e.stopPropagation();
-        go(node.path);
         if (window.matchMedia('(max-width:860px)').matches) closeNav();
       });
       wrap.appendChild(row);
@@ -832,7 +865,11 @@
     row.classList.add('active');
     var p = row.closest('.node');
     while (p) {
-      if (p.classList.contains('node')) p.classList.add('open');
+      if (p.classList.contains('node')) {
+        p.classList.add('open');
+        var pr = p.querySelector(':scope > .row.dir');
+        if (pr) pr.setAttribute('aria-expanded', 'true');
+      }
       p = p.parentElement ? p.parentElement.closest('.node') : null;
     }
     var box = $('tree'), r = row.getBoundingClientRect(), b = box.getBoundingClientRect();
@@ -843,6 +880,8 @@
 
   /* ─────────── 搜索 ─────────── */
 
+  var SEARCH_ALIAS = { '长崎爽世': '长崎素世', '爽世': '素世' };
+
   function runSearch(q) {
     q = q.trim().toLowerCase();
     var tree = $('tree');
@@ -850,20 +889,27 @@
 
     if (!q) { buildTree(); highlightTree(state.current); return; }
 
+    var qs = [q];
+    // 译名别名：说话人映射里已有的「爽世」写法，也要能搜到「素世」
+    Object.keys(SEARCH_ALIAS).forEach(function (a) {
+      if (q.indexOf(a) >= 0) qs.push(q.split(a).join(SEARCH_ALIAS[a]));
+    });
     var hits = state.index.filter(function (f) {
-      return (f.name + ' ' + f.path + ' ' + (f.title || '')).toLowerCase().indexOf(q) >= 0;
+      var hay = (f.name + ' ' + f.path + ' ' + (f.title || '')).toLowerCase();
+      return qs.some(function (x) { return hay.indexOf(x) >= 0; });
     });
 
     tree.innerHTML = '';
     if (!hits.length) {
-      tree.innerHTML = '<div class="empty">没有匹配「' + esc(q) + '」的文件</div>';
+      tree.innerHTML = '<div class="empty">没有匹配「' + esc(q) + '」的文件名或标题。搜索只查文件名与标题，不查正文。</div>';
       return;
     }
 
     hits.slice(0, 120).forEach(function (f) {
-      var row = document.createElement('div');
+      var row = document.createElement('a');
       row.className = 'row file';
       row.dataset.path = f.path;
+      row.href = '#/' + encPath(f.path);
       var nm = displayName(f);
       var k = nm.toLowerCase().indexOf(q);
       var label = k >= 0
@@ -874,7 +920,6 @@
         '<span class="label">' + label + '</span>';
       row.title = f.path;
       row.addEventListener('click', function () {
-        go(f.path);
         if (window.matchMedia('(max-width:860px)').matches) closeNav();
       });
       tree.appendChild(row);
@@ -1046,7 +1091,7 @@
         resolveHeadingLinks(box);
       } else {
         var epMeta = (state.episodeMeta || {})[node.path];
-        var plainTitle = displayName(node).replace(/^第\d+集\s*·\s*/, '');
+        var plainTitle = displayName(node).replace(/^第\s*\d+\s*集\s*·\s*/, '');
         if (epMeta) {
           var prose = epMeta.layout === 'prose';
           box.className = 'content script-view' + (prose ? ' prose-view' : '');
@@ -1092,6 +1137,14 @@
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.text();
       })
+      .catch(function (err) {
+        // 断网时从离线包取这一篇
+        return loadOfflinePack().then(function (d) {
+          var c = d.content && d.content[node.path];
+          if (typeof c !== 'string') throw err;
+          return c;
+        }, function () { throw err; });
+      })
       .then(function (t) {
         state.cache[node.path] = t;
         if (state.current === node.path) paint(t);
@@ -1110,7 +1163,9 @@
   function buildToc(box) {
     var hs = box.querySelectorAll('h2, h3, h4');
     var toc = $('toc');
-    if (hs.length < 2) { toc.innerHTML = ''; tocLinks = []; return; }
+    closeOutline();
+    $('outlineFab').hidden = true;
+    if (hs.length < 2) { toc.innerHTML = ''; tocLinks = []; $('outlineList').innerHTML = ''; return; }
 
     var html = '<div class="toc-h">本文大纲</div>';
     tocHeads = [];
@@ -1132,7 +1187,43 @@
         if (t) scrollToHead(t);
       });
     });
+    /* 右栏在 1180px 以下被隐藏：同一份大纲另给一个浮动入口，点开是底部抽屉。 */
+    $('outlineList').innerHTML = html.replace('<div class="toc-h">本文大纲</div>', '');
+    $('outlineList').querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var t = tocHeads[+a.dataset.i];
+        closeOutline();
+        if (t) scrollToHead(t);
+      });
+    });
+    $('outlineFab').hidden = false;
     spy();
+  }
+
+  var outlineOpener = null;
+  function isOutlineOpen() { return $('outlineSheet').classList.contains('open'); }
+  function closeOutline() {
+    var sheet = $('outlineSheet');
+    if (!sheet || !sheet.classList.contains('open')) return;
+    sheet.classList.remove('open');
+    sheet.setAttribute('aria-hidden', 'true');
+    $('outlineScrim').classList.remove('show');
+    $('outlineFab').setAttribute('aria-expanded', 'false');
+    if (outlineOpener) outlineOpener.focus();
+  }
+  function openOutline() {
+    var sheet = $('outlineSheet');
+    outlineOpener = $('outlineFab');
+    var cur = tocLinks.findIndex(function (a) { return a.classList.contains('on'); });
+    $('outlineList').querySelectorAll('a').forEach(function (a, k) { a.classList.toggle('on', k === cur); });
+    sheet.classList.add('open');
+    sheet.setAttribute('aria-hidden', 'false');
+    $('outlineScrim').classList.add('show');
+    $('outlineFab').setAttribute('aria-expanded', 'true');
+    var on = $('outlineList').querySelector('a.on');
+    if (on) on.scrollIntoView({ block: 'center' });
+    $('outlineClose').focus();
   }
 
   // 跳到某个位置：上方的懒加载图片会在跳转后才撑开，iOS Safari 没有滚动锚定，
@@ -1161,8 +1252,12 @@
     })();
   }
 
+  /* 落点按粘顶路径栏的实际下缘算：路径栏换行变高、字号放大后标题也不会被盖住。 */
   function scrollToHead(t) {
-    keepScroll(function () { return t.offsetTop - 52; });
+    keepScroll(function () {
+      var m = $('main'), bar = $('crumb');
+      return m.scrollTop + t.getBoundingClientRect().top - bar.getBoundingClientRect().bottom - 12;
+    });
   }
 
   /* 记住当前阅读位置：不存像素，存视口顶部第一个元素的序号和偏移，
@@ -1193,7 +1288,8 @@
   function resolveHeadingLinks(box) {
     var heads = Array.prototype.slice.call(box.querySelectorAll('h2, h3, h4'));
     function key(s) {
-      return (s || '').toLowerCase().replace(/[\s—–·・:：，,。！？!?（）()【】\[\]"'“”‘’&]/g, '');
+      // 只留字母和数字：目录链接的 slug 往往去掉了全部标点（包括 、《》「」），标题里却带着。
+      return (s || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
     }
     var contentsHead = heads.find(function (h) { return key(h.textContent) === '目录'; });
     // 行内目录条目多时会占掉大半屏，给它挂个类，宽屏下分栏排版
@@ -1223,7 +1319,13 @@
         try { raw = decodeURIComponent(raw); } catch (_) {}
         target = findHead(key(raw));
       }
-      if (!target) return;
+      if (!target) {
+        // 找不到章节就不要留着一个会改写网址 hash 的死链接
+        a.removeAttribute('href');
+        a.classList.add('broken-ref');
+        a.title = '章节未找到';
+        return;
+      }
       a.href = '#' + target.id;
       a.addEventListener('click', function (e) {
         e.preventDefault();
@@ -1319,9 +1421,15 @@
 
   function route() {
     /* 页内标题锚点不属于文件路由；避免旧目录链接把正文误判成文件路径。 */
-    if (location.hash && location.hash.indexOf('#/') !== 0) return;
+    if (location.hash && location.hash.indexOf('#/') !== 0) {
+      if (state.current !== null) return;
+      // 刷新时网址里只剩一个裸锚点（没有文件路径），按首页处理，不留空白正文
+      try { history.replaceState(null, '', location.pathname + location.search + '#/'); } catch (_) {}
+    }
     closePost();
     $('contentsFab').hidden = true;
+    $('outlineFab').hidden = true;
+    closeOutline();
     keepToken++;
     if (!navByRef) jumpStack.length = 0;
     navByRef = false;
@@ -1500,6 +1608,10 @@
     $('scrim').addEventListener('click', closeNav);
 
     $('backFab').addEventListener('click', popJump);
+    $('outlineFab').addEventListener('click', function () { isOutlineOpen() ? closeOutline() : openOutline(); });
+    $('outlineClose').addEventListener('click', closeOutline);
+    $('outlineScrim').addEventListener('click', closeOutline);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && isOutlineOpen()) closeOutline(); });
 
     /* 正文里跳去其它资料前记下来源；委托绑定，交叉引用与显式链接都能覆盖。 */
     // 点开原文卡片 → 弹窗看全文
@@ -1558,10 +1670,29 @@
       if (tocLinks.length) requestAnimationFrame(spy);
     }, { passive: true });
 
+    /* 搜索框里：↓ 进入结果，Enter 打开第一条 */
+    $('search').addEventListener('keydown', function (e) {
+      var first = $('tree').querySelector('a.row.file');
+      if (e.key === 'ArrowDown' && first) { e.preventDefault(); first.focus(); }
+      else if (e.key === 'Enter' && first && $('search').value.trim()) { e.preventDefault(); first.click(); }
+    });
+    $('tree').addEventListener('keydown', function (e) {
+      var cur = document.activeElement;
+      if (!cur || !cur.classList || !cur.classList.contains('row')) return;
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      var rows = Array.prototype.filter.call($('tree').querySelectorAll('.row'), function (r) { return r.offsetParent !== null; });
+      var i = rows.indexOf(cur), n = rows[i + (e.key === 'ArrowDown' ? 1 : -1)];
+      if (n) { e.preventDefault(); n.focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); $('search').focus(); }
+    });
+
     document.addEventListener('keydown', function (e) {
       if ((e.key === '/' || (e.key === 'k' && (e.metaKey || e.ctrlKey))) &&
           document.activeElement !== $('search')) {
-        e.preventDefault(); openNav(); $('search').focus(); $('search').select();
+        e.preventDefault();
+        // 只有手机抽屉需要先打开；桌面侧栏一直在，打开遮罩反而会挡住点击。
+        if (window.matchMedia('(max-width:860px)').matches) openNav();
+        $('search').focus(); $('search').select();
       }
       if (e.key === 'Escape') {
         if (document.activeElement === $('search')) { $('search').blur(); }
@@ -1571,6 +1702,7 @@
 
     window.addEventListener('hashchange', route);
 
+    /* file:// 等本地方式由 index.html 同步读入离线包；联网时只取清单，文章按需读取。 */
     var offlineData = window.__BD_OFFLINE_DATA__;
     var startup = offlineData
       ? Promise.resolve([offlineData.manifest, offlineData.videoMeta || {}, offlineData.episodeMeta || {}])
@@ -1585,7 +1717,12 @@
           fetch('assets/episode-meta.json').then(function (r) {
             return r.ok ? r.json() : {};
           }).catch(function () { return {}; })
-        ]);
+        ]).catch(function (err) {
+          // 断网：回退到离线包（已被 Service Worker 预缓存）
+          return loadOfflinePack().then(function (d) {
+            return [d.manifest, d.videoMeta || {}, d.episodeMeta || {}];
+          }, function () { throw err; });
+        });
 
     startup.then(function (data) {
         var m = data[0];
