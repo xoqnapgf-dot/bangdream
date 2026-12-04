@@ -133,10 +133,36 @@ Ave Mujica 第 13 话的演出 MC 里，灯一个个说起成员，说到素世�
 
 @[bilibili](BV1KS2oYfEg3 "[mygo/素灯]ハッピーエンドじゃ愛せない（不喜欢完美结局）· 作者：也有上火")
 
-- 手书：《[mygo/素灯]ハッピーエンドじゃ愛せない》（也有上火，BV1KS2oYfEg3）、《【Mygo手书/灯素】削いで、【Que Sera,Sera】》（北宫弱羽，BV1g7UfYjE4k；画的是一篇同人文，评论说「沉重……无比沉重……能轻描淡写誓言一辈子的两个人……如此沉重的两个人，面对了更加沉重的现实」）、《【MyGO/素灯】暗恋是一个人的事情》（河野惠美，BV15w411a7pC）
-- WebGal：《【素世生贺/素灯】握住！不松手......》（巴念之才良，BV1bGVK6iEBK）、《【灯素】假如高松灯穿越回mygo第七集结尾》（椰狼の鸣菓，BV1xehc6oErQ）、《【助眠/素灯】素世：我想对你说——谢谢你小灯，谢谢你的存在》（柯行希，BV15a8Z6aECr）
-- 手书（续）：《【素灯】closet》（叶垚，BV13sL6zpEGM，1.6 万播放）、《[mygo/素灯]I love you so》（也有上火，BV1DKomYYEVm）、同作者《[mygo/素灯]そらごと》（BV1pQLg6GEQG）、《【mygo手书/素灯】I LOVE YOU SO》（空格kkkk，BV1YVZzYSEf3）、《【素灯手书】妈系女友喜欢吗？！》（椰狼の鸣菓，BV1JFKh6KEZt）、白石仞的「素灯TV」系列《【素灯TV】小灯带上这个更可爱了哦》（BV1xZg9zzEeF）、《【素灯TV】嗯，是亲嘴》（BV1vdeyzpEec）
-- 短片和整活：《正在和小灯聊着什么的素世》（半岛小迦音，BV1RJ9SBcE6c，2.4 万播放）；《素世“我来结束这乐队”然后素世就被灯当场逮捕！》（BV1iu4y1v7SB，4.3 万播放）；汐见萤园艺部《爽世：“祥子酱已经不要我了，所以我一定不会放过灯的”》（BV1Cf421d7FV，4.3 万播放）、《灯皇升级了，一个人攻略爽世》（BV1o1ptexE4P，2.7 万播放）；《如果最后一集从素世牛走小灯开始播放巨人BGM……》（高松灯的读书频道，BV1Bet3e4EVe，13.8 万播放）；《企鹅高松灯：你是否在雪山上救过一只soyo狸》（千千早爱弥斯，BV1qVP4zAEkN）
+**手书**
+
+- 《[mygo/素灯]ハッピーエンドじゃ愛せない》（也有上火，BV1KS2oYfEg3）
+- 《【Mygo手书/灯素】削いで、【Que Sera,Sera】》（北宫弱羽，BV1g7UfYjE4k；画的是一篇同人文，评论说「沉重……无比沉重……能轻描淡写誓言一辈子的两个人……如此沉重的两个人，面对了更加沉重的现实」）
+- 《【MyGO/素灯】暗恋是一个人的事情》（河野惠美，BV15w411a7pC）
+
+**WebGal**
+
+- 《【素世生贺/素灯】握住！不松手......》（巴念之才良，BV1bGVK6iEBK）
+- 《【灯素】假如高松灯穿越回mygo第七集结尾》（椰狼の鸣菓，BV1xehc6oErQ）
+- 《【助眠/素灯】素世：我想对你说——谢谢你小灯，谢谢你的存在》（柯行希，BV15a8Z6aECr）
+
+**手书（续）**
+
+- 《【素灯】closet》（叶垚，BV13sL6zpEGM，1.6 万播放）
+- 《[mygo/素灯]I love you so》（也有上火，BV1DKomYYEVm）
+- 同作者《[mygo/素灯]そらごと》（BV1pQLg6GEQG）
+- 《【mygo手书/素灯】I LOVE YOU SO》（空格kkkk，BV1YVZzYSEf3）
+- 《【素灯手书】妈系女友喜欢吗？！》（椰狼の鸣菓，BV1JFKh6KEZt）
+- 白石仞的「素灯TV」系列《【素灯TV】小灯带上这个更可爱了哦》（BV1xZg9zzEeF）
+- 《【素灯TV】嗯，是亲嘴》（BV1vdeyzpEec）
+
+**短片和整活**
+
+- 《正在和小灯聊着什么的素世》（半岛小迦音，BV1RJ9SBcE6c，2.4 万播放）
+- 《素世“我来结束这乐队”然后素世就被灯当场逮捕！》（BV1iu4y1v7SB，4.3 万播放）
+- 汐见萤园艺部《爽世：“祥子酱已经不要我了，所以我一定不会放过灯的”》（BV1Cf421d7FV，4.3 万播放）
+- 《灯皇升级了，一个人攻略爽世》（BV1o1ptexE4P，2.7 万播放）
+- 《如果最后一集从素世牛走小灯开始播放巨人BGM……》（高松灯的读书频道，BV1Bet3e4EVe，13.8 万播放）
+- 《企鹅高松灯：你是否在雪山上救过一只soyo狸》（千千早爱弥斯，BV1qVP4zAEkN）
 - 剪辑：《谁懂这句话太浪漫了回味了好几遍 还得是诗人灯神》（濑登，BV1etZVY5EVd）、《😢[素灯]虚假的c团，真实的友谊😭》（咕嘎的灯灯，BV178Gt66Eg4）
 
 ### 5.2 图
@@ -147,38 +173,74 @@ Novi《人混み》：https://www.pixiv.net/artworks/118029957 ；Novi《放課�
 
 ### 5.3 文
 
-- 贴吧：《【MyGO】【灯爱素？】Polaris》（2023-08）、《关于灯素的一点发散》（2024-12）；2026 年 10 月 mygo 吧有人发画《【素灯】小狐狸吃小企鹅》。
+**贴吧**
 
-- **更多 B 站视频（按播放排）**：cosAsinBtanC《[【漫画】素灯最新回旋镖](https://www.bilibili.com/video/BV1VZJHzQEyN)》（4920 播放，2025-05）；空格kkkk《[【绘画过程】素灯 心脏](https://www.bilibili.com/video/BV12HYRzaEgB)》（3878 播放，2025-08）；长期滑滑蛋《[【MyGO!!!!!】素灯在约会！而立希，正在被猫敲诈和军训爱音！劳苦人+1位！](https://www.bilibili.com/video/BV1mT421y7nY)》（3602 播放，2024-04）；作者君《[【MyGO/素灯】我此刻却只想亲吻你倔强的嘴](https://www.bilibili.com/video/BV1hQ4y177sb)》（3379 播放，2024-01）；椰狼の鸣菓《[【素灯】素世的下面是……？！](https://www.bilibili.com/video/BV1fGNh6AEmG)》（3236 播放，2026-07）；深圳市尚明光电《[麦爵士madrix幻彩相素灯条灯带广场立体造型灯光秀](https://www.bilibili.com/video/BV1Tp4y1h7kZ)》（3090 播放，2021-03）；cosAsinBtanC《[【素灯】素灯这一块](https://www.bilibili.com/video/BV17ze7zJEjk)》（2822 播放，2025-08）；空格kkkk《[（绘画过程）素灯 注视](https://www.bilibili.com/video/BV1DZAmeJE42)》（2814 播放，2025-02）；星空track《[【千灯愿】（逸仙小姐姐哦）千盏素灯，谁伴君旁。愿得伊人，共往今生](https://www.bilibili.com/video/BV1Lt411m7K3)》（2760 播放，2018-11）；也有上火《[【mygo/素灯】Sweet Boy](https://www.bilibili.com/video/BV1u4BTBaEYG)》（2575 播放，2025-12）；空格kkkk《[【绘画过程】素灯 行驶](https://www.bilibili.com/video/BV1EjK8z1E89)》（2483 播放，2025-06）；超大声汪汪炮《[【素灯/短手书】用来做跑团op的所以你和我](https://www.bilibili.com/video/BV1zVRfY6Egj)》（2356 播放，2025-04）。
+- 《【MyGO】【灯爱素？】Polaris》（2023-08）
+- 《关于灯素的一点发散》（2024-12）
+- 2026 年 10 月 mygo 吧有人发画《【素灯】小狐狸吃小企鹅》
 
-@[details](另有 19 条，同样按播放排)
+**更多 B 站视频**（按播放排）
 
-- 白石仞《[素灯爽](https://www.bilibili.com/video/BV1N3MUzUEaH)》（2080 播放，2025-06）
-- 椰狼の鸣菓《[【素灯】小灯兔爬不上去滑梯🥺](https://www.bilibili.com/video/BV1gp3n6ME4u)》（1932 播放，2026-07）
-- 白石仞《[MEATGRINDER animationmeme/素灯](https://www.bilibili.com/video/BV1dQK2zRE4J)》（1830 播放，2025-06）
-- 椰狼の鸣菓《[【素灯】哈喽～嗨～](https://www.bilibili.com/video/BV1jyN16BEox)》（1398 播放，2026-07）
-- しゅうゆう《[【素灯】游戏结算页面对话合集](https://www.bilibili.com/video/BV196NceAEUy)》（1180 播放，2025-02）
-- KHJ豪杰《[素灯](https://www.bilibili.com/video/BV1WZ7B6fE6s)》（1173 播放，2026-06）
-- 白石仞《[if线素灯](https://www.bilibili.com/video/BV1QtgpzZEdF)》（1154 播放，2025-07）
-- 白石仞《[得意的素灯姐](https://www.bilibili.com/video/BV11behzYEnN)》（980 播放，2025-08）
-- 白石仞《[【素灯TV\if线注意】你戴不戴](https://www.bilibili.com/video/BV1u28TzFEz2)》（948 播放，2025-07）
-- 白石仞《[【素灯】CHUNKY](https://www.bilibili.com/video/BV1KUvPzfE4D)》（941 播放，2025-08）
-- 乜伤《[【素灯】天使X恶魔](https://www.bilibili.com/video/BV1sJup6cEmH)》（822 播放，2026-08）
-- 幻月夜Luvu2《[【素灯】“好喜欢你 也能成为嗜好”](https://www.bilibili.com/video/BV18H4M65EvH)》（818 播放，2026-11）
-- 椰狼の鸣菓《[关于【素灯】的谁更喜欢……](https://www.bilibili.com/video/BV1VNjV6NEGG)》（772 播放，2026-06）
-- 换脑手术成功《[【素灯】安静地](https://www.bilibili.com/video/BV1X9p16VEee)》（740 播放，2026-10）
-- 张师傅-_-《[【Bangdream/mygo同人】素灯线-核雨后的拯救（四阶段）](https://www.bilibili.com/video/BV14Zad6XEg3)》（730 播放，2026-09）
-- kazigummie《[【MyGO素灯MAD】一无所有](https://www.bilibili.com/video/BV1r7YSenE2K)》（647 播放，2024-08）
-- 风驰电掣-青龙降魔《[邦邦289卡池抽素灯（286时候总共600抽没出货的福报）](https://www.bilibili.com/video/BV1J7n3zAECU)》（585 播放，2025-09）
-- 刻字机254《[素灯~](https://www.bilibili.com/video/BV19Ag96KEvy)》（542 播放，2026-07）
-- 换脑手术成功《[【素灯】绣球花](https://www.bilibili.com/video/BV1G9p16VEsi)》（440 播放，2026-10）
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【漫画】素灯最新回旋镖](https://www.bilibili.com/video/BV1VZJHzQEyN) | cosAsinBtanC | 4920 | 2025-05 |
+| [【绘画过程】素灯 心脏](https://www.bilibili.com/video/BV12HYRzaEgB) | 空格kkkk | 3878 | 2025-08 |
+| [【MyGO!!!!!】素灯在约会！而立希，正在被猫敲诈和军训爱音！劳苦人+1位！](https://www.bilibili.com/video/BV1mT421y7nY) | 长期滑滑蛋 | 3602 | 2024-04 |
+| [【MyGO/素灯】我此刻却只想亲吻你倔强的嘴](https://www.bilibili.com/video/BV1hQ4y177sb) | 作者君 | 3379 | 2024-01 |
+| [【素灯】素世的下面是……？！](https://www.bilibili.com/video/BV1fGNh6AEmG) | 椰狼の鸣菓 | 3236 | 2026-07 |
+| [麦爵士madrix幻彩相素灯条灯带广场立体造型灯光秀](https://www.bilibili.com/video/BV1Tp4y1h7kZ) | 深圳市尚明光电 | 3090 | 2021-03 |
+| [【素灯】素灯这一块](https://www.bilibili.com/video/BV17ze7zJEjk) | cosAsinBtanC | 2822 | 2025-08 |
+| [（绘画过程）素灯 注视](https://www.bilibili.com/video/BV1DZAmeJE42) | 空格kkkk | 2814 | 2025-02 |
+| [【千灯愿】（逸仙小姐姐哦）千盏素灯，谁伴君旁。愿得伊人，共往今生](https://www.bilibili.com/video/BV1Lt411m7K3) | 星空track | 2760 | 2018-11 |
+| [【mygo/素灯】Sweet Boy](https://www.bilibili.com/video/BV1u4BTBaEYG) | 也有上火 | 2575 | 2025-12 |
+| [【绘画过程】素灯 行驶](https://www.bilibili.com/video/BV1EjK8z1E89) | 空格kkkk | 2483 | 2025-06 |
+| [【素灯/短手书】用来做跑团op的所以你和我](https://www.bilibili.com/video/BV1zVRfY6Egj) | 超大声汪汪炮 | 2356 | 2025-04 |
+
+@[details](另有 19 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [素灯爽](https://www.bilibili.com/video/BV1N3MUzUEaH) | 白石仞 | 2080 | 2025-06 |
+| [【素灯】小灯兔爬不上去滑梯🥺](https://www.bilibili.com/video/BV1gp3n6ME4u) | 椰狼の鸣菓 | 1932 | 2026-07 |
+| [MEATGRINDER animationmeme/素灯](https://www.bilibili.com/video/BV1dQK2zRE4J) | 白石仞 | 1830 | 2025-06 |
+| [【素灯】哈喽～嗨～](https://www.bilibili.com/video/BV1jyN16BEox) | 椰狼の鸣菓 | 1398 | 2026-07 |
+| [【素灯】游戏结算页面对话合集](https://www.bilibili.com/video/BV196NceAEUy) | しゅうゆう | 1180 | 2025-02 |
+| [素灯](https://www.bilibili.com/video/BV1WZ7B6fE6s) | KHJ豪杰 | 1173 | 2026-06 |
+| [if线素灯](https://www.bilibili.com/video/BV1QtgpzZEdF) | 白石仞 | 1154 | 2025-07 |
+| [得意的素灯姐](https://www.bilibili.com/video/BV11behzYEnN) | 白石仞 | 980 | 2025-08 |
+| [【素灯TV\if线注意】你戴不戴](https://www.bilibili.com/video/BV1u28TzFEz2) | 白石仞 | 948 | 2025-07 |
+| [【素灯】CHUNKY](https://www.bilibili.com/video/BV1KUvPzfE4D) | 白石仞 | 941 | 2025-08 |
+| [【素灯】天使X恶魔](https://www.bilibili.com/video/BV1sJup6cEmH) | 乜伤 | 822 | 2026-08 |
+| [【素灯】“好喜欢你 也能成为嗜好”](https://www.bilibili.com/video/BV18H4M65EvH) | 幻月夜Luvu2 | 818 | 2026-11 |
+| [关于【素灯】的谁更喜欢……](https://www.bilibili.com/video/BV1VNjV6NEGG) | 椰狼の鸣菓 | 772 | 2026-06 |
+| [【素灯】安静地](https://www.bilibili.com/video/BV1X9p16VEee) | 换脑手术成功 | 740 | 2026-10 |
+| [【Bangdream/mygo同人】素灯线-核雨后的拯救（四阶段）](https://www.bilibili.com/video/BV14Zad6XEg3) | 张师傅-_- | 730 | 2026-09 |
+| [【MyGO素灯MAD】一无所有](https://www.bilibili.com/video/BV1r7YSenE2K) | kazigummie | 647 | 2024-08 |
+| [邦邦289卡池抽素灯（286时候总共600抽没出货的福报）](https://www.bilibili.com/video/BV1J7n3zAECU) | 风驰电掣-青龙降魔 | 585 | 2025-09 |
+| [素灯~](https://www.bilibili.com/video/BV19Ag96KEvy) | 刻字机254 | 542 | 2026-07 |
+| [【素灯】绣球花](https://www.bilibili.com/video/BV1G9p16VEsi) | 换脑手术成功 | 440 | 2026-10 |
 
 @[/details]
-- **更多专栏（按阅读排）**：芋泥啵啵肠粉《[刚看完MYGO，写写为什么素世是另一个高松灯](https://www.bilibili.com/read/cv37570246)》（阅读 1457）；兰陵宵晓生《[【素灯】孤独曲](https://www.bilibili.com/read/cv41533306)》（阅读 295）；不人气的金卦子《[（素灯向/crychic合租公寓三创）公园漫步](https://www.bilibili.com/read/cv41083698)》（阅读 147）；灯之诗《[［mygo/素灯］我会握住你的手](https://www.bilibili.com/read/cv51720221)》（阅读 144）。
+
+**更多专栏**（按阅读排）
+
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [刚看完MYGO，写写为什么素世是另一个高松灯](https://www.bilibili.com/read/cv37570246) | 芋泥啵啵肠粉 | 1457 |
+| [【素灯】孤独曲](https://www.bilibili.com/read/cv41533306) | 兰陵宵晓生 | 295 |
+| [（素灯向/crychic合租公寓三创）公园漫步](https://www.bilibili.com/read/cv41083698) | 不人气的金卦子 | 147 |
+| [［mygo/素灯］我会握住你的手](https://www.bilibili.com/read/cv51720221) | 灯之诗 | 144 |
 
 - **更多 NGA 帖子（按发布时间排）**：《[【闲聊】最近多了很多素灯图啊](https://bbs.nga.cn/read.php?tid=43559823)》（图，2025-03）。
 
-- **更多贴吧帖子（按发布时间排）**：津琳2♬《[突然开始磕素灯了](https://tieba.baidu.com/p/9690360854)》（讨论帖，2025-05）；景清396《[素灯姐妹论三代修改再版最终开爆包饺子版](https://tieba.baidu.com/p/8943292477)》（同人文，约 4000 字，2024-03）；ゅょ《[想知道大家对素灯的磕点都在哪些地方](https://tieba.baidu.com/p/8954746791)》（讨论帖，2024-03）；银庭的鹿目圆🌌《[素世为什么不需要向爱音道歉，被忽视的素灯关系(基于原作长篇多图](https://tieba.baidu.com/p/8621581460)》（解析，2023-09）。
+**更多贴吧帖子**（按发布时间排）
+
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [突然开始磕素灯了](https://tieba.baidu.com/p/9690360854)　讨论帖 | 津琳2♬ | 2025-05 |
+| [素灯姐妹论三代修改再版最终开爆包饺子版](https://tieba.baidu.com/p/8943292477)　同人文，约 4000 字 | 景清396 | 2024-03 |
+| [想知道大家对素灯的磕点都在哪些地方](https://tieba.baidu.com/p/8954746791)　讨论帖 | ゅょ | 2024-03 |
+| [素世为什么不需要向爱音道歉，被忽视的素灯关系(基于原作长篇多图](https://tieba.baidu.com/p/8621581460)　解析 | 银庭的鹿目圆🌌 | 2023-09 |
 
 - **更多 B 站动态（按发布时间排）**：某科学的对苯二酚《[【素灯】好孩子不忘词](https://www.bilibili.com/opus/1017591294207197193)》（同人文，约 4457 字，2025-01）。
 

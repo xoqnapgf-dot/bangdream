@@ -57,25 +57,43 @@ NGA 早期的海睦讨论帖（tid 38454968）里，被引用最多的一句是�
 - LOFTER：《为你的三次破例》
 - 更多见《睦x海铃.md》第四节。
 
-- **更多 B 站视频（按播放排）**：ましゃ《[【海睦】喵梦百合营业计划](https://www.bilibili.com/video/BV1yEPfezEMR)》（7.5 万播放，2025-02）；千早家爱音《[【Mygo/海睦】若叶睦的人格排泄计划#1](https://www.bilibili.com/video/BV1LhAteTEin)》（4.4 万播放，2025-02）；黑茨里修《[看到海睦感到震惊的两人.jpg](https://www.bilibili.com/video/BV15467YSEDz)》（3.6 万播放，2024-12）；ましゃ《[【avemujica】海睦的akage](https://www.bilibili.com/video/BV1M8X9YqE4K)》（2.1 万播放，2025-03）；养菇工厂《[【海睦海】海铃收养日记（上）](https://www.bilibili.com/video/BV1wG7PzkEem)》（1.9 万播放，2025-06）；ましゃ《[【海睦】我们来讲一下这个海睦的磕点吧](https://www.bilibili.com/video/BV1LZNRenEU6)》（1.8 万播放，2025-02）；养菇工厂《[【海睦海】海铃收养日记（下）](https://www.bilibili.com/video/BV1BH3JzFE3L)》（1.2 万播放，2025-07）；Skyb-夜雨《[真赋能VS假赋能，八海睦子米叔叔别圈了](https://www.bilibili.com/video/BV1HChG6nE1E)》（8889 播放，2026-08）；安达想牵手《[【若葉睦生誕祭/海睦】magnet covered by 若葉睦/海玲](https://www.bilibili.com/video/BV1XSwTezEFf)》（7881 播放，2025-01）；陽冬YEAHLS《[【海睦/手书】はいよろこんで (乐意效劳)](https://www.bilibili.com/video/BV1b3qNYhE9L)》（7131 播放，2024-12）；TASC_extension《[海睦30级羁绊剧情](https://www.bilibili.com/video/BV1hWYw63Epo)》（7104 播放，2026-10）；蒍华《[【海睦/手书】Purgatory](https://www.bilibili.com/video/BV1nKqsYiE73)》（6235 播放，2024-12）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 16 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【海睦】喵梦百合营业计划](https://www.bilibili.com/video/BV1yEPfezEMR) | ましゃ | 7.5 万 | 2025-02 |
+| [【Mygo/海睦】若叶睦的人格排泄计划#1](https://www.bilibili.com/video/BV1LhAteTEin) | 千早家爱音 | 4.4 万 | 2025-02 |
+| [看到海睦感到震惊的两人.jpg](https://www.bilibili.com/video/BV15467YSEDz) | 黑茨里修 | 3.6 万 | 2024-12 |
+| [【avemujica】海睦的akage](https://www.bilibili.com/video/BV1M8X9YqE4K) | ましゃ | 2.1 万 | 2025-03 |
+| [【海睦海】海铃收养日记（上）](https://www.bilibili.com/video/BV1wG7PzkEem) | 养菇工厂 | 1.9 万 | 2025-06 |
+| [【海睦】我们来讲一下这个海睦的磕点吧](https://www.bilibili.com/video/BV1LZNRenEU6) | ましゃ | 1.8 万 | 2025-02 |
+| [【海睦海】海铃收养日记（下）](https://www.bilibili.com/video/BV1BH3JzFE3L) | 养菇工厂 | 1.2 万 | 2025-07 |
+| [真赋能VS假赋能，八海睦子米叔叔别圈了](https://www.bilibili.com/video/BV1HChG6nE1E) | Skyb-夜雨 | 8889 | 2026-08 |
+| [【若葉睦生誕祭/海睦】magnet covered by 若葉睦/海玲](https://www.bilibili.com/video/BV1XSwTezEFf) | 安达想牵手 | 7881 | 2025-01 |
+| [【海睦/手书】はいよろこんで (乐意效劳)](https://www.bilibili.com/video/BV1b3qNYhE9L) | 陽冬YEAHLS | 7131 | 2024-12 |
+| [海睦30级羁绊剧情](https://www.bilibili.com/video/BV1hWYw63Epo) | TASC_extension | 7104 | 2026-10 |
+| [【海睦/手书】Purgatory](https://www.bilibili.com/video/BV1nKqsYiE73) | 蒍华 | 6235 | 2024-12 |
 
-- ましゃ《[【Avemujica/海睦】海铃一直在这里](https://www.bilibili.com/video/BV1Kn99YqEDn)》（5375 播放，2025-03）
-- 可爱睦子米《[海睦羁绊剧情part1](https://www.bilibili.com/video/BV1aLaN6JExE)》（4938 播放，2026-09）
-- ましゃ《[【海睦/伪rpg】海边.mp4](https://www.bilibili.com/video/BV1RrftYREjr)》（4872 播放，2025-01）
-- 汰稻明彡《[【海睦微剧情】我知道你想要拍到什么](https://www.bilibili.com/video/BV1z1RCYYEzv)》（4194 播放，2025-04）
-- 每天使用黑人牙膏《[海睦羁绊剧情2](https://www.bilibili.com/video/BV1sghX6NEFN)》（3533 播放，2026-09）
-- ましゃ《[【avemujica/海睦】Fly me to the star(飞我去星)](https://www.bilibili.com/video/BV1rNQBYyEh3)》（2854 播放，2025-03）
-- 则言zanya-《[【MyGO手书/海睦海】杀手规则](https://www.bilibili.com/video/BV13N4y1W7Qt)》（2847 播放，2023-12）
-- 汰稻明彡《[【海睦】我做了一个梦](https://www.bilibili.com/video/BV1K3oeYXEt3)》（1818 播放，2025-03）
-- 拭去她的眼泪《[若叶睦补完计划·海睦篇（一）](https://www.bilibili.com/video/BV1rGqQYjEvY)》（785 播放，2024-12）
-- 偷摸偷摸零りーん《[【海睦】海铃逗小孩玩](https://www.bilibili.com/video/BV1JWPczhEQr)》（703 播放，2026-03）
-- 商洛Shallow《[【海睦/Mujica/MAD】在休息室练习扫弦的海睦二人](https://www.bilibili.com/video/BV1RGpL6fEHC)》（502 播放，2026-10）
-- Keisenpai《[【AMV/海睦】 Umiri x Mutsumi (BanG Dream! Ave Mujica) | Subtitle](https://www.bilibili.com/video/BV1wkNaeAEpc)》（261 播放，2025-02）
-- Keisenpai《[【AMV/海睦】 Umiri x Mutsumi (BanG Dream! Ave Mujica) | Trouble Maker](https://www.bilibili.com/video/BV1YpAye2ED7)》（136 播放，2025-02）
-- Keisenpai《[【海睦/ BanG Dream! It's MyGO!!!!!】 Umiri x Mutsumi | Not friends](https://www.bilibili.com/video/BV18HB7YKEtm)》（104 播放，2024-12）
-- Keisenpai《[【海睦/ AMV】 Umiri x Mutsumi (BanG Dream! Ave Mujica) | 梦时](https://www.bilibili.com/video/BV19DfpYVEZc)》（26 播放，2025-01）
+@[details](另有 16 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【Avemujica/海睦】海铃一直在这里](https://www.bilibili.com/video/BV1Kn99YqEDn) | ましゃ | 5375 | 2025-03 |
+| [海睦羁绊剧情part1](https://www.bilibili.com/video/BV1aLaN6JExE) | 可爱睦子米 | 4938 | 2026-09 |
+| [【海睦/伪rpg】海边.mp4](https://www.bilibili.com/video/BV1RrftYREjr) | ましゃ | 4872 | 2025-01 |
+| [【海睦微剧情】我知道你想要拍到什么](https://www.bilibili.com/video/BV1z1RCYYEzv) | 汰稻明彡 | 4194 | 2025-04 |
+| [海睦羁绊剧情2](https://www.bilibili.com/video/BV1sghX6NEFN) | 每天使用黑人牙膏 | 3533 | 2026-09 |
+| [【avemujica/海睦】Fly me to the star(飞我去星)](https://www.bilibili.com/video/BV1rNQBYyEh3) | ましゃ | 2854 | 2025-03 |
+| [【MyGO手书/海睦海】杀手规则](https://www.bilibili.com/video/BV13N4y1W7Qt) | 则言zanya- | 2847 | 2023-12 |
+| [【海睦】我做了一个梦](https://www.bilibili.com/video/BV1K3oeYXEt3) | 汰稻明彡 | 1818 | 2025-03 |
+| [若叶睦补完计划·海睦篇（一）](https://www.bilibili.com/video/BV1rGqQYjEvY) | 拭去她的眼泪 | 785 | 2024-12 |
+| [【海睦】海铃逗小孩玩](https://www.bilibili.com/video/BV1JWPczhEQr) | 偷摸偷摸零りーん | 703 | 2026-03 |
+| [【海睦/Mujica/MAD】在休息室练习扫弦的海睦二人](https://www.bilibili.com/video/BV1RGpL6fEHC) | 商洛Shallow | 502 | 2026-10 |
+| [【AMV/海睦】 Umiri x Mutsumi (BanG Dream! Ave Mujica) ｜ Subtitle](https://www.bilibili.com/video/BV1wkNaeAEpc) | Keisenpai | 261 | 2025-02 |
+| [【AMV/海睦】 Umiri x Mutsumi (BanG Dream! Ave Mujica) ｜ Trouble Maker](https://www.bilibili.com/video/BV1YpAye2ED7) | Keisenpai | 136 | 2025-02 |
+| [【海睦/ BanG Dream! It's MyGO!!!!!】 Umiri x Mutsumi ｜ Not friends](https://www.bilibili.com/video/BV18HB7YKEtm) | Keisenpai | 104 | 2024-12 |
+| [【海睦/ AMV】 Umiri x Mutsumi (BanG Dream! Ave Mujica) ｜ 梦时](https://www.bilibili.com/video/BV19DfpYVEZc) | Keisenpai | 26 | 2025-01 |
+
 - 千早上飞《[海睦](https://www.bilibili.com/video/BV1BKQcBfEXj)》系列，共 4 集（累计 1.2 万播放，2026-04 至 2026-08；链接是播放最高的一集，各集见下方折叠）
 
 @[/details]
@@ -93,7 +111,14 @@ NGA 早期的海睦讨论帖（tid 38454968）里，被引用最多的一句是�
 
 - **更多 pixiv 作品（按收藏排）**：日华《[海铃睦](https://www.pixiv.net/artworks/111335685)》（收藏 593）。
 
-- **更多 NGA 帖子（按发布时间排）**：《[【闲聊】 大明星与经纪人(海睦)](https://bbs.nga.cn/read.php?tid=43778007)》（图，2025-04）；《[【Mujica】 从研究海睦关系性出发，意外的找到了一些以前没注意的细节，顺便能洗一下祥子老师卖队友脸一说](https://bbs.nga.cn/read.php?tid=43188054)》（解析，2025-02）；《[大膽猜測之海睦關係反轉的可能性](https://bbs.nga.cn/read.php?tid=42819627)》（讨论帖，2024-12）；《[【mygo氵】海睦好像确实有点香，不确定，再吃点](https://bbs.nga.cn/read.php?tid=38308712)》（图，2023-11）。
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [【闲聊】 大明星与经纪人(海睦)](https://bbs.nga.cn/read.php?tid=43778007)　图 | 2025-04 |
+| [【Mujica】 从研究海睦关系性出发，意外的找到了一些以前没注意的细节，顺便能洗一下祥子老师卖队友脸一说](https://bbs.nga.cn/read.php?tid=43188054)　解析 | 2025-02 |
+| [大膽猜測之海睦關係反轉的可能性](https://bbs.nga.cn/read.php?tid=42819627)　讨论帖 | 2024-12 |
+| [【mygo氵】海睦好像确实有点香，不确定，再吃点](https://bbs.nga.cn/read.php?tid=38308712)　图 | 2023-11 |
 
 ---
 

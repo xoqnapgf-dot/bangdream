@@ -1155,392 +1155,567 @@ pixiv「あのそよ」近一年收藏最多的有 materWolen《即将被爽食�
 
 @[bilibili](BV1GVeQzNEt4 "［ansy/爱素爱 手书］ROVE -- 我们在爱的战场上漫游 · 作者：hero鹤星")
 
-- **解析和杂谈（续）**：灰头土脸妙蛙花《[不是很能go理解为何爱素会成为大热门cp](https://www.bilibili.com/video/BV1aSHDzqEh2)》（11.2 万）、栗色大狐狸《[爱素初见：完结后回看爱音与素世的第一次见面，硬控15秒](https://www.bilibili.com/video/BV1jWoXY4E2n)》（8.2 万）、临千问《[爱素，强到靠北！严肃向的爱素性格契合度分析](https://www.bilibili.com/video/BV1aCg76AE8X)》、导演p_《[精神分析：爱素带你看《千早爱音的土拨鼠之日》](https://www.bilibili.com/video/BV1VnqvBjE7L)》、StaffY77《[爱素解析：正相反的最佳伴侣](https://www.bilibili.com/video/BV1nvng6QEeA)》、墨奏Kanade《[关于爱素与「铁暗恋」说](https://www.bilibili.com/video/BV1V79tYCENM)》（贴吧讨论的整理）。
-- **手书（续）**：千和TYOHOU《[心予報](https://www.bilibili.com/video/BV1gQNFzjEFp)》（完整版 19.8 万；[上半](https://www.bilibili.com/video/BV1eCfBBCEPt) 28.7 万，原曲 Eve）、周大帕里《[我亲爱的还烦恼些什么？](https://www.bilibili.com/video/BV18wjozKEJA)》（19.1 万）、画一辈子百合《[绝对敌对超级讨厌](https://www.bilibili.com/video/BV1TPjazZEnH)》（8.3 万，生贺）、蓝色溶解_《[Hungry Nicole](https://www.bilibili.com/video/BV1SFNbePEDg)》（6.2 万）、一二三跳_薯饼好《[狼煙](https://www.bilibili.com/video/BV1fu4y1Q7Ck)》（6.1 万，2023-08）、春天到了噢《[苦巧克力装饰](https://www.bilibili.com/video/BV1gu411J7a1)》、ALLEN艾伦SAMA《[和素世的绝对恋爱规则!!](https://www.bilibili.com/video/BV1onxb6rE6f)》、残月BM《[保安和业主这一块](https://www.bilibili.com/video/BV19DY1zDE9i)》、Knight桉域《[倔强游戏](https://www.bilibili.com/video/BV1hhPEeuE8Z)》。
+**解析和杂谈（续）**
+
+- 灰头土脸妙蛙花《[不是很能go理解为何爱素会成为大热门cp](https://www.bilibili.com/video/BV1aSHDzqEh2)》（11.2 万）
+- 栗色大狐狸《[爱素初见：完结后回看爱音与素世的第一次见面，硬控15秒](https://www.bilibili.com/video/BV1jWoXY4E2n)》（8.2 万）
+- 临千问《[爱素，强到靠北！严肃向的爱素性格契合度分析](https://www.bilibili.com/video/BV1aCg76AE8X)》
+- 导演p_《[精神分析：爱素带你看《千早爱音的土拨鼠之日》](https://www.bilibili.com/video/BV1VnqvBjE7L)》
+- StaffY77《[爱素解析：正相反的最佳伴侣](https://www.bilibili.com/video/BV1nvng6QEeA)》
+- 墨奏Kanade《[关于爱素与「铁暗恋」说](https://www.bilibili.com/video/BV1V79tYCENM)》（贴吧讨论的整理）
+
+**手书（续）**
+
+- 千和TYOHOU《[心予報](https://www.bilibili.com/video/BV1gQNFzjEFp)》（完整版 19.8 万；[上半](https://www.bilibili.com/video/BV1eCfBBCEPt) 28.7 万，原曲 Eve）
+- 周大帕里《[我亲爱的还烦恼些什么？](https://www.bilibili.com/video/BV18wjozKEJA)》（19.1 万）
+- 画一辈子百合《[绝对敌对超级讨厌](https://www.bilibili.com/video/BV1TPjazZEnH)》（8.3 万，生贺）
+- 蓝色溶解_《[Hungry Nicole](https://www.bilibili.com/video/BV1SFNbePEDg)》（6.2 万）
+- 一二三跳_薯饼好《[狼煙](https://www.bilibili.com/video/BV1fu4y1Q7Ck)》（6.1 万，2023-08）
+- 春天到了噢《[苦巧克力装饰](https://www.bilibili.com/video/BV1gu411J7a1)》
+- ALLEN艾伦SAMA《[和素世的绝对恋爱规则!!](https://www.bilibili.com/video/BV1onxb6rE6f)》
+- 残月BM《[保安和业主这一块](https://www.bilibili.com/video/BV19DY1zDE9i)》
+- Knight桉域《[倔强游戏](https://www.bilibili.com/video/BV1hhPEeuE8Z)》
 
 @[bilibili](BV1fk4y1w7ha "【mygo填词/爱素对唱】有点坏 · 作者：安田紗代")
 
-- **填词和 MAD**：安田紗代《[有点坏](https://www.bilibili.com/video/BV1fk4y1w7ha)》（483.9 万播放，2023-09，原曲《有点甜》，起礼和绮萱对唱；简介写着「小孩子不懂事随便填的 不代表原作角色行为和情感捏」）、0ne2345《[Soyo我们的感情好像跳楼机](https://www.bilibili.com/video/BV1M5RNY3EDE)》（85.9 万，2025-03，简介：「我相信，爱素的情感即使遭遇编剧的挫折，也会继续前进。」）、六月の烤鱼《[这一次，从开头奔向你](https://www.bilibili.com/video/BV13rkFYNEXH)》（18 万，误解向 MAD）、学袜《[失眠飞行](https://www.bilibili.com/video/BV1D48yzqEYx)》（17.9 万）、种瓜若葉睦《[告白气球](https://www.bilibili.com/video/BV1H4swe8EFw)》（12.1 万）、爱猫甜《[是你擅自变成太阳照亮我的全世界](https://www.bilibili.com/video/BV1pKqKY9ES9)》（54.5 万，给《素颜》MyGO 版做的 PV）、能力羊《[下个，路口，见](https://www.bilibili.com/video/BV1LgarzzEbv)》（9.5 万）、上课为了下课《[再一次相遇我会，紧紧抱着你](https://www.bilibili.com/video/BV1whZoBrEU5)》（7.5 万，误解向）、樱铃Miyuki 的[《日不落》](https://www.bilibili.com/video/BV1crZDYcEmh)和[《有点甜》](https://www.bilibili.com/video/BV1Mt5FzNE9a)。
-- **配音和小剧场（续）**：芒果阿茶酱《[爱素重现名场面配音](https://www.bilibili.com/video/BV15f421q7Mf)》（53.7 万，立石凛和小日向美香两位声优的配音）、蛋包饭咕噜噜《[突然就get到爱素了，撩头发那段好会啊](https://www.bilibili.com/video/BV18fpUeMEVh)》（57.3 万）、灰月Haitsu 的配音手书[《手指速弹练习》](https://www.bilibili.com/video/BV1Vu4y1879F)（43.1 万）、[《护手的原因》](https://www.bilibili.com/video/BV1G94y1M7at)（25.1 万）、[《口腔检查》](https://www.bilibili.com/video/BV1jg4y1m7Cm)（21.6 万）和[红线动态壁纸](https://www.bilibili.com/video/BV1nu4y1H7uN)；白崎桜《[#剧场版 千早爱音回到过去](https://www.bilibili.com/video/BV1ci421v7NL)》（29.2 万，误解向）和《[#2 雨过天晴](https://www.bilibili.com/video/BV1QCArevEFm)》；爱素推一生《[谢谢，我不吃](https://www.bilibili.com/video/BV1MJh666ELv)》（25.8 万）；我嗑爱素的《好朋友》系列（[#1](https://www.bilibili.com/video/BV1UNPoerEZo)、[#27](https://www.bilibili.com/video/BV18voTYHECA)）；不灭纯白《[假如爱音和素世是青梅竹马](https://www.bilibili.com/video/BV1LBXeY8E9v)》（12.3 万）；欧邓酱的《[沙县小吃式的爱情](https://www.bilibili.com/video/BV185nh6dENo)》《[千早爱音的隐形眼镜](https://www.bilibili.com/video/BV16J4E6xEYV)》；千早小草《[农农万事屋](https://www.bilibili.com/video/BV1E5cueEEVk)》；果酸子uwu 的 cos 视频《[睡衣爱素](https://www.bilibili.com/video/BV1DXTv6uEKe)》（23.6 万）。
-- **手书**：《ROVE -- 我们在爱的战场上漫游》（hero鹤星，BV1GVeQzNEt4）、《【爱素手书】僕だけのBaby》（bakaookami，BV1KUaQzWEPp，评论区「我出生就是为了看粉棕女高谈恋爱」）、《少女是心理变态（乙女はサイコパス）》（秋三池_AkiMiike，BV1aEhZz5EyJ）、《天才恋爱博弈》（新鲜的肉块，BV1caAWz8EsW）、《素世与爱音的千页情书》（鱼干子不吃草，2025-08，四十六万播放）、《おじゃま虫》（十六万播放，原链接已失效）；2025 年 9 月素世生日前后还有一批：《我推的soyorin》（今天也在吹懒羊-）、《爱意藏在视线里》（折骨煮舟）、《Cupid》（七海瑠夏）、《探し物》（秋三池_AkiMiike）
+**填词和 MAD**
+
+- 安田紗代《[有点坏](https://www.bilibili.com/video/BV1fk4y1w7ha)》（483.9 万播放，2023-09，原曲《有点甜》，起礼和绮萱对唱；简介写着「小孩子不懂事随便填的 不代表原作角色行为和情感捏」）
+- 0ne2345《[Soyo我们的感情好像跳楼机](https://www.bilibili.com/video/BV1M5RNY3EDE)》（85.9 万，2025-03，简介：「我相信，爱素的情感即使遭遇编剧的挫折，也会继续前进。」）
+- 六月の烤鱼《[这一次，从开头奔向你](https://www.bilibili.com/video/BV13rkFYNEXH)》（18 万，误解向 MAD）
+- 学袜《[失眠飞行](https://www.bilibili.com/video/BV1D48yzqEYx)》（17.9 万）
+- 种瓜若葉睦《[告白气球](https://www.bilibili.com/video/BV1H4swe8EFw)》（12.1 万）
+- 爱猫甜《[是你擅自变成太阳照亮我的全世界](https://www.bilibili.com/video/BV1pKqKY9ES9)》（54.5 万，给《素颜》MyGO 版做的 PV）
+- 能力羊《[下个，路口，见](https://www.bilibili.com/video/BV1LgarzzEbv)》（9.5 万）
+- 上课为了下课《[再一次相遇我会，紧紧抱着你](https://www.bilibili.com/video/BV1whZoBrEU5)》（7.5 万，误解向）
+- 樱铃Miyuki 的[《日不落》](https://www.bilibili.com/video/BV1crZDYcEmh)和[《有点甜》](https://www.bilibili.com/video/BV1Mt5FzNE9a)
+
+**配音和小剧场（续）**
+
+- 芒果阿茶酱《[爱素重现名场面配音](https://www.bilibili.com/video/BV15f421q7Mf)》（53.7 万，立石凛和小日向美香两位声优的配音）
+- 蛋包饭咕噜噜《[突然就get到爱素了，撩头发那段好会啊](https://www.bilibili.com/video/BV18fpUeMEVh)》（57.3 万）
+- 灰月Haitsu 的配音手书[《手指速弹练习》](https://www.bilibili.com/video/BV1Vu4y1879F)（43.1 万）
+- [《护手的原因》](https://www.bilibili.com/video/BV1G94y1M7at)（25.1 万）
+- [《口腔检查》](https://www.bilibili.com/video/BV1jg4y1m7Cm)（21.6 万）和[红线动态壁纸](https://www.bilibili.com/video/BV1nu4y1H7uN)
+- 白崎桜《[#剧场版 千早爱音回到过去](https://www.bilibili.com/video/BV1ci421v7NL)》（29.2 万，误解向）和《[#2 雨过天晴](https://www.bilibili.com/video/BV1QCArevEFm)》
+- 爱素推一生《[谢谢，我不吃](https://www.bilibili.com/video/BV1MJh666ELv)》（25.8 万）
+- 我嗑爱素的《好朋友》系列（[#1](https://www.bilibili.com/video/BV1UNPoerEZo)、[#27](https://www.bilibili.com/video/BV18voTYHECA)）
+- 不灭纯白《[假如爱音和素世是青梅竹马](https://www.bilibili.com/video/BV1LBXeY8E9v)》（12.3 万）
+- 欧邓酱的《[沙县小吃式的爱情](https://www.bilibili.com/video/BV185nh6dENo)》《[千早爱音的隐形眼镜](https://www.bilibili.com/video/BV16J4E6xEYV)》
+- 千早小草《[农农万事屋](https://www.bilibili.com/video/BV1E5cueEEVk)》
+- 果酸子uwu 的 cos 视频《[睡衣爱素](https://www.bilibili.com/video/BV1DXTv6uEKe)》（23.6 万）
+
+**手书**
+
+- 《ROVE -- 我们在爱的战场上漫游》（hero鹤星，BV1GVeQzNEt4）
+- 《【爱素手书】僕だけのBaby》（bakaookami，BV1KUaQzWEPp，评论区「我出生就是为了看粉棕女高谈恋爱」）
+- 《少女是心理变态（乙女はサイコパス）》（秋三池_AkiMiike，BV1aEhZz5EyJ）
+- 《天才恋爱博弈》（新鲜的肉块，BV1caAWz8EsW）
+- 《素世与爱音的千页情书》（鱼干子不吃草，2025-08，四十六万播放）
+- 《おじゃま虫》（十六万播放，原链接已失效）
+- 2025 年 9 月素世生日前后还有一批：《我推的soyorin》（今天也在吹懒羊-）
+- 《爱意藏在视线里》（折骨煮舟）
+- 《Cupid》（七海瑠夏）
+- 《探し物》（秋三池_AkiMiike）
 - **四格**：LYY 的爱素四格，B 站有汉化合集《lyy爱素合集》（猫猫糕汉化，BV1cXkLBHE9r，九万播放）
 - **动画小剧场**：《爱素：不准跟别人讲话！》（欧邓酱，BV1nqJB6cEZY，五十六万播放）、《[爱素]对爱音的占有欲belike：「不许跟别人说话!!!!!」》（ALLEN艾伦SAMA，BV11NHL66EpV，十六万播放）
-- **WebGal / 有声长篇**：《【Mygo/爱素】长崎素世坠入爱河》（-六尾妖姬-，BV1o1ShYjE3A，第一集二十万播放，素世视角，与猫希《野犬与野良猫》是姊妹篇）、《【mygo/爱素】余命十年#IF》（白崎桜，BV1uT4211718，改编自萌战吧 2023 年的同名文）、《【爱素/ansy】我讨厌你，你讨厌我》（长崎爽食爱音，BV1fGmdBBEG4）、《（ansy）爱素の情人节》（_椎名丶真白，BV1BQKZ6LE37）、莺时_- 的《堕》（BV1NWUYBdEng）《521 的「奇怪」蛋糕》（BV1GkG86gEeF）
-- **官方剧情熟肉（续）**：dauuricus 的[《【爱素/官粮】长崎素世八周年卡面剧情》](https://www.bilibili.com/video/BV1C4QXYdEzR)（59.3 万，见 2.10）和[《…mujica EP7后日谈「只是耀眼夺目，在那闪耀日子的尽头」》](https://www.bilibili.com/video/BV1onTizFEVH)（36.3 万，见 2.11）、[《【含爱素】长崎素世2026生日剧情》](https://www.bilibili.com/video/BV1BbLU6rEfV)（2026-05）；尴尬2333 的[《【爱素/官粮】广播剧中爱素独处cut》](https://www.bilibili.com/video/BV1Zx4y1B77n)（18.7 万，把广播剧里爱音和素世独处的一段切了出来，p2 是广播剧原切片）；Our Notes 羁绊剧情[第一章](https://www.bilibili.com/video/BV1nraN6aExR)（dauuricus）和[万圣节留影剧情](https://www.bilibili.com/video/BV1Mxx16VEVS)（星观后）。
-- **官方剧情熟肉 / 语音**：《【爱素/官粮】千早爱音最新卡面剧情「在道路的前方」》（dauuricus，BV1UPW3zXEMt，十二万播放）、《【MyGO!!!!!/官方卡面剧情/下半】长崎素世想要和千早爱音拍照》（QingMu_，BV14A6LYtEWL）、《【中字】MyGO 大阪公演会场限定语音 千早爱音&长崎素世》（無音零，BV1Ti42197Fv，十五万播放）、《【爱素/官粮】秋叶原atre爱素双人语音》（尴尬2333，BV1HXeMeuEHZ）、《【爱素/官粮】MyGO!!!!!ZEPP TOUR 2025东京限定语音》（dauuricus，BV1HQg1zrEvk，十七万播放）
+
+**WebGal / 有声长篇**
+
+- 《【Mygo/爱素】长崎素世坠入爱河》（-六尾妖姬-，BV1o1ShYjE3A，第一集二十万播放，素世视角，与猫希《野犬与野良猫》是姊妹篇）
+- 《【mygo/爱素】余命十年#IF》（白崎桜，BV1uT4211718，改编自萌战吧 2023 年的同名文）
+- 《【爱素/ansy】我讨厌你，你讨厌我》（长崎爽食爱音，BV1fGmdBBEG4）
+- 《（ansy）爱素の情人节》（_椎名丶真白，BV1BQKZ6LE37）
+- 莺时_- 的《堕》（BV1NWUYBdEng）《521 的「奇怪」蛋糕》（BV1GkG86gEeF）
+
+**官方剧情熟肉（续）**
+
+- dauuricus 的[《【爱素/官粮】长崎素世八周年卡面剧情》](https://www.bilibili.com/video/BV1C4QXYdEzR)（59.3 万，见 2.10）和[《…mujica EP7后日谈「只是耀眼夺目，在那闪耀日子的尽头」》](https://www.bilibili.com/video/BV1onTizFEVH)（36.3 万，见 2.11）
+- [《【含爱素】长崎素世2026生日剧情》](https://www.bilibili.com/video/BV1BbLU6rEfV)（2026-05）
+- 尴尬2333 的[《【爱素/官粮】广播剧中爱素独处cut》](https://www.bilibili.com/video/BV1Zx4y1B77n)（18.7 万，把广播剧里爱音和素世独处的一段切了出来，p2 是广播剧原切片）
+- Our Notes 羁绊剧情[第一章](https://www.bilibili.com/video/BV1nraN6aExR)（dauuricus）和[万圣节留影剧情](https://www.bilibili.com/video/BV1Mxx16VEVS)（星观后）
+
+**官方剧情熟肉 / 语音**
+
+- 《【爱素/官粮】千早爱音最新卡面剧情「在道路的前方」》（dauuricus，BV1UPW3zXEMt，十二万播放）
+- 《【MyGO!!!!!/官方卡面剧情/下半】长崎素世想要和千早爱音拍照》（QingMu_，BV14A6LYtEWL）
+- 《【中字】MyGO 大阪公演会场限定语音 千早爱音&长崎素世》（無音零，BV1Ti42197Fv，十五万播放）
+- 《【爱素/官粮】秋叶原atre爱素双人语音》（尴尬2333，BV1HXeMeuEHZ）
+- 《【爱素/官粮】MyGO!!!!!ZEPP TOUR 2025东京限定语音》（dauuricus，BV1HQg1zrEvk，十七万播放）
 
 ### 5.3 文
 
-- B 站专栏：零-死前的百物语《【爱素】剪切线也是线》（2024-05）：「剪切线也是线，断了就系上，我的小拇指可以系上这条线无数次」「就像你喜欢所有的长崎素世，我也喜欢所有的千早爱音」；是落苑喵吖《[ansy]千早爱音和长崎素世的欧洲浪漫恋谭》（2025-02，怀表上刻着「A♡S」）；雾间梦雨《我的丧尸女友》（2025-07 完结）
-- 贴吧：《【mygo/爱素】余命十年》（萌战吧，2023-12）、《【爱音x素世】不速之客》（萌战吧，2023-08）、《【Mygo同人/爱素】思念相片与少女日记》（萌战吧，2023-11，爱音去世后素世读她日记的 BE 向）
-- B 站专栏里的同人文和汉化漫画：不穿裤子的艾克斯《[爱堕之素世](https://www.bilibili.com/read/cv27292397)》（8.4 万阅读）《[是素世的错哦](https://www.bilibili.com/read/cv26869811)》《[事后的迷路](https://www.bilibili.com/read/cv26800026)》；洛猫猫不是猫《她给的实在是太多了》系列（[正篇](https://www.bilibili.com/read/cv26704240)、[之居家](https://www.bilibili.com/read/cv26709650)、[之恋爱与吻](https://www.bilibili.com/read/cv26752908)）、《[死去](https://www.bilibili.com/read/cv26874980)》《[烟火](https://www.bilibili.com/read/cv26794913)》；里芙《[恶作剧的抱抱](https://www.bilibili.com/read/cv27226375)》《[老夫老妻日常拌嘴](https://www.bilibili.com/read/cv26828002)》《[10集前后的爱素](https://www.bilibili.com/read/cv26228534)》；南红枫SRMaple 搬运的わたぬき、ちょくじょう、ひだま 等画师的爱素短漫（[ひだま](https://www.bilibili.com/read/cv27911762)、[サボテンの森々](https://www.bilibili.com/read/cv28804636)）；skywalkerw 的[同人文翻译](https://www.bilibili.com/read/cv26607928)。
-- NGA 同人和安科：《[同人][Mygo!!!!!][爱素]银叶与春之歌》（tid=38026325）、《[ansy]爱素的三十个群聊》（tid=40470685）、《[同人][MYGO!!!!!][爱素/ansy]白夜》（tid=41511557）、《[同人] [MyGO!!!!!] [爱素] 晴时雨》（tid=39321231）、《[安科][迷途之子][颂乐人偶][爱素][侦探？]大侦探下头爱音事件簿》（tid=43831274）、《[安科/安价] [MyGo/Mujica] [爱素][同人] 于万界妄域之中，找寻自己记忆的长崎素世能重寻属于自己的幸福吗?》（tid=46171777）。
+**B 站专栏**
+
+- 零-死前的百物语《【爱素】剪切线也是线》（2024-05）：「剪切线也是线，断了就系上，我的小拇指可以系上这条线无数次」「就像你喜欢所有的长崎素世，我也喜欢所有的千早爱音」
+- 是落苑喵吖《[ansy]千早爱音和长崎素世的欧洲浪漫恋谭》（2025-02，怀表上刻着「A♡S」）
+- 雾间梦雨《我的丧尸女友》（2025-07 完结）
+
+**贴吧**
+
+- 《【mygo/爱素】余命十年》（萌战吧，2023-12）
+- 《【爱音x素世】不速之客》（萌战吧，2023-08）
+- 《【Mygo同人/爱素】思念相片与少女日记》（萌战吧，2023-11，爱音去世后素世读她日记的 BE 向）
+
+**B 站专栏里的同人文和汉化漫画**
+
+- 不穿裤子的艾克斯《[爱堕之素世](https://www.bilibili.com/read/cv27292397)》（8.4 万阅读）《[是素世的错哦](https://www.bilibili.com/read/cv26869811)》《[事后的迷路](https://www.bilibili.com/read/cv26800026)》
+- 洛猫猫不是猫《她给的实在是太多了》系列（[正篇](https://www.bilibili.com/read/cv26704240)、[之居家](https://www.bilibili.com/read/cv26709650)、[之恋爱与吻](https://www.bilibili.com/read/cv26752908)）
+- 《[死去](https://www.bilibili.com/read/cv26874980)》《[烟火](https://www.bilibili.com/read/cv26794913)》
+- 里芙《[恶作剧的抱抱](https://www.bilibili.com/read/cv27226375)》《[老夫老妻日常拌嘴](https://www.bilibili.com/read/cv26828002)》《[10集前后的爱素](https://www.bilibili.com/read/cv26228534)》；南红枫SRMaple 搬运的わたぬき、ちょくじょう
+- ひだま 等画师的爱素短漫（[ひだま](https://www.bilibili.com/read/cv27911762)、[サボテンの森々](https://www.bilibili.com/read/cv28804636)）
+- skywalkerw 的[同人文翻译](https://www.bilibili.com/read/cv26607928)
+
+**NGA 同人和安科**
+
+- 《[同人][Mygo!!!!!][爱素]银叶与春之歌》（tid=38026325）
+- 《[ansy]爱素的三十个群聊》（tid=40470685）
+- 《[同人][MYGO!!!!!][爱素/ansy]白夜》（tid=41511557）
+- 《[同人] [MyGO!!!!!] [爱素] 晴时雨》（tid=39321231）
+- 《[安科][迷途之子][颂乐人偶][爱素][侦探？]大侦探下头爱音事件簿》（tid=43831274）
+- 《[安科/安价] [MyGo/Mujica] [爱素][同人] 于万界妄域之中，找寻自己记忆的长崎素世能重寻属于自己的幸福吗?》（tid=46171777）
 - NGA：《长崎大小姐想让我告白》（素世装作为情所困试探爱音的恋爱喜剧）
 - 晋江文学城：沿途的风《爱素合集》（2025-03 起，短篇合集，素爱素无差）
 - 粉丝站：素年锦音（anon-soyo.love），非官方爱素同人站，收角色资料、磕点整理和作品导航
 
-- **更多 B 站视频（按播放排）**：闪光丸山彩《[双面爽姐（可爱素世合集）](https://www.bilibili.com/video/BV1Db4y1A77E)》（48.1 万播放，2024-01）；得soyo得天下《[【AI爱素】古风合集“误闯天家，劝余放下手中砂”](https://www.bilibili.com/video/BV1TP2gBWEHn)》（30.6 万播放，2025-11）；XCWすごい《[爱素情头](https://www.bilibili.com/video/BV1W1vGeWE5Y)》（29.2 万播放，2024-07）；-sentien《[超爱素甲](https://www.bilibili.com/video/BV1PK4y1a7e3)》（27 万播放，2020-09）；希灵empire《[⚡玉指牵丝，渊涌春水⚡《爱素の牵丝戏》](https://www.bilibili.com/video/BV1Mx7zzDEnB)》（11.7 万播放，2025-06）；某火柴灬灬《[【补】【爱素微TV】多年以后，Soyo轻轻地抚摸着这张照片……](https://www.bilibili.com/video/BV1FwyHBqEvw)》（7.8 万播放，2025-11）；mfr258《[爱素教培本推荐（lz想要，不是我）](https://www.bilibili.com/video/BV1zWzwYkEvz)》（7.4 万播放，2024-11）；爱素推一生《[【爱素】请输入文本](https://www.bilibili.com/video/BV1fEn86NENm)》（7.4 万播放，2026-10）；得soyo得天下《[【古风爱素】《真英雄》“若是真英雄怎会怕，快刀斩乱麻金戈伴铁马”【B萌应援】](https://www.bilibili.com/video/BV1qxMy6kEHF)》（7 万播放，2026-08）；星观后《[【mygo/爱素】素世重生了，但是灰爱音?（上）](https://www.bilibili.com/video/BV14dPAzjEzP)》（6.4 万播放，2026-03）；过客古城《[【MYGO/爱素】余命十年#2(素世视角)](https://www.bilibili.com/video/BV1fe411J77a)》（6.4 万播放，2024-01）；账号已注销《[爱音这撩素世的头发，我真的好喜欢啊，这能磕的吧？爱素好文明](https://www.bilibili.com/video/BV1Fp4y1n7oP)》（5 万播放，2023-08）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 122 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [双面爽姐（可爱素世合集）](https://www.bilibili.com/video/BV1Db4y1A77E) | 闪光丸山彩 | 48.1 万 | 2024-01 |
+| [【AI爱素】古风合集“误闯天家，劝余放下手中砂”](https://www.bilibili.com/video/BV1TP2gBWEHn) | 得soyo得天下 | 30.6 万 | 2025-11 |
+| [爱素情头](https://www.bilibili.com/video/BV1W1vGeWE5Y) | XCWすごい | 29.2 万 | 2024-07 |
+| [超爱素甲](https://www.bilibili.com/video/BV1PK4y1a7e3) | -sentien | 27 万 | 2020-09 |
+| [⚡玉指牵丝，渊涌春水⚡《爱素の牵丝戏》](https://www.bilibili.com/video/BV1Mx7zzDEnB) | 希灵empire | 11.7 万 | 2025-06 |
+| [【补】【爱素微TV】多年以后，Soyo轻轻地抚摸着这张照片……](https://www.bilibili.com/video/BV1FwyHBqEvw) | 某火柴灬灬 | 7.8 万 | 2025-11 |
+| [爱素教培本推荐（lz想要，不是我）](https://www.bilibili.com/video/BV1zWzwYkEvz) | mfr258 | 7.4 万 | 2024-11 |
+| [【爱素】请输入文本](https://www.bilibili.com/video/BV1fEn86NENm) | 爱素推一生 | 7.4 万 | 2026-10 |
+| [【古风爱素】《真英雄》“若是真英雄怎会怕，快刀斩乱麻金戈伴铁马”【B萌应援】](https://www.bilibili.com/video/BV1qxMy6kEHF) | 得soyo得天下 | 7 万 | 2026-08 |
+| [【mygo/爱素】素世重生了，但是灰爱音?（上）](https://www.bilibili.com/video/BV14dPAzjEzP) | 星观后 | 6.4 万 | 2026-03 |
+| [【MYGO/爱素】余命十年#2(素世视角)](https://www.bilibili.com/video/BV1fe411J77a) | 过客古城 | 6.4 万 | 2024-01 |
+| [爱音这撩素世的头发，我真的好喜欢啊，这能磕的吧？爱素好文明](https://www.bilibili.com/video/BV1Fp4y1n7oP) | 账号已注销 | 5 万 | 2023-08 |
 
-- 爱素推一生《[【爱素】我才是1!](https://www.bilibili.com/video/BV15w4VzCEst)》（4.8 万播放，2025-10）
-- 悠游POI《[【爱素】蛋糕](https://www.bilibili.com/video/BV1juScY8Ew5)》（4.7 万播放，2024-11）
-- 某火柴灬灬《[【91r稿件展示】爱素贴贴🫶](https://www.bilibili.com/video/BV1samQBuEys)》（4.7 万播放，2025-12）
-- 账号已注销《[收集了好久的爱素图](https://www.bilibili.com/video/BV1Tu411g7kY)》（4.2 万播放，2023-10）
-- 人间未可知《[【爱素/填词】素世的《精卫》](https://www.bilibili.com/video/BV1QifnBsEJV)》（3.9 万播放，2026-02）
-- 视奸型爱音《[【MyGO】【ansy】【爱素】千早爱音，她躲起来了！](https://www.bilibili.com/video/BV1ZD41eSEPA)》（3.8 万播放，2024-09）
-- 账号已注销《[【爱素】※压抑素世VS※冷淡爱音？直接（）飞！](https://www.bilibili.com/video/BV1yjW4zfEmF)》（3.7 万播放，2025-10）
-- 禅心平常《[「聊聊CP」爱素：虽然剧情没那么推，但也确实有火的潜力](https://www.bilibili.com/video/BV1WKs36NEBB)》（3.6 万播放，2026-11）
-- 民哥wang《[【MyGO/爱素】That Girl  如果我能把爱说出口](https://www.bilibili.com/video/BV1oe411X7Yo)》（3.5 万播放，2023-11）
-- White_AE《[【爱素/全配音】可恶!求婚技能的释放对象对我使用了同样招数......](https://www.bilibili.com/video/BV1LxUCBNELe)》（3.5 万播放，2025-11）
-- 千早小草《[【爱素/七夕特别篇】小素世会梦见粉毛仙女吗](https://www.bilibili.com/video/BV1eCYgeFEo4)》（3.2 万播放，2024-08）
-- YukiAle《[爱素](https://www.bilibili.com/video/BV1NuYqzmELo)》（3.1 万播放，2025-08）
-- 一白鸟合龙《[【爱素】假如千早爱音长出了玉米 ?#4 上](https://www.bilibili.com/video/BV1c4e1zwEw2)》（3.1 万播放，2025-08）
-- 我是爱素份子呐《[【mygo/ansy/爱素】堕化](https://www.bilibili.com/video/BV1ykmfYKEdY)》（3.1 万播放，2024-11）
-- Atl-电子少女企划《[【Mygo二创/爱素】爱音想给素世下药然而自食其果变成蛇女，二人幸终可喜可贺 #1（短篇）](https://www.bilibili.com/video/BV1jpS7BNEKu)》（3 万播放，2025-11）
-- 東佰anon《[【mygo/爱素】单相思（上）](https://www.bilibili.com/video/BV1Q1z4YeES4)》（3 万播放，2024-12）
-- 爱素推一生《[【爱素】吹风机呼呼呼](https://www.bilibili.com/video/BV1Q1Wo63Egm)》（2.9 万播放，2026-11）
-- 爱素推一生《[【爱素】天冷就该看爱素](https://www.bilibili.com/video/BV1mPnR6DEBt)》（2.6 万播放，2026-10）
-- 爱素推一生《[【爱素】女人，我的耐心有限](https://www.bilibili.com/video/BV16d4A61EiX)》（2.6 万播放，2026-11）
-- 爱音爽世了《[【爱素/填词】妄想感伤代偿联盟](https://www.bilibili.com/video/BV1xuVwzwEL7)》（2.5 万播放，2025-05）
-- 得soyo得天下《[我本该命途齐天，唯有破开了天《新·与天齐》【古风爱素】](https://www.bilibili.com/video/BV1RJW26EEaL)》（2.4 万播放，2026-11）
-- 账号已注销《[【爱素】即使分手那么久你也依然爱着我，不是吗？长崎小姐......  分手之后总集篇（重新剪辑配乐）](https://www.bilibili.com/video/BV1VSBZBUEts)》（2.4 万播放，2026-01）
-- 三角初华唯一信仰《[爱素.爱音嫌弃素世脚不干净被踩](https://www.bilibili.com/video/BV1jKgx6hEfs)》（2.2 万播放，2026-07）
-- 视奸型爱音《[【MyGO】【ansy】【爱素】千早爱音，她躲起来了！#11](https://www.bilibili.com/video/BV1VUr3YNEVo)》（2.1 万播放，2025-01）
-- 千早爱邓酱《[爱素情歌：不是因为爱素才想你~](https://www.bilibili.com/video/BV1MpJbzfEv5)》（2 万播放，2025-05）
-- 千早家爱音《[【爱素】盒装圣杯长崎素世（一补）](https://www.bilibili.com/video/BV1FRhXzLEyx)》（1.9 万播放，2025-08）
-- 土豆呼叫地瓜p《[【爱素/全配音】终于拿下美丽的长崎小姐了](https://www.bilibili.com/video/BV1VWuW67EPV)》（1.9 万播放，2026-08）
-- 千早家爱音《[【爱素】邻家少女千早爱音](https://www.bilibili.com/video/BV1nLYdzxEh4)》（1.8 万播放，2025-08）
-- 贝壳雪花《[【爱素/微电影】义无反顾地找到我心中的太阳](https://www.bilibili.com/video/BV1hwKw63Eo4)》（1.8 万播放，2026-07）
-- 星曉汐《[【MyGo/爱素】败犬素世会赢的！#2今日我手震](https://www.bilibili.com/video/BV1BTJHzdEhf)》（1.7 万播放，2025-05）
-- 汉斯咖小啡《[【MyGO/病娇爱素】同谋秘笼](https://www.bilibili.com/video/BV1h9ZiBNEsH)》（1.6 万播放，2026-02）
-- 过客古城《[【MYGO/爱素】耀眼的你 完结](https://www.bilibili.com/video/BV12x421Z7hJ)》（1.6 万播放，2024-02）
-- 回来的废物《[（mygo）（爱素）#4 电休克，不该存在的长崎素世](https://www.bilibili.com/video/BV1Juxf6aEDw)》（1.5 万播放，2026-11）
-- xind_eee《[【爱素/全配音】我没说你不能来我家...](https://www.bilibili.com/video/BV1mAj866Euy)》（1.5 万播放，2026-06）
-- 青卡其BeTa《[【爱素】有点暧昧了](https://www.bilibili.com/video/BV1X2xz6eEpv)》（1.5 万播放，2026-10）
-- 我是爱素份子呐《[【ansy/爱素/mygo】错身巷#2](https://www.bilibili.com/video/BV1AatLeLEHh)》（1.5 万播放，2024-09）
-- 一白鸟合龙《[【爱素/补档】假如千早爱音长出了玉米 ?#5 上](https://www.bilibili.com/video/BV12GHGzEEfD)》（1.4 万播放，2025-10）
-- 黒羽桜鵺SakuYa《[【正经的激奏卡组介绍】爱素LUCK队：教科书般的LUCK爆分流](https://www.bilibili.com/video/BV17UaD6sESP)》（1.2 万播放，2026-10）
-- 华屿听琴弦《[聊天记录(爱素)](https://www.bilibili.com/video/BV1Rnsn61EVo)》（1.2 万播放，2026-11）
-- W汤豆腐W《[【MMD】爱素のChatter Chatter](https://www.bilibili.com/video/BV1oZGY6RExa)》（1.1 万播放，2026-05）
-- 冬栀与天《[♡爱素小图集♡](https://www.bilibili.com/video/BV1bqamzLE7h)》（1.1 万播放，2025-09）
-- 这个会好吃吗《[从夯到拉锐评拉踩爱素的评论](https://www.bilibili.com/video/BV1Ripj6wE8k)》（1 万播放，2026-10）
-- 灰月Haitsuki《[【2026素爱素新春会】爱素的BUCCHIGIRI?!](https://www.bilibili.com/video/BV17PfcB1EmA)》（1 万播放，2026-02）
-- 抽屉里的我《[【FF44】MyGO 场贩漫画开箱~好多爱素~](https://www.bilibili.com/video/BV1EtPieNEWD)》（9755 播放，2025-02）
-- 千早早素世《[【ansy/爱素】落花时节](https://www.bilibili.com/video/BV1kUoKBAEec)》（9256 播放，2026-04）
-- 烈雨蓝影《[（mygo/爱素）永日与残月——破碎人偶的爱之光#剧场版](https://www.bilibili.com/video/BV1qAohYhETu)》（9063 播放，2025-03）
-- 花开富贵爱《[【mygo】爱素到底有没有背着立希偷偷的去约会？](https://www.bilibili.com/video/BV1zp4E6WEs5)》（8741 播放，2026-11）
-- 爱素推一生《[【爱素】说真话会被干嘛](https://www.bilibili.com/video/BV1k5W86mEjh)》（8469 播放，2026-11）
-- yokogaga《[(MyGO/爱素】因为老是当0所以退队的素世](https://www.bilibili.com/video/BV1dpao6iEre)》（8377 播放，2026-09）
-- 千早爱喑子《[【mygo二创/ansy/爱素】静谧之恋#1](https://www.bilibili.com/video/BV1dyLozCEA5)》（7960 播放，2025-04）
-- _椎名丶真白《[「爱素/全配音」偷偷叫老婆被听到了还要说是没听见是什么意思啊](https://www.bilibili.com/video/BV1mq426mEh7)》（7933 播放，2026-08）
-- 不会占卜的先知《[【MyGO二创/爱素】若能于终点站相遇 #01 AfterLife](https://www.bilibili.com/video/BV1JoPEeHEjY)》（7793 播放，2025-02）
-- 南局爱素段《[【Ansy/爱素】甚至连猫的醋都吃的长崎素世](https://www.bilibili.com/video/BV1VGxu6jEFN)》（7776 播放，2026-10）
-- blkgs《[【MyGO/爱素/HE】依存感](https://www.bilibili.com/video/BV1dDANzeEV5)》（7553 播放，2026-03）
-- rxpvovkcyfd《[年轻的素世与成熟的素世（爱素）](https://www.bilibili.com/video/BV1H7Ey65E1A)》（7405 播放，2026-06）
-- L1tbyuside《[【MyGO/爱素/全配音】这种关系的名字是...？](https://www.bilibili.com/video/BV1UQVf6UEXs)》（7278 播放，2026-06）
-- 茶洛只想睡觉《[【Mygo/爱素】同人游戏《迷子公路》PV](https://www.bilibili.com/video/BV1wTcJz5EQe)》（7076 播放，2026-02）
-- 瀣燮xiexie《[【mygo/ansy/爱素/纯糖】爱素生了双胞胎#0](https://www.bilibili.com/video/BV1MSZ9YpEGh)》（6618 播放，2025-04）
-- 若葉睦の吉他《[【mygo二创/爱素】生理性喜欢](https://www.bilibili.com/video/BV1Pzhx6hEzm)》（6086 播放，2026-09）
-- 墨奏Kanade《[［Mygo/贴吧讨论］爱素王朝了？](https://www.bilibili.com/video/BV19L9zYCE1Z)》（5988 播放，2025-03）
-- 比目鱼-flounder-gun《[【mygo/爱素】倘能予你我剩余的梦#1](https://www.bilibili.com/video/BV1pgdoBMEoK)》（5913 播放，2026-04）
-- AN0N_LONDON《[今日爱素](https://www.bilibili.com/video/BV17nx96UE9J)》（5718 播放，2026-11）
-- 华屿听琴弦《[聊天记录(爱素)](https://www.bilibili.com/video/BV19dWh6BEw4)》（5579 播放，2026-11）
-- 墨奏Kanade《[［Mygo/爱素讨论］其实我对“暗恋”不满，是因为它表达了但不全面](https://www.bilibili.com/video/BV1Hg9FYyEad)》（5377 播放，2025-03）
-- 星曉汐《[【Mygo/爱素】项链](https://www.bilibili.com/video/BV1eKAwetEGP)》（5350 播放，2025-02）
-- 凛雨晴灯《[【爱素】想帮队友和好结果她两告白了？](https://www.bilibili.com/video/BV1hHWy6gEQK)》（4919 播放，2026-11）
-- 闲鱼tudou《[【爱素/全配音】你是mygo的吉他手，也是我的吉他手](https://www.bilibili.com/video/BV1sJ8E6TE5M)》（4713 播放，2026-08）
-- 星曉汐《[【mygo/爱素】败犬素世会赢的！完结篇"逃兵"羁绊](https://www.bilibili.com/video/BV1ziiFBsEQ9)》（4517 播放，2026-01）
-- 月下の蓑衣客《[【爱素/ansy】静止钟](https://www.bilibili.com/video/BV1oF8ezLEwt)》（4359 播放，2025-07）
-- 欢喜的眼睛《[魅魔版爱素！魅魔化千早爱音注入黑暗力量给长崎素世将其魅魔化，小两口天天如胶似漆卿卿我我，让我一次爱个go！](https://www.bilibili.com/video/BV1WTVE6tEfn)》（4217 播放，2026-05）
-- 我是爱素份子呐《[【mygo/ansy/爱素】爱音酱和素世酱……不会已经牵手了吧？](https://www.bilibili.com/video/BV1sUW86sE3m)》（4154 播放，2026-11）
-- 赶稿星人赶稿爱《[【爱素小剧场/配音】Soyorin原来这么爱我呀～](https://www.bilibili.com/video/BV1UjJV6qENx)》（4029 播放，2026-06）
-- 华屿听琴弦《[聊天记录(爱素)](https://www.bilibili.com/video/BV1nzsA66EYb)》（3863 播放，2026-11）
-- ansor1n《[【mygo/爱素/ansy/剧情向长篇/he】心锁#1](https://www.bilibili.com/video/BV13DbzzXEyp)》（3529 播放，2025-08）
-- 土豆呼叫地瓜p《[爱素の双人游戏](https://www.bilibili.com/video/BV16tWi6AEXC)》（3495 播放，2026-11）
-- 神烦夜《[【MYGO/爱素】假如爱音带球跑路了十年  #10](https://www.bilibili.com/video/BV1sf4n6qEhk)》（3489 播放，2026-11）
-- 独酌听雨-《[【练习62】爱素-怪盗与警探2](https://www.bilibili.com/video/BV1XcW16kEqH)》（3453 播放，2026-11）
-- 月下の蓑衣客《[【爱素/ansy】敬启：致过去的我们](https://www.bilibili.com/video/BV19RK2zXEZX)》（2802 播放，2025-06）
-- 月下の蓑衣客《[【爱素/ansy】迷路猫（下）](https://www.bilibili.com/video/BV17wKgzWE6N)》（2715 播放，2025-06）
-- 悲伤的鸡《[爱素可真好看，爱音和爽世疯狂贴贴，真不错。](https://www.bilibili.com/video/BV1BFeB64EUA)》（2412 播放，2026-09）
-- 千早受诱零_《[【MyGO/爱素/欢乐向】默契度测试](https://www.bilibili.com/video/BV1M7WP6DEF6)》（2391 播放，2026-11）
-- -寒寒不是憨-《[【ansy/爱素】 桑榆非晚 （上）](https://www.bilibili.com/video/BV1gFWR6NEWh)》（2319 播放，2026-11）
-- 远离鼠标手《[【爱素】让我充充电吧soyorin——](https://www.bilibili.com/video/BV1Z6sc6cEnq)》（2285 播放，2026-11）
-- AG靓仔长的帅《[爱素小剧场II](https://www.bilibili.com/video/BV1CHxj6pEH3)》（2204 播放，2026-10）
-- AnonTokyovo《[【千早爱音x长崎素世】爱素 Trouble Maker](https://www.bilibili.com/video/BV1XiWR6zEeH)》（2188 播放，2026-11）
-- 兔猫锚《[爱素的万圣节🎃【bilibilionly同人扶持计划】](https://www.bilibili.com/video/BV1hcW36yE3e)》（2124 播放，2026-11）
-- 兰yaa《[【爱素原创曲】その繋がるメロディーの永遠](https://www.bilibili.com/video/BV1KnLn65E6g)》（2031 播放，2026-05）
-- 德川sama_qwq《[【爱素/Ansy】聿日箋秋爱素合照是怎么来的？](https://www.bilibili.com/video/BV13Uxt6eEPc)》（1989 播放，2026-11）
-- 隔壁王八先生《[【爱素】最贴的一集](https://www.bilibili.com/video/BV1CHJwzyENJ)》（1986 播放，2025-05）
-- 漂骁扬《[（mygo手书）爱素/ansy 《反正》](https://www.bilibili.com/video/BV1iS421A7db)》（1920 播放，2024-03）
-- 知言Z1yan《[【Mygo/爱素】千早素世想要记录 第三章 爱音，我要嫁给你了对吗](https://www.bilibili.com/video/BV1gtsr6aEXy)》（1880 播放，2026-11）
-- lO_w_Ol《[【MyGo/爱素/mad】 “这是命运的相遇”](https://www.bilibili.com/video/BV1GV8i6NETE)》（1667 播放，2026-08）
-- 哈桑_Channel《[【爱素】错意了的爽世](https://www.bilibili.com/video/BV1VAWs6DEcs)》（1640 播放，2026-11）
-- 一杯咸咸的白开水《[【爱素/cb cp随意】设定上…狗不能吃巧克力…](https://www.bilibili.com/video/BV1UAWR6AE9t)》（1626 播放，2026-11）
-- kyv38《[【爱素】素世送爱音回家之后的故事](https://www.bilibili.com/video/BV1aZnd6YEep)》（1623 播放，2026-10）
-- 莺时_-《[［爱素/ansy］不知道什么视频的视频](https://www.bilibili.com/video/BV1LqWm6dEyW)》（1608 播放，2026-11）
-- 迟钝的雨花《[爱素可真好啊，爽世和爱音可爱的贴贴 。让人感觉很温馨](https://www.bilibili.com/video/BV1GZsz6PEeA)》（1605 播放，2026-11）
-- 白屿k_《[【MyGO/爱素】心墙“你的心有一道墙，但我发现一扇窗。”](https://www.bilibili.com/video/BV1oujGzXE9q)》（1562 播放，2025-05）
-- 开罗市酋长《[【mygo/爱素/微刀】千早爱音奇事：不想继续前进了](https://www.bilibili.com/video/BV1usnG6TEUN)》（1479 播放，2026-10）
-- 这个会好吃吗《[从夯到拉锐评拉踩爱素的评论（2）](https://www.bilibili.com/video/BV1eb4q6AEAe)》（1421 播放，2026-11）
-- 莺时_-《[［爱素/ansy］你就如太阳般照亮我的世界](https://www.bilibili.com/video/BV1Lgsz6KES5)》（1420 播放，2026-11）
-- 远离鼠标手《[【爱素 吸血鬼】午夜甜点❤](https://www.bilibili.com/video/BV1H4436BE6r)》（1395 播放，2026-11）
-- 这知识它进脑子《[正经科普：爱素为什么是对的](https://www.bilibili.com/video/BV1pmpJ6HEXE)》（1360 播放，2026-10）
-- 长梦短怀《[爱素](https://www.bilibili.com/video/BV19r4p6oEBA)》（1303 播放，2026-11）
-- 花狸子大人《[【爱素】排练之后躲在走廊上闲聊的两人【bilibilionly同人扶持计划】](https://www.bilibili.com/video/BV1t5sH6zEqL)》（1299 播放，2026-11）
-- HonorWingsss《[【MyGO】❤【爱素】甜甜的](https://www.bilibili.com/video/BV1wA4m1N7Xx)》（1162 播放，2024-03）
-- 洛_-_竹《[【MyGO/爱素】勇气](https://www.bilibili.com/video/BV1Nz42127g9)》（1104 播放，2024-05）
-- 无敌纯良句句号《[【MyGO/爱素】雨天与粉色暖阳](https://www.bilibili.com/video/BV1ZtWo6XEkx)》（1018 播放，2026-11）
-- 漆黑若夜睦《[爱素小剧场（2）](https://www.bilibili.com/video/BV1GkW362ELx)》（1003 播放，2026-11）
-- 爵士阿侬厨《[【爱素】长崎素世被下药后求千早爱音](https://www.bilibili.com/video/BV1dNW76KEYv)》（974 播放，2026-11）
-- T34不是T-34《[【MyGO!!!!!二创/ansy】不愿与中等朋友相同](https://www.bilibili.com/video/BV1j24B6zECM)》（923 播放，2026-11）
-- 油菜籽之涵《[【爱素】俗套的剧本](https://www.bilibili.com/video/BV1QRWb6hEzR)》（820 播放，2026-11）
-- 我已无心芋泥一嚼膏虾《[【爱素】第三季剧情劲爆流出](https://www.bilibili.com/video/BV1zSjv6CE8g)》（777 播放，2026-06）
-- 自娱唱片《[【MyGO金曲/爱素】可就是谁也替代不了/《在一起》](https://www.bilibili.com/video/BV1bDqxYsEoF)》（776 播放，2024-12）
-- 长崎搜哟林《[初音发表豪文，爱素却嘲笑，这下初音可惨了](https://www.bilibili.com/video/BV1mUWR6hEYz)》（755 播放，2026-11）
-- 北部受悠零《[【mygo/爱素】回家路](https://www.bilibili.com/video/BV16hJR6uEYu)》（692 播放，2026-10）
-- TYYyaiwj《[【爱素】熬夜有害健康](https://www.bilibili.com/video/BV1dQsz6TEsN)》（688 播放，2026-11）
-- 是睦不是小睦《[要吃一休尼爱素啊](https://www.bilibili.com/video/BV1gwWa6vEKC)》（642 播放，2026-11）
-- rxpvovkcyfd《[爱素](https://www.bilibili.com/video/BV1vq5y6dExy)》（620 播放，2026-05）
-- LightningO0o《[爱素 当你](https://www.bilibili.com/video/BV1BqsH69EHZ)》（600 播放，2026-11）
-- 拾散则《[【MYGO 爱素】天下第一好的爱素](https://www.bilibili.com/video/BV1L3sN6qEQ5)》（348 播放，2026-11）
-- 杀一只烈焰雕《[【MyGO/爱素/MAD】心墙](https://www.bilibili.com/video/BV1KtKVe9ELk)》（233 播放，2025-02）
+@[details](另有 122 条)
 
-@[/details]
-
-- **更多专栏（按阅读排）**：里芙《[相爱相杀的爱素](https://www.bilibili.com/read/cv26268268)》（阅读 21917）；幻羽莹殇雪紫蝶琉璃风《[（mygo/爱素）污秽不堪的我](https://www.bilibili.com/read/cv25969497)》（阅读 20757）；洛猫猫不是猫《[【MyGO  爱素】她给的实在是太多了  之白蝴蝶与告白](https://www.bilibili.com/read/cv26893925)》（阅读 18048）；不穿裤子的艾克斯《[【mygo/爱素】18岁的素世（上）](https://www.bilibili.com/read/cv27083627)》（阅读 17380）；不穿裤子的艾克斯《[【mygo/爱素】与爱音的一辈子。](https://www.bilibili.com/read/cv26829136)》（阅读 15962）；里芙《[【爱素】她展露的表情](https://www.bilibili.com/read/cv26940855)》（阅读 15869）；啥都懂的长颈鹿《[挣脱不开的拥抱【爱素】](https://www.bilibili.com/read/cv26456529)》（阅读 14412）；里芙《[【爱素】幸福的吻](https://www.bilibili.com/read/cv26772653)》（阅读 14298）；好梦在何方nanoda《[【mygo/爱素】终将成为你](https://www.bilibili.com/read/cv28365080)》（阅读 12718）；不穿裤子的艾克斯《[【mygo/爱素】长崎素世的追忆。](https://www.bilibili.com/read/cv28239380)》（阅读 12223）；里芙《[【爱素】丹桂的香味](https://www.bilibili.com/read/cv26637548)》（阅读 12088）；洛猫猫不是猫《[【MyGO 爱素】星空迷情](https://www.bilibili.com/read/cv26672107)》（阅读 11977）。
-
-@[details](另有 201 条，同样按阅读排)
-
-- HyToking《[【爱素】小故事两则](https://www.bilibili.com/read/cv26510295)》（阅读 11514）
-- 饮汐也会袖里乾坤《[我记得（爱素ooc）](https://www.bilibili.com/read/cv40717634)》（阅读 11429）
-- 芸草冰《[【MyGO同人】【爱素】冬景雨](https://www.bilibili.com/read/cv27051721)》（阅读 11347）
-- 南红枫SRMaple《[【MyGO!!!!!】【やしげ️】(爱素)同人短漫(重投)](https://www.bilibili.com/read/cv27913728)》（阅读 10012）
-- 不穿裤子的艾克斯《[【mygo/爱素】成为爱人的爱音](https://www.bilibili.com/read/cv26934088)》（阅读 8886）
-- Araki打杂《[【爱素】过去的花与未来的她](https://www.bilibili.com/read/cv26875568)》（阅读 8759）
-- 悲剧over君《[【个人汉化】同居后的爱素(BanG Dream!)(わたぬき)](https://www.bilibili.com/read/cv30475330)》（阅读 7611）
-- skywalkerwen《[【Mygo爱素同人文翻译代发】堕落](https://www.bilibili.com/read/cv26654176)》（阅读 6855）
-- 荞麦粉《[【Mygo/爱素/纯言情/微扭】愛物语（2w+）](https://www.bilibili.com/read/cv42119006)》（阅读 6844）
-- 芸草冰《[【MyGO同人漫画】【爱素】最好的礼物](https://www.bilibili.com/read/cv27407312)》（阅读 6756）
-- skywalkerwen《[【Mygo同人文翻译代发】爱音×素世 你不是孤身一人](https://www.bilibili.com/read/cv26689731)》（阅读 6714）
-- 南红枫SRMaple《[【MyGO!!!!!】【わたぬき】同人短漫「同居二日的爱素」](https://www.bilibili.com/read/cv33256086)》（阅读 6570）
-- Sinogi《[【MyGO!!!!!】【爱素】无法入睡（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv26686448)》（阅读 6432）
-- 南红枫SRMaple《[【MyGO!!!!!】【わたぬき】同人短漫「成年同居爱素」](https://www.bilibili.com/read/cv30523295)》（阅读 6293）
-- Sinogi《[【MyGO!!!!!】爱音×素世短漫（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv26553570)》（阅读 6086）
-- Sinogi《[【MyGO!!!!!】【爱素】留不住的时间（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv27050367)》（阅读 6068）
-- 灰色新月GrayCrescent《[【爱素/素世生贺（筹）/催泪治愈向】长崎素世的七十八个生日 一辈子之后#特辑](https://www.bilibili.com/read/cv41759768)》（阅读 5902）
-- 汐雾影《[MyGO!!!!! 4th Single限定盘封面爱素双人截修](https://www.bilibili.com/read/cv29105665)》（阅读 5853）
-- 南红枫SRMaple《[【MyGO!!!!!】【ひだま】(爱素)同人短漫](https://www.bilibili.com/read/cv27483084)》（阅读 5712）
-- 灰白的花《[【MyGo/爱素】春之神风(6)](https://www.bilibili.com/read/cv41137086)》（阅读 5465）
-- 洛猫猫不是猫《[【MyGO 爱素 万圣活动文】失真](https://www.bilibili.com/read/cv27356296)》（阅读 5347）
-- 缘素子《[【MyGO爱素/超短篇】彼岸呼唤](https://www.bilibili.com/read/cv31043588)》（阅读 5009）
-- 南红枫SRMaple《[【MyGO!!!!!】【わたぬき】(爱素)同人短漫](https://www.bilibili.com/read/cv31358058)》（阅读 4890）
-- 好梦在何方nanoda《[【MyGO/爱素】擅长捉弄的素世同学](https://www.bilibili.com/read/cv27060896)》（阅读 4691）
-- 轮回之焰《[爱素图](https://www.bilibili.com/read/cv31050186)》（阅读 4688）
-- 千早小草《[【爱素】农农万事屋#2素世世有喜欢的人了怎么办？](https://www.bilibili.com/read/cv40705345)》（阅读 4604）
-- 南红枫SRMaple《[【MyGO!!!!!】【わたぬき】(爱素)同人短漫「寒冷的日子」](https://www.bilibili.com/read/cv29854229)》（阅读 4596）
-- 南红枫SRMaple《[【MyGO!!!!!】【わたぬき】(爱素)同人短漫](https://www.bilibili.com/read/cv32322724)》（阅读 4416）
-- 零-死前的百物语《[【爱素】醒来变成小学生](https://www.bilibili.com/read/cv33262077)》（阅读 4396）
-- 季陌寂寞《[【MYGO填词/爱素】惊世一跪惹人笑，从此荣获挺王称号](https://www.bilibili.com/read/cv37041091)》（阅读 4376）
-- 不穿裤子的艾克斯《[【mygo/爱素】18岁的素世（下）](https://www.bilibili.com/read/cv27152914)》（阅读 4343）
-- 方舟骑士ArkadiA《[爱音X素世 无罪可赎](https://www.bilibili.com/read/cv26636204)》（阅读 4307）
-- 江鱼君《[【MyGO同人】【爱素】无可替代](https://www.bilibili.com/read/cv26469249)》（阅读 4200）
-- 洛猫猫不是猫《[【MyGO 爱素】谎花if：大雨不停歇](https://www.bilibili.com/read/cv33185574)》（阅读 4029）
-- 洛猫猫不是猫《[【MyGO 爱素】暮雨、飞鸟](https://www.bilibili.com/read/cv33905822)》（阅读 3975）
-- 希马酋长最不可爱了《[（爱素） 基于一个灵感而诞生的另一个灵感](https://www.bilibili.com/read/cv26897432)》（阅读 3956）
-- Sinogi《[【MyGO!!!!!】【爱素】学习会（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv27196904)》（阅读 3784）
-- 好梦在何方nanoda《[【MyGo/爱素】我们开启的故事](https://www.bilibili.com/read/cv26926860)》（阅读 3460）
-- 灰色新月GrayCrescent《[【爱素/高糖微刀/团魂】一辈子之后#1.5 千早爱音的幸福之问](https://www.bilibili.com/read/cv42176098)》（阅读 3435）
-- 符烨桦《[爱素](https://www.bilibili.com/read/cv41924347)》（阅读 3419）
-- 南红枫SRMaple《[【MyGO!!!!!】【ちょくじょう】(爱素)同人短漫⑧「三明治制作」](https://www.bilibili.com/read/cv27789267)》（阅读 3361）
-- 洛猫猫不是猫《[【MyGO 爱素】意迟迟](https://www.bilibili.com/read/cv38704837)》（阅读 3320）
-- 希马酋长最不可爱了《[（爱音X素世）   随便写写的怪东西](https://www.bilibili.com/read/cv26226875)》（阅读 3102）
-- 零-死前的百物语《[【爱素】何时知女心](https://www.bilibili.com/read/cv38850666)》（阅读 3083）
-- 风追の落叶《[【MyGO 爱素】我早已喜欢上你](https://www.bilibili.com/read/cv26842390)》（阅读 2967）
-- 洛猫猫不是猫《[【MyGO 爱素】利兹与青鸟](https://www.bilibili.com/read/cv38502194)》（阅读 2906）
-- HyToking《[【爱素】小故事两则（二）](https://www.bilibili.com/read/cv27040939)》（阅读 2753）
-- SpringShann《[【MyGO/爱素】淮观终临](https://www.bilibili.com/read/cv31300539)》（阅读 2748）
-- 江鱼君《[【MyGO同人】【爱素】夜谈](https://www.bilibili.com/read/cv26580839)》（阅读 2605）
-- 玉澄渊《[【爱素】宽容](https://www.bilibili.com/read/cv42630394)》（阅读 2530）
-- 黑羽仙洛《[【授权翻译】白昼之萤只是区区虫豸【MyGO】【爱素/ansy】](https://www.bilibili.com/read/cv27914525)》（阅读 2512）
-- 爆浆高松灯《[【MyGO!!!!!】【爱素】【短篇】最后之后](https://www.bilibili.com/read/cv26699664)》（阅读 2504）
-- 江鱼君《[【MyGO同人】【爱素】归国一夜](https://www.bilibili.com/read/cv26380344)》（阅读 2467）
-- 江鱼君《[【MyGO同人】【爱素】【一瞬一瞬】](https://www.bilibili.com/read/cv27010831)》（阅读 2426）
-- 长崎食素素《[爱素](https://www.bilibili.com/read/cv43541411)》（阅读 2402）
-- 希马酋长最不可爱了《[（爱素）  并不存在的童话](https://www.bilibili.com/read/cv31072815)》（阅读 2375）
-- 希马酋长最不可爱了《[（爱音X素世）  基于第11集所衍生出的一个灵感](https://www.bilibili.com/read/cv26351871)》（阅读 2340）
-- 江鱼君《[【MyGO同人】【爱素】托付认可](https://www.bilibili.com/read/cv26807064)》（阅读 2281）
-- 猫头波比《[【Mygo】【爱素】Zauberkoenig（上）](https://www.bilibili.com/read/cv39360992)》（阅读 2234）
-- 黄岩君《[【mygo同人/爱素糖】我们的故事](https://www.bilibili.com/read/cv40946022)》（阅读 2230）
-- We四月糸雨《[【爱素同人】 天气预报](https://www.bilibili.com/read/cv42038557)》（阅读 2181）
-- 爱素食的千早爱1《[【爱素/ansy】我最讨厌的人是千早爱音（1）](https://www.bilibili.com/read/cv34030499)》（阅读 2126）
-- 江鱼君《[【MyGO同人】【爱素】病名为孤独](https://www.bilibili.com/read/cv26425995)》（阅读 2093）
-- 江鱼君《[【MyGO同人】爱素短篇二则](https://www.bilibili.com/read/cv26658614)》（阅读 2090）
-- 瞎剪虾《[那么，我要怎样才能发泄属于我自己的愤怒呢？【爱素】](https://www.bilibili.com/read/cv50215138)》（阅读 1980）
-- 我是铜主任《[【爱音x素世】烂人之恋（1）](https://www.bilibili.com/read/cv26735219)》（阅读 1966）
-- 符文司制《[【mygo/爱素】致爱音的信](https://www.bilibili.com/read/cv32160780)》（阅读 1956）
-- SpringShann《[【爱素/HE】于是长崎素世踏上旅途寻找神隐的爱音。｜“背对背的神隐”](https://www.bilibili.com/read/cv43334916)》（阅读 1886）
-- 南道落花《[【MyGO！！！！！】【爱素】【纯糖】宁和之夜](https://www.bilibili.com/read/cv34481771)》（阅读 1861）
-- 零-死前的百物语《[【爱素】出……出轨？](https://www.bilibili.com/read/cv35512775)》（阅读 1832）
-- 我是咕咕子《[mygo同人/爱素：第二次的回应](https://www.bilibili.com/read/cv29663205)》（阅读 1816）
-- 时雨家绫月《[爱素/ansy 二创 说不出口的话，你与我](https://www.bilibili.com/read/cv41571029)》（阅读 1778）
-- MeeiME《[【玩偶与你】爱素同人漫全本](https://www.bilibili.com/read/cv47112031)》（阅读 1754）
-- 季陌寂寞《[【爱素|曝光】](https://www.bilibili.com/read/cv42487383)》（阅读 1753）
-- 樱小路陽炎《[【爱素】与心爱的你行至世界尽头#1](https://www.bilibili.com/read/cv41859539)》（阅读 1683）
-- 零-死前的百物语《[【爱素】我才不是千早爱音单推人](https://www.bilibili.com/read/cv33623501)》（阅读 1680）
-- 灰色新月GrayCrescent《[【爱素/催泪向/治愈向】一辈子之后#1 银杏叶与樱花瓣（重制版）](https://www.bilibili.com/read/cv41741482)》（阅读 1677）
-- 墨墨捂文《[【Mygo同人/爱素/ansy】放学，捡到一只栗色狐狸](https://www.bilibili.com/read/cv34830079)》（阅读 1677）
-- 符文司制《[【MyGO/爱素】剧场版 穿越时空的恋与至死不渝的爱](https://www.bilibili.com/read/cv39269464)》（阅读 1625）
-- 希马酋长最不可爱了《[『MyGO』 （爱素） 意义不明的怪东西2](https://www.bilibili.com/read/cv28350343)》（阅读 1591）
-- 赶稿星人赶稿爱《[【爱素】魔法少女♥冒险家 到达！钢板城！](https://www.bilibili.com/read/cv47696483)》（阅读 1575）
-- 花火花是火花火《[【MYGO&爱素】以考试作为比较的两人](https://www.bilibili.com/read/cv31171601)》（阅读 1571）
-- 广藿香-一种香草《[【mygo同人】【ansy|爱素】零落泪滴化作雪](https://www.bilibili.com/read/cv28408303)》（阅读 1558）
-- 夜血冥殇《[【MyGO】【爱素】一丘之貉](https://www.bilibili.com/read/cv26899116)》（阅读 1546）
-- Index叶九《[【爱素】渴血症](https://www.bilibili.com/read/cv32008596)》（阅读 1546）
-- 灰色新月GrayCrescent《[【架空/爱素】致化作光明的你](https://www.bilibili.com/read/cv42925796)》（阅读 1526）
-- 灰白的花《[【MyGo/爱素】春之神风(上)](https://www.bilibili.com/read/cv41400668)》（阅读 1473）
-- 零-死前的百物语《[【爱素】于是我成为了长崎素世（下）](https://www.bilibili.com/read/cv28719070)》（阅读 1444）
-- 樱小路陽炎《[【爱素】与心爱的你行至世界尽头#2](https://www.bilibili.com/read/cv41939682)》（阅读 1437）
-- 某科学的对苯二酚《[爱素短篇两则 选餐挑战&过头的玩笑](https://www.bilibili.com/read/cv41094644)》（阅读 1430）
-- 夏影-AIRness《[【MyGO/爱音 x 素世】如果那天晚上爱音遇到了素世](https://www.bilibili.com/read/cv26898758)》（阅读 1415）
-- 我是铜主任《[【爱音x素世】见习死神爱音酱！！（下）](https://www.bilibili.com/read/cv26778239)》（阅读 1365）
-- 零-死前的百物语《[【爱素】于是，我成为了长崎素世（上）](https://www.bilibili.com/read/cv28537132)》（阅读 1305）
-- 饼干_AmeKawa《[【爱素/ansy】相互依靠的迷子](https://www.bilibili.com/read/cv26534554)》（阅读 1296）
-- 零-死前的百物语《[【爱素】生日当天吃了酒心巧克力](https://www.bilibili.com/read/cv39525220)》（阅读 1284）
-- 零-死前的百物语《[【爱素】长崎素世不会唱歌](https://www.bilibili.com/read/cv32461966)》（阅读 1282）
-- _黍黍我呀《[爱素同人短篇《伪装的温度》](https://www.bilibili.com/read/cv43720174)》（阅读 1258）
-- 爱素食的千早爱1《[【爱素/ansy】我最讨厌的人是千早爱音（2）](https://www.bilibili.com/read/cv34081659)》（阅读 1231）
-- 夏影-AIRness《[【MyGO/爱音 x 素世】遗忘](https://www.bilibili.com/read/cv26898678)》（阅读 1215）
-- _黍黍我呀《[爱素同人短篇《伪装的温度》](https://www.bilibili.com/read/cv43730161)》（阅读 1169）
-- 零-死前的百物语《[【爱素】擅长写爱0的长崎素世](https://www.bilibili.com/read/cv34306992)》（阅读 1168）
-- 零-死前的百物语《[【爱素】于是我成为了长崎素世（中）](https://www.bilibili.com/read/cv28580659)》（阅读 1147）
-- 百乐Airy《[【爱素】 习惯](https://www.bilibili.com/read/cv27312529)》（阅读 1141）
-- 我是铜主任《[【爱音x素世】见习死神爱音酱！！（上）](https://www.bilibili.com/read/cv26778011)》（阅读 1105）
-- 零-死前的百物语《[【爱素】爱撒娇的soyorin](https://www.bilibili.com/read/cv36003621)》（阅读 1105）
-- 雑魚大人《[【MyGo!!!!!同人二创/爱素】变小的爱音想要放弃恢复正常（1）](https://www.bilibili.com/read/cv39660760)》（阅读 1070）
-- 枕梦晚眠《[爱素文（soyo第一人称视角）——章二](https://www.bilibili.com/read/cv44919220)》（阅读 1060）
-- 猫猫猫宫《[【mygo/爱素】千早爱音想要喝草莓牛奶#1 上半先行文字版](https://www.bilibili.com/read/cv40092454)》（阅读 1050）
-- 我是铜主任《[【爱音x素世】见习死神爱音酱！！（中）](https://www.bilibili.com/read/cv26778113)》（阅读 1015）
-- 零-死前的百物语《[【爱素】笨蛋才把“喜欢”藏起来](https://www.bilibili.com/read/cv37688585)》（阅读 1005）
-- 鳩轉桜嵐LainHate《[【爱素/心情藏在另一面】](https://www.bilibili.com/read/cv40581134)》（阅读 985）
-- 零-死前的百物语《[【爱素】爱音残响](https://www.bilibili.com/read/cv34454622)》（阅读 949）
-- 快乐沙雕夏琉《[MyGo爱素同人 交换身体的一天](https://www.bilibili.com/read/cv26727151)》（阅读 936）
-- 湖光无毁《[【MYGO/爱素ansy】夏日](https://www.bilibili.com/read/cv27072966)》（阅读 928）
-- 我是咕咕子《[mygo：灵魂互换爱素/爱音家的晚上（5）](https://www.bilibili.com/read/cv35856970)》（阅读 898）
-- 我是咕咕子《[mygo:灵魂互换爱素/第三次的并肩](https://www.bilibili.com/read/cv35083103)》（阅读 896）
-- 符烨桦《[爱素](https://www.bilibili.com/read/cv40136970)》（阅读 889）
-- 我是咕咕子《[mygo/灵魂互换爱素：第四次，同居！](https://www.bilibili.com/read/cv35732776)》（阅读 869）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇3](https://www.bilibili.com/read/cv41196698)》（阅读 862）
-- 睦织墨提斯《[爱素 「同人」](https://www.bilibili.com/read/cv35434589)》（阅读 813）
-- 赶稿星人赶稿爱《[【爱素】爱音突然觉醒吸血鬼，还给素世吸小了?!](https://www.bilibili.com/read/cv50480074)》（阅读 788）
-- 雪夜观星《[雨天（爱素）](https://www.bilibili.com/read/cv26802006)》（阅读 742）
-- 鳩轉桜嵐LainHate《[【爱素/心情藏在另一面】](https://www.bilibili.com/read/cv40573189)》（阅读 715）
-- トワツガイ-百合央《[魔女素世与狗狗爱音 第一章（爱素）](https://www.bilibili.com/read/cv26985192)》（阅读 677）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇1](https://www.bilibili.com/read/cv41168260)》（阅读 623）
-- 符烨桦《[爱素](https://www.bilibili.com/read/cv41492554)》（阅读 602）
-- 赶稿星人赶稿爱《[【爱素】⭐️素世⭐️闪光⭐️](https://www.bilibili.com/read/cv46726802)》（阅读 600）
-- 李问道《[【MyGo同人|OOC】千早爱音和长崎爽世差点结婚了](https://www.bilibili.com/read/cv27833129)》（阅读 597）
-- トワツガイ-百合央《[爱妒忌的素世小姐-做梦篇（爱素）](https://www.bilibili.com/read/cv26913400)》（阅读 594）
-- 邱凌雁《[【ansy/爱素】带着灵魂流浪（2）](https://www.bilibili.com/read/cv27659059)》（阅读 572）
-- トワツガイ-百合央《[君の隣で息をする 爱素隐藏剧情](https://www.bilibili.com/read/cv27754279)》（阅读 571）
-- 土豆丝比尔《[次日清晨的爱素](https://www.bilibili.com/read/cv28238800)》（阅读 544）
-- 希马酋长最不可爱了《[『MyGO』 爱素的简单小短篇](https://www.bilibili.com/read/cv32379367)》（阅读 537）
-- Momster《[【MyGO | 爱素 ansy】 雨过天晴](https://www.bilibili.com/read/cv42153588)》（阅读 504）
-- 千鸟ちどり《[【爱素/ansy】今天开始做妈妈（一）](https://www.bilibili.com/read/cv40811809)》（阅读 488）
-- 邱凌雁《[【ansy/爱素】带着灵魂流浪（3）](https://www.bilibili.com/read/cv27803164)》（阅读 486）
-- 希马酋长最不可爱了《[（爱素） 概念小短篇](https://www.bilibili.com/read/cv33342651)》（阅读 485）
-- 眞縭《[【Mygo|爱素】《曾经的你与现在的我》Chap.11](https://www.bilibili.com/read/cv41608142)》（阅读 438）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇2](https://www.bilibili.com/read/cv41176836)》（阅读 438）
-- Momster《[【MyGO | 爱素 ansy】 我要送你九十九朵玫瑰](https://www.bilibili.com/read/cv42187893)》（阅读 434）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇11](https://www.bilibili.com/read/cv41437766)》（阅读 433）
-- 符文司制《[【MyGO短篇/爱素】爱音的诗歌](https://www.bilibili.com/read/cv33247894)》（阅读 428）
-- 李问道《[【MyGo同人|爱素】暧昧](https://www.bilibili.com/read/cv27730977)》（阅读 420）
-- 安然kaki《[【MyGO/爱素同人】于命运中终将相遇的我们](https://www.bilibili.com/read/cv29087389)》（阅读 417）
-- 羊宫家殃殃《[［爱素／ansy ］单翼](https://www.bilibili.com/read/cv44380253)》（阅读 400）
-- 眞縭《[【Mygo|爱素】《曾经的你与现在的我》Chap.8](https://www.bilibili.com/read/cv41464547)》（阅读 392）
-- 千鸟ちどり《[【爱素/ansy】 二分之一的天空（补档）](https://www.bilibili.com/read/cv40648662)》（阅读 386）
-- Momster《[【MyGO | 爱素 ansy】 只是想听你说爱我](https://www.bilibili.com/read/cv42145846)》（阅读 381）
-- _丛雨_official《[爱素cp小作文](https://www.bilibili.com/read/cv41866819)》（阅读 379）
-- 孤九影墨《[（爱素）喜欢你的眼睛](https://www.bilibili.com/read/cv41113576)》（阅读 375）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇5](https://www.bilibili.com/read/cv41242689)》（阅读 374）
-- Momster《[【MyGO | 爱素 ansy】 深海鱼](https://www.bilibili.com/read/cv42156789)》（阅读 367）
-- 符文司制《[【短篇/爱素】美梦中的人生](https://www.bilibili.com/read/cv33379792)》（阅读 361）
-- 红烧鳗鱼饭_Yukika《[【Mygo/爱素】融雪冬音](https://www.bilibili.com/read/cv41486088)》（阅读 340）
-- K-brot马铃薯面包《[mygo第十集爱素对线](https://www.bilibili.com/read/cv37651564)》（阅读 336）
-- 千鸟ちどり《[【爱素/ansy】掌心拢火（上）](https://www.bilibili.com/read/cv40746956)》（阅读 329）
-- Momster《[【MyGO | 爱素 ansy】 空间迷向](https://www.bilibili.com/read/cv42146030)》（阅读 311）
-- Momster《[【MyGO | 爱素 ansy】 安全距离](https://www.bilibili.com/read/cv42147715)》（阅读 308）
-- DMeower《[【MyGO同人|爱素】月神](https://www.bilibili.com/read/cv34780442)》（阅读 298）
-- 符文司制《[【MyGo/爱素】勇者爱音与魔法师素世（1）](https://www.bilibili.com/read/cv31848147)》（阅读 296）
-- 眞縭《[【Mygo|爱素】《曾经的你与现在的我》Chap.9](https://www.bilibili.com/read/cv41529379)》（阅读 287）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇8](https://www.bilibili.com/read/cv41317417)》（阅读 286）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇4](https://www.bilibili.com/read/cv41220128)》（阅读 285）
-- 符文司制《[【MyGo/爱素】勇者爱音与魔法师素世（2）](https://www.bilibili.com/read/cv31954971)》（阅读 278）
-- 漠山浮路_陈道安《[【BanGdream It's MyGO】【同人】【爱素】《弦和雨夜》](https://www.bilibili.com/read/cv39902914)》（阅读 276）
-- 中子水晶《[【爱素】素世世，我家有猫，会翻跟头！](https://www.bilibili.com/read/cv53589780)》（阅读 271）
-- 符文司制《[【MyGo/爱素】想要独占，想要藏起来（2）](https://www.bilibili.com/read/cv31719001)》（阅读 270）
-- 莫十七-《[「Mygo/Ansy/爱素」我讨厌雨天，但是我更喜欢你](https://www.bilibili.com/read/cv44862457)》（阅读 267）
-- 符文司制《[【爱素】勇者爱音与魔法师素世（3）](https://www.bilibili.com/read/cv32003911)》（阅读 265）
-- -丨啾咪丨-《[【MyGO/爱素】剧场版 穿越时空的恋与至死不渝的爱](https://www.bilibili.com/read/cv39281910)》（阅读 264）
-- Krabs39《[mygo爱素文卡壳，关于soyo的讨论](https://www.bilibili.com/read/cv25902006)》（阅读 262）
-- 学美术七年的养猫萌新《[mygo同人—当乐队只能有五个人是世界规则（爱素向）](https://www.bilibili.com/read/cv40597198)》（阅读 260）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇10](https://www.bilibili.com/read/cv41403923)》（阅读 256）
-- ゚゙八奈见杏菜《[【MyGO｜爱素】：第一次拥抱](https://www.bilibili.com/read/cv50671063)》（阅读 251）
-- ちずる千鶴《[爱素。暴雨。一千七百字短篇](https://www.bilibili.com/read/cv40796292)》（阅读 241）
-- DMeower《[【MyGO同人|爱素】解脱感](https://www.bilibili.com/read/cv34306297)》（阅读 233）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇9](https://www.bilibili.com/read/cv41338365)》（阅读 231）
-- 浅仓透今天吃什么《[【爱素/素爱】候补之人（约4k）](https://www.bilibili.com/read/cv26564443)》（阅读 228）
-- -月下桜-《[【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇7](https://www.bilibili.com/read/cv41300845)》（阅读 224）
-- ValoeColober《[【爱素】千早爱音今天的突然巨大化会震撼长崎素世一整年吗？](https://www.bilibili.com/read/cv41051230)》（阅读 223）
-- 中子水晶《[【爱素】执着于过去，会被俘虏吗](https://www.bilibili.com/read/cv53475904)》（阅读 212）
-- 李问道《[【MyGo同人|爱素】无事生非](https://www.bilibili.com/read/cv28407597)》（阅读 209）
-- スーパーサイヤ三三《[【ANSY/爱素】红茶](https://www.bilibili.com/read/cv28106647)》（阅读 203）
-- DMeower《[【MyGO同人|爱素】安心感](https://www.bilibili.com/read/cv34306295)》（阅读 198）
-- Momster《[【MyGO | 爱素 ansy】 太阳掉进了素世的红茶里](https://www.bilibili.com/read/cv42176187)》（阅读 198）
-- ゚゙八奈见杏菜《[【MyGO｜爱素】：特殊的存在](https://www.bilibili.com/read/cv50818204)》（阅读 192）
-- ゚゙八奈见杏菜《[【MyGO｜爱素（四）】：她的颜色](https://www.bilibili.com/read/cv51217869)》（阅读 172）
-- 符烨桦《[阳光素世和阴暗爱音？](https://www.bilibili.com/read/cv41164524)》（阅读 168）
-- 启哈啊爱音《[【爱素】杂鱼体力素世不会遇知千早爱音帮她强身健体？](https://www.bilibili.com/read/cv42322439)》（阅读 158）
-- 凯Kesidge《[千早爱音的土拨鼠之日 x 长崎素世的月之暗面 剧情解析](https://www.bilibili.com/read/cv50766710)》（阅读 154）
-- 启哈啊爱音《[【爱素】是，素世小姐](https://www.bilibili.com/read/cv41553363)》（阅读 151）
-- 大天才日菜《[MyGO！！！！！【爱素同人】灿若星河之物](https://www.bilibili.com/read/cv36988154)》（阅读 145）
-- ゚゙八奈见杏菜《[【MyGO｜爱素（五）】：此时恰好](https://www.bilibili.com/read/cv51514406)》（阅读 145）
-- 赤勒马《[（爱素）爱人错过](https://www.bilibili.com/read/cv40946664)》（阅读 112）
-- 抹茶猫小猫《[【ansy/爱素/日常】假如爱素都是兽娘](https://www.bilibili.com/read/cv41613549)》（阅读 106）
-- 楹莓_优门《[〖mygo同人/「余爱」#8（爱素）〗](https://www.bilibili.com/read/cv42188319)》（阅读 92）
-- 摸鱼卷毛凉《[【mygo同人/爱素/ansy】那个粉色头发的女孩总是来我家过夜](https://www.bilibili.com/read/cv47838401)》（阅读 73）
-- 牛油幽悠果《[［ansy/爱素］烟火升起前](https://www.bilibili.com/read/cv48842673)》（专栏，同人文，约 4000 字，2026-05）
-- Sinogi《[【MyGO!!!!!】【爱素】早饭（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv33520575)》（专栏，图，2025-02）
-- 南红枫SRMaple《[【MyGO!!!!!】【ちょくじょう】同人短漫⑪「爱素」](https://www.bilibili.com/read/cv29786548)》（专栏，图，2024-01）
-- 江鱼君《[【MyGO同人】【爱素】仪式感](https://www.bilibili.com/read/cv27294952)》（专栏，同人文，约 5000 字，2023-10）
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【爱素】我才是1!](https://www.bilibili.com/video/BV15w4VzCEst) | 爱素推一生 | 4.8 万 | 2025-10 |
+| [【爱素】蛋糕](https://www.bilibili.com/video/BV1juScY8Ew5) | 悠游POI | 4.7 万 | 2024-11 |
+| [【91r稿件展示】爱素贴贴🫶](https://www.bilibili.com/video/BV1samQBuEys) | 某火柴灬灬 | 4.7 万 | 2025-12 |
+| [收集了好久的爱素图](https://www.bilibili.com/video/BV1Tu411g7kY) | 账号已注销 | 4.2 万 | 2023-10 |
+| [【爱素/填词】素世的《精卫》](https://www.bilibili.com/video/BV1QifnBsEJV) | 人间未可知 | 3.9 万 | 2026-02 |
+| [【MyGO】【ansy】【爱素】千早爱音，她躲起来了！](https://www.bilibili.com/video/BV1ZD41eSEPA) | 视奸型爱音 | 3.8 万 | 2024-09 |
+| [【爱素】※压抑素世VS※冷淡爱音？直接（）飞！](https://www.bilibili.com/video/BV1yjW4zfEmF) | 账号已注销 | 3.7 万 | 2025-10 |
+| [「聊聊CP」爱素：虽然剧情没那么推，但也确实有火的潜力](https://www.bilibili.com/video/BV1WKs36NEBB) | 禅心平常 | 3.6 万 | 2026-11 |
+| [【MyGO/爱素】That Girl  如果我能把爱说出口](https://www.bilibili.com/video/BV1oe411X7Yo) | 民哥wang | 3.5 万 | 2023-11 |
+| [【爱素/全配音】可恶!求婚技能的释放对象对我使用了同样招数......](https://www.bilibili.com/video/BV1LxUCBNELe) | White_AE | 3.5 万 | 2025-11 |
+| [【爱素/七夕特别篇】小素世会梦见粉毛仙女吗](https://www.bilibili.com/video/BV1eCYgeFEo4) | 千早小草 | 3.2 万 | 2024-08 |
+| [爱素](https://www.bilibili.com/video/BV1NuYqzmELo) | YukiAle | 3.1 万 | 2025-08 |
+| [【爱素】假如千早爱音长出了玉米 ?#4 上](https://www.bilibili.com/video/BV1c4e1zwEw2) | 一白鸟合龙 | 3.1 万 | 2025-08 |
+| [【mygo/ansy/爱素】堕化](https://www.bilibili.com/video/BV1ykmfYKEdY) | 我是爱素份子呐 | 3.1 万 | 2024-11 |
+| [【Mygo二创/爱素】爱音想给素世下药然而自食其果变成蛇女，二人幸终可喜可贺 #1（短篇）](https://www.bilibili.com/video/BV1jpS7BNEKu) | Atl-电子少女企划 | 3 万 | 2025-11 |
+| [【mygo/爱素】单相思（上）](https://www.bilibili.com/video/BV1Q1z4YeES4) | 東佰anon | 3 万 | 2024-12 |
+| [【爱素】吹风机呼呼呼](https://www.bilibili.com/video/BV1Q1Wo63Egm) | 爱素推一生 | 2.9 万 | 2026-11 |
+| [【爱素】天冷就该看爱素](https://www.bilibili.com/video/BV1mPnR6DEBt) | 爱素推一生 | 2.6 万 | 2026-10 |
+| [【爱素】女人，我的耐心有限](https://www.bilibili.com/video/BV16d4A61EiX) | 爱素推一生 | 2.6 万 | 2026-11 |
+| [【爱素/填词】妄想感伤代偿联盟](https://www.bilibili.com/video/BV1xuVwzwEL7) | 爱音爽世了 | 2.5 万 | 2025-05 |
+| [我本该命途齐天，唯有破开了天《新·与天齐》【古风爱素】](https://www.bilibili.com/video/BV1RJW26EEaL) | 得soyo得天下 | 2.4 万 | 2026-11 |
+| [【爱素】即使分手那么久你也依然爱着我，不是吗？长崎小姐......  分手之后总集篇（重新剪辑配乐）](https://www.bilibili.com/video/BV1VSBZBUEts) | 账号已注销 | 2.4 万 | 2026-01 |
+| [爱素.爱音嫌弃素世脚不干净被踩](https://www.bilibili.com/video/BV1jKgx6hEfs) | 三角初华唯一信仰 | 2.2 万 | 2026-07 |
+| [【MyGO】【ansy】【爱素】千早爱音，她躲起来了！#11](https://www.bilibili.com/video/BV1VUr3YNEVo) | 视奸型爱音 | 2.1 万 | 2025-01 |
+| [爱素情歌：不是因为爱素才想你~](https://www.bilibili.com/video/BV1MpJbzfEv5) | 千早爱邓酱 | 2 万 | 2025-05 |
+| [【爱素】盒装圣杯长崎素世（一补）](https://www.bilibili.com/video/BV1FRhXzLEyx) | 千早家爱音 | 1.9 万 | 2025-08 |
+| [【爱素/全配音】终于拿下美丽的长崎小姐了](https://www.bilibili.com/video/BV1VWuW67EPV) | 土豆呼叫地瓜p | 1.9 万 | 2026-08 |
+| [【爱素】邻家少女千早爱音](https://www.bilibili.com/video/BV1nLYdzxEh4) | 千早家爱音 | 1.8 万 | 2025-08 |
+| [【爱素/微电影】义无反顾地找到我心中的太阳](https://www.bilibili.com/video/BV1hwKw63Eo4) | 贝壳雪花 | 1.8 万 | 2026-07 |
+| [【MyGo/爱素】败犬素世会赢的！#2今日我手震](https://www.bilibili.com/video/BV1BTJHzdEhf) | 星曉汐 | 1.7 万 | 2025-05 |
+| [【MyGO/病娇爱素】同谋秘笼](https://www.bilibili.com/video/BV1h9ZiBNEsH) | 汉斯咖小啡 | 1.6 万 | 2026-02 |
+| [【MYGO/爱素】耀眼的你 完结](https://www.bilibili.com/video/BV12x421Z7hJ) | 过客古城 | 1.6 万 | 2024-02 |
+| [（mygo）（爱素）#4 电休克，不该存在的长崎素世](https://www.bilibili.com/video/BV1Juxf6aEDw) | 回来的废物 | 1.5 万 | 2026-11 |
+| [【爱素/全配音】我没说你不能来我家...](https://www.bilibili.com/video/BV1mAj866Euy) | xind_eee | 1.5 万 | 2026-06 |
+| [【爱素】有点暧昧了](https://www.bilibili.com/video/BV1X2xz6eEpv) | 青卡其BeTa | 1.5 万 | 2026-10 |
+| [【ansy/爱素/mygo】错身巷#2](https://www.bilibili.com/video/BV1AatLeLEHh) | 我是爱素份子呐 | 1.5 万 | 2024-09 |
+| [【爱素/补档】假如千早爱音长出了玉米 ?#5 上](https://www.bilibili.com/video/BV12GHGzEEfD) | 一白鸟合龙 | 1.4 万 | 2025-10 |
+| [【正经的激奏卡组介绍】爱素LUCK队：教科书般的LUCK爆分流](https://www.bilibili.com/video/BV17UaD6sESP) | 黒羽桜鵺SakuYa | 1.2 万 | 2026-10 |
+| [聊天记录(爱素)](https://www.bilibili.com/video/BV1Rnsn61EVo) | 华屿听琴弦 | 1.2 万 | 2026-11 |
+| [【MMD】爱素のChatter Chatter](https://www.bilibili.com/video/BV1oZGY6RExa) | W汤豆腐W | 1.1 万 | 2026-05 |
+| [♡爱素小图集♡](https://www.bilibili.com/video/BV1bqamzLE7h) | 冬栀与天 | 1.1 万 | 2025-09 |
+| [从夯到拉锐评拉踩爱素的评论](https://www.bilibili.com/video/BV1Ripj6wE8k) | 这个会好吃吗 | 1 万 | 2026-10 |
+| [【2026素爱素新春会】爱素的BUCCHIGIRI?!](https://www.bilibili.com/video/BV17PfcB1EmA) | 灰月Haitsuki | 1 万 | 2026-02 |
+| [【FF44】MyGO 场贩漫画开箱~好多爱素~](https://www.bilibili.com/video/BV1EtPieNEWD) | 抽屉里的我 | 9755 | 2025-02 |
+| [【ansy/爱素】落花时节](https://www.bilibili.com/video/BV1kUoKBAEec) | 千早早素世 | 9256 | 2026-04 |
+| [（mygo/爱素）永日与残月——破碎人偶的爱之光#剧场版](https://www.bilibili.com/video/BV1qAohYhETu) | 烈雨蓝影 | 9063 | 2025-03 |
+| [【mygo】爱素到底有没有背着立希偷偷的去约会？](https://www.bilibili.com/video/BV1zp4E6WEs5) | 花开富贵爱 | 8741 | 2026-11 |
+| [【爱素】说真话会被干嘛](https://www.bilibili.com/video/BV1k5W86mEjh) | 爱素推一生 | 8469 | 2026-11 |
+| [(MyGO/爱素】因为老是当0所以退队的素世](https://www.bilibili.com/video/BV1dpao6iEre) | yokogaga | 8377 | 2026-09 |
+| [【mygo二创/ansy/爱素】静谧之恋#1](https://www.bilibili.com/video/BV1dyLozCEA5) | 千早爱喑子 | 7960 | 2025-04 |
+| [「爱素/全配音」偷偷叫老婆被听到了还要说是没听见是什么意思啊](https://www.bilibili.com/video/BV1mq426mEh7) | _椎名丶真白 | 7933 | 2026-08 |
+| [【MyGO二创/爱素】若能于终点站相遇 #01 AfterLife](https://www.bilibili.com/video/BV1JoPEeHEjY) | 不会占卜的先知 | 7793 | 2025-02 |
+| [【Ansy/爱素】甚至连猫的醋都吃的长崎素世](https://www.bilibili.com/video/BV1VGxu6jEFN) | 南局爱素段 | 7776 | 2026-10 |
+| [【MyGO/爱素/HE】依存感](https://www.bilibili.com/video/BV1dDANzeEV5) | blkgs | 7553 | 2026-03 |
+| [年轻的素世与成熟的素世（爱素）](https://www.bilibili.com/video/BV1H7Ey65E1A) | rxpvovkcyfd | 7405 | 2026-06 |
+| [【MyGO/爱素/全配音】这种关系的名字是...？](https://www.bilibili.com/video/BV1UQVf6UEXs) | L1tbyuside | 7278 | 2026-06 |
+| [【Mygo/爱素】同人游戏《迷子公路》PV](https://www.bilibili.com/video/BV1wTcJz5EQe) | 茶洛只想睡觉 | 7076 | 2026-02 |
+| [【mygo/ansy/爱素/纯糖】爱素生了双胞胎#0](https://www.bilibili.com/video/BV1MSZ9YpEGh) | 瀣燮xiexie | 6618 | 2025-04 |
+| [【mygo二创/爱素】生理性喜欢](https://www.bilibili.com/video/BV1Pzhx6hEzm) | 若葉睦の吉他 | 6086 | 2026-09 |
+| [［Mygo/贴吧讨论］爱素王朝了？](https://www.bilibili.com/video/BV19L9zYCE1Z) | 墨奏Kanade | 5988 | 2025-03 |
+| [【mygo/爱素】倘能予你我剩余的梦#1](https://www.bilibili.com/video/BV1pgdoBMEoK) | 比目鱼-flounder-gun | 5913 | 2026-04 |
+| [今日爱素](https://www.bilibili.com/video/BV17nx96UE9J) | AN0N_LONDON | 5718 | 2026-11 |
+| [聊天记录(爱素)](https://www.bilibili.com/video/BV19dWh6BEw4) | 华屿听琴弦 | 5579 | 2026-11 |
+| [［Mygo/爱素讨论］其实我对“暗恋”不满，是因为它表达了但不全面](https://www.bilibili.com/video/BV1Hg9FYyEad) | 墨奏Kanade | 5377 | 2025-03 |
+| [【Mygo/爱素】项链](https://www.bilibili.com/video/BV1eKAwetEGP) | 星曉汐 | 5350 | 2025-02 |
+| [【爱素】想帮队友和好结果她两告白了？](https://www.bilibili.com/video/BV1hHWy6gEQK) | 凛雨晴灯 | 4919 | 2026-11 |
+| [【爱素/全配音】你是mygo的吉他手，也是我的吉他手](https://www.bilibili.com/video/BV1sJ8E6TE5M) | 闲鱼tudou | 4713 | 2026-08 |
+| [【mygo/爱素】败犬素世会赢的！完结篇"逃兵"羁绊](https://www.bilibili.com/video/BV1ziiFBsEQ9) | 星曉汐 | 4517 | 2026-01 |
+| [【爱素/ansy】静止钟](https://www.bilibili.com/video/BV1oF8ezLEwt) | 月下の蓑衣客 | 4359 | 2025-07 |
+| [魅魔版爱素！魅魔化千早爱音注入黑暗力量给长崎素世将其魅魔化，小两口天天如胶似漆卿卿我我，让我一次爱个go！](https://www.bilibili.com/video/BV1WTVE6tEfn) | 欢喜的眼睛 | 4217 | 2026-05 |
+| [【mygo/ansy/爱素】爱音酱和素世酱……不会已经牵手了吧？](https://www.bilibili.com/video/BV1sUW86sE3m) | 我是爱素份子呐 | 4154 | 2026-11 |
+| [【爱素小剧场/配音】Soyorin原来这么爱我呀～](https://www.bilibili.com/video/BV1UjJV6qENx) | 赶稿星人赶稿爱 | 4029 | 2026-06 |
+| [聊天记录(爱素)](https://www.bilibili.com/video/BV1nzsA66EYb) | 华屿听琴弦 | 3863 | 2026-11 |
+| [【mygo/爱素/ansy/剧情向长篇/he】心锁#1](https://www.bilibili.com/video/BV13DbzzXEyp) | ansor1n | 3529 | 2025-08 |
+| [爱素の双人游戏](https://www.bilibili.com/video/BV16tWi6AEXC) | 土豆呼叫地瓜p | 3495 | 2026-11 |
+| [【MYGO/爱素】假如爱音带球跑路了十年  #10](https://www.bilibili.com/video/BV1sf4n6qEhk) | 神烦夜 | 3489 | 2026-11 |
+| [【练习62】爱素-怪盗与警探2](https://www.bilibili.com/video/BV1XcW16kEqH) | 独酌听雨- | 3453 | 2026-11 |
+| [【爱素/ansy】敬启：致过去的我们](https://www.bilibili.com/video/BV19RK2zXEZX) | 月下の蓑衣客 | 2802 | 2025-06 |
+| [【爱素/ansy】迷路猫（下）](https://www.bilibili.com/video/BV17wKgzWE6N) | 月下の蓑衣客 | 2715 | 2025-06 |
+| [爱素可真好看，爱音和爽世疯狂贴贴，真不错。](https://www.bilibili.com/video/BV1BFeB64EUA) | 悲伤的鸡 | 2412 | 2026-09 |
+| [【MyGO/爱素/欢乐向】默契度测试](https://www.bilibili.com/video/BV1M7WP6DEF6) | 千早受诱零_ | 2391 | 2026-11 |
+| [【ansy/爱素】 桑榆非晚 （上）](https://www.bilibili.com/video/BV1gFWR6NEWh) | -寒寒不是憨- | 2319 | 2026-11 |
+| [【爱素】让我充充电吧soyorin——](https://www.bilibili.com/video/BV1Z6sc6cEnq) | 远离鼠标手 | 2285 | 2026-11 |
+| [爱素小剧场II](https://www.bilibili.com/video/BV1CHxj6pEH3) | AG靓仔长的帅 | 2204 | 2026-10 |
+| [【千早爱音x长崎素世】爱素 Trouble Maker](https://www.bilibili.com/video/BV1XiWR6zEeH) | AnonTokyovo | 2188 | 2026-11 |
+| [爱素的万圣节🎃【bilibilionly同人扶持计划】](https://www.bilibili.com/video/BV1hcW36yE3e) | 兔猫锚 | 2124 | 2026-11 |
+| [【爱素原创曲】その繋がるメロディーの永遠](https://www.bilibili.com/video/BV1KnLn65E6g) | 兰yaa | 2031 | 2026-05 |
+| [【爱素/Ansy】聿日箋秋爱素合照是怎么来的？](https://www.bilibili.com/video/BV13Uxt6eEPc) | 德川sama_qwq | 1989 | 2026-11 |
+| [【爱素】最贴的一集](https://www.bilibili.com/video/BV1CHJwzyENJ) | 隔壁王八先生 | 1986 | 2025-05 |
+| [（mygo手书）爱素/ansy 《反正》](https://www.bilibili.com/video/BV1iS421A7db) | 漂骁扬 | 1920 | 2024-03 |
+| [【Mygo/爱素】千早素世想要记录 第三章 爱音，我要嫁给你了对吗](https://www.bilibili.com/video/BV1gtsr6aEXy) | 知言Z1yan | 1880 | 2026-11 |
+| [【MyGo/爱素/mad】 “这是命运的相遇”](https://www.bilibili.com/video/BV1GV8i6NETE) | lO_w_Ol | 1667 | 2026-08 |
+| [【爱素】错意了的爽世](https://www.bilibili.com/video/BV1VAWs6DEcs) | 哈桑_Channel | 1640 | 2026-11 |
+| [【爱素/cb cp随意】设定上…狗不能吃巧克力…](https://www.bilibili.com/video/BV1UAWR6AE9t) | 一杯咸咸的白开水 | 1626 | 2026-11 |
+| [【爱素】素世送爱音回家之后的故事](https://www.bilibili.com/video/BV1aZnd6YEep) | kyv38 | 1623 | 2026-10 |
+| [［爱素/ansy］不知道什么视频的视频](https://www.bilibili.com/video/BV1LqWm6dEyW) | 莺时_- | 1608 | 2026-11 |
+| [爱素可真好啊，爽世和爱音可爱的贴贴 。让人感觉很温馨](https://www.bilibili.com/video/BV1GZsz6PEeA) | 迟钝的雨花 | 1605 | 2026-11 |
+| [【MyGO/爱素】心墙“你的心有一道墙，但我发现一扇窗。”](https://www.bilibili.com/video/BV1oujGzXE9q) | 白屿k_ | 1562 | 2025-05 |
+| [【mygo/爱素/微刀】千早爱音奇事：不想继续前进了](https://www.bilibili.com/video/BV1usnG6TEUN) | 开罗市酋长 | 1479 | 2026-10 |
+| [从夯到拉锐评拉踩爱素的评论（2）](https://www.bilibili.com/video/BV1eb4q6AEAe) | 这个会好吃吗 | 1421 | 2026-11 |
+| [［爱素/ansy］你就如太阳般照亮我的世界](https://www.bilibili.com/video/BV1Lgsz6KES5) | 莺时_- | 1420 | 2026-11 |
+| [【爱素 吸血鬼】午夜甜点❤](https://www.bilibili.com/video/BV1H4436BE6r) | 远离鼠标手 | 1395 | 2026-11 |
+| [正经科普：爱素为什么是对的](https://www.bilibili.com/video/BV1pmpJ6HEXE) | 这知识它进脑子 | 1360 | 2026-10 |
+| [爱素](https://www.bilibili.com/video/BV19r4p6oEBA) | 长梦短怀 | 1303 | 2026-11 |
+| [【爱素】排练之后躲在走廊上闲聊的两人【bilibilionly同人扶持计划】](https://www.bilibili.com/video/BV1t5sH6zEqL) | 花狸子大人 | 1299 | 2026-11 |
+| [【MyGO】❤【爱素】甜甜的](https://www.bilibili.com/video/BV1wA4m1N7Xx) | HonorWingsss | 1162 | 2024-03 |
+| [【MyGO/爱素】勇气](https://www.bilibili.com/video/BV1Nz42127g9) | 洛_-_竹 | 1104 | 2024-05 |
+| [【MyGO/爱素】雨天与粉色暖阳](https://www.bilibili.com/video/BV1ZtWo6XEkx) | 无敌纯良句句号 | 1018 | 2026-11 |
+| [爱素小剧场（2）](https://www.bilibili.com/video/BV1GkW362ELx) | 漆黑若夜睦 | 1003 | 2026-11 |
+| [【爱素】长崎素世被下药后求千早爱音](https://www.bilibili.com/video/BV1dNW76KEYv) | 爵士阿侬厨 | 974 | 2026-11 |
+| [【MyGO!!!!!二创/ansy】不愿与中等朋友相同](https://www.bilibili.com/video/BV1j24B6zECM) | T34不是T-34 | 923 | 2026-11 |
+| [【爱素】俗套的剧本](https://www.bilibili.com/video/BV1QRWb6hEzR) | 油菜籽之涵 | 820 | 2026-11 |
+| [【爱素】第三季剧情劲爆流出](https://www.bilibili.com/video/BV1zSjv6CE8g) | 我已无心芋泥一嚼膏虾 | 777 | 2026-06 |
+| [【MyGO金曲/爱素】可就是谁也替代不了/《在一起》](https://www.bilibili.com/video/BV1bDqxYsEoF) | 自娱唱片 | 776 | 2024-12 |
+| [初音发表豪文，爱素却嘲笑，这下初音可惨了](https://www.bilibili.com/video/BV1mUWR6hEYz) | 长崎搜哟林 | 755 | 2026-11 |
+| [【mygo/爱素】回家路](https://www.bilibili.com/video/BV16hJR6uEYu) | 北部受悠零 | 692 | 2026-10 |
+| [【爱素】熬夜有害健康](https://www.bilibili.com/video/BV1dQsz6TEsN) | TYYyaiwj | 688 | 2026-11 |
+| [要吃一休尼爱素啊](https://www.bilibili.com/video/BV1gwWa6vEKC) | 是睦不是小睦 | 642 | 2026-11 |
+| [爱素](https://www.bilibili.com/video/BV1vq5y6dExy) | rxpvovkcyfd | 620 | 2026-05 |
+| [爱素 当你](https://www.bilibili.com/video/BV1BqsH69EHZ) | LightningO0o | 600 | 2026-11 |
+| [【MYGO 爱素】天下第一好的爱素](https://www.bilibili.com/video/BV1L3sN6qEQ5) | 拾散则 | 348 | 2026-11 |
+| [【MyGO/爱素/MAD】心墙](https://www.bilibili.com/video/BV1KtKVe9ELk) | 杀一只烈焰雕 | 233 | 2025-02 |
 
 @[/details]
 
-- **更多 pixiv 作品（按收藏排）**：ちょくじょう《[MyGOまんが　ねむれない](https://www.pixiv.net/artworks/111905255)》（收藏 3009）；ちょくじょう《[Mygoまんが　あのそよ](https://www.pixiv.net/artworks/111659518)》（收藏 2651）；xian_ovo《[ansy](https://www.pixiv.net/artworks/119497278)》（收藏 2097）；ちょくじょう《[MyGOまんが　勉強会](https://www.pixiv.net/artworks/112697389)》（收藏 1879）；ちょくじょう《[MyGOまんが　朝ごはん](https://www.pixiv.net/artworks/117432025)》（收藏 1726）；ちょくじょう《[MyGOまんが　残せない](https://www.pixiv.net/artworks/112403272)》（收藏 1439）；时一兹《[ansy](https://www.pixiv.net/artworks/136918251)》（收藏 589）；腹内《[无题](https://www.pixiv.net/artworks/151521989)》（收藏 413）；V2Rockit《[编织的命运](https://www.pixiv.net/artworks/137696025)》（收藏 304）；兔猫锚《[爱素的万圣节🎃](https://www.pixiv.net/artworks/151914754)》（收藏 302）；TGrpF《[烟花下的二人](https://www.pixiv.net/artworks/141286886)》（收藏 274）。
+**更多专栏**（按阅读排）
 
-- **更多 NGA 帖子（按发布时间排）**：《[【安科/安价】【爱素】【COC】【MYGO+Avemijika】 迷子们和人偶们正在当调查员 (失去记忆的场所准备中)](https://bbs.nga.cn/read.php?tid=46320688)》（同人文，2026-03）；《[【讨论】素世也爱音了？](https://bbs.nga.cn/read.php?tid=43730530)》（讨论帖，2025-04）；《[【闲聊】爱素氵，恭喜多首的怪物主副tag携手突破合计500万浏览量](https://bbs.nga.cn/read.php?tid=43881275)》（讨论帖，2025-04）；《[【吐槽】关于爱素关系和二创入脑](https://bbs.nga.cn/read.php?tid=43411997)》（讨论帖，2025-03）；《[【假药】爱素铁暗恋假药算是让爱音变成素世心里的第一顺位了吧](https://bbs.nga.cn/read.php?tid=43419843)》（讨论帖，2025-03）；《[【整活】我宣布"铁暗恋说"为爱素里程碑级别的理论](https://bbs.nga.cn/read.php?tid=43420087)》（讨论帖，2025-03）；《[【假药】【推测】【讨论】柿本或许真的在第七集参入了他对爱素的理解](https://bbs.nga.cn/read.php?tid=43430802)》（解析，2025-03）；《[【讨论】我发现有人对爱素是真的带点恨在里面啊](https://bbs.nga.cn/read.php?tid=43434507)》（讨论帖，2025-03）；《[【讨论】【疑问】【闲聊】想问问各位对爱素关系的看法？](https://bbs.nga.cn/read.php?tid=43443776)》（讨论帖，2025-03）；《[【疑问】 云观众问一下为什么剧情里祥子对所有人的魅力这么高，以及为什么爱素CP热度这么高？](https://bbs.nga.cn/read.php?tid=43469376)》（讨论帖，2025-03）；《[【闲聊】【讨论】来点爱素新剧情](https://bbs.nga.cn/read.php?tid=43547678)》（讨论帖，2025-03）；《[【搬运】爱素婚纱照cosplay](https://bbs.nga.cn/read.php?tid=43577238)》（图，2025-03）。
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [相爱相杀的爱素](https://www.bilibili.com/read/cv26268268) | 里芙 | 21917 |
+| [（mygo/爱素）污秽不堪的我](https://www.bilibili.com/read/cv25969497) | 幻羽莹殇雪紫蝶琉璃风 | 20757 |
+| [【MyGO  爱素】她给的实在是太多了  之白蝴蝶与告白](https://www.bilibili.com/read/cv26893925) | 洛猫猫不是猫 | 18048 |
+| [【mygo/爱素】18岁的素世（上）](https://www.bilibili.com/read/cv27083627) | 不穿裤子的艾克斯 | 17380 |
+| [【mygo/爱素】与爱音的一辈子。](https://www.bilibili.com/read/cv26829136) | 不穿裤子的艾克斯 | 15962 |
+| [【爱素】她展露的表情](https://www.bilibili.com/read/cv26940855) | 里芙 | 15869 |
+| [挣脱不开的拥抱【爱素】](https://www.bilibili.com/read/cv26456529) | 啥都懂的长颈鹿 | 14412 |
+| [【爱素】幸福的吻](https://www.bilibili.com/read/cv26772653) | 里芙 | 14298 |
+| [【mygo/爱素】终将成为你](https://www.bilibili.com/read/cv28365080) | 好梦在何方nanoda | 12718 |
+| [【mygo/爱素】长崎素世的追忆。](https://www.bilibili.com/read/cv28239380) | 不穿裤子的艾克斯 | 12223 |
+| [【爱素】丹桂的香味](https://www.bilibili.com/read/cv26637548) | 里芙 | 12088 |
+| [【MyGO 爱素】星空迷情](https://www.bilibili.com/read/cv26672107) | 洛猫猫不是猫 | 11977 |
 
-@[details](另有 13 条，同样按发布时间排)
+@[details](另有 201 条)
 
-- 《[【讨论】听说独角兽嗑爱素，柿本黑爱素](https://bbs.nga.cn/read.php?tid=43419255)》（讨论帖，2025-03）
-- 《[【讨论】 有无哪个大手子告诉我爱素的嗑点到底在哪？](https://bbs.nga.cn/read.php?tid=43293875)》（讨论帖，2025-02）
-- 《[【讨论】很好奇为什么会有人会觉得爱音和素世关系很好啊？](https://bbs.nga.cn/read.php?tid=43296653)》（讨论帖，2025-02）
-- 《[【讨论】 真的很佩服那些爱素太太](https://bbs.nga.cn/read.php?tid=43317176)》（讨论帖，2025-02）
-- 《[【吐槽氵】之前看二创以为素世心里爱音第一顺位](https://bbs.nga.cn/read.php?tid=43349299)》（讨论帖，2025-02）
-- 《[怎么在母鸡卡里也有爱素吃【Mujica】【略剧透】](https://bbs.nga.cn/read.php?tid=42913820)》（讨论帖，2025-01）
-- 《[【Mygo】爱素感觉有点立不住啊](https://bbs.nga.cn/read.php?tid=43009648)》（讨论帖，2025-01）
-- 《[mygo氵，不懂就问，二创为啥这么多爱素啊](https://bbs.nga.cn/read.php?tid=41136900)》（讨论帖，2024-08）
-- 《[【mygo】【爱素】自称爱音与长崎素世](https://bbs.nga.cn/read.php?tid=39580558)》（同人文，约 3000 字，2024-03）
-- 《[【爱素】长崎大小姐想让我告白](https://bbs.nga.cn/read.php?tid=39314314)》（同人文，约 6000 字，2024-02）
-- 《[【mygo同人漫画】【爱素糖】最好的礼物](https://bbs.nga.cn/read.php?tid=38237578)》（图，2023-11）
-- 《[(爱素)mygo 千早爱音，被花包围](https://bbs.nga.cn/read.php?tid=38200977)》（同人文，约 5000 字，2023-10）
-- 《[【mygo氵】爱音之后如何和soyo和解？](https://bbs.nga.cn/read.php?tid=37348632)》（讨论帖，2023-08）
+| 作品 | 作者 | 阅读 | 日期 |
+|---|---|---|---|
+| [【爱素】小故事两则](https://www.bilibili.com/read/cv26510295) | HyToking | 11514 |  |
+| [我记得（爱素ooc）](https://www.bilibili.com/read/cv40717634) | 饮汐也会袖里乾坤 | 11429 |  |
+| [【MyGO同人】【爱素】冬景雨](https://www.bilibili.com/read/cv27051721) | 芸草冰 | 11347 |  |
+| [【MyGO!!!!!】【やしげ️】(爱素)同人短漫(重投)](https://www.bilibili.com/read/cv27913728) | 南红枫SRMaple | 10012 |  |
+| [【mygo/爱素】成为爱人的爱音](https://www.bilibili.com/read/cv26934088) | 不穿裤子的艾克斯 | 8886 |  |
+| [【爱素】过去的花与未来的她](https://www.bilibili.com/read/cv26875568) | Araki打杂 | 8759 |  |
+| [【个人汉化】同居后的爱素(BanG Dream!)(わたぬき)](https://www.bilibili.com/read/cv30475330) | 悲剧over君 | 7611 |  |
+| [【Mygo爱素同人文翻译代发】堕落](https://www.bilibili.com/read/cv26654176) | skywalkerwen | 6855 |  |
+| [【Mygo/爱素/纯言情/微扭】愛物语（2w+）](https://www.bilibili.com/read/cv42119006) | 荞麦粉 | 6844 |  |
+| [【MyGO同人漫画】【爱素】最好的礼物](https://www.bilibili.com/read/cv27407312) | 芸草冰 | 6756 |  |
+| [【Mygo同人文翻译代发】爱音×素世 你不是孤身一人](https://www.bilibili.com/read/cv26689731) | skywalkerwen | 6714 |  |
+| [【MyGO!!!!!】【わたぬき】同人短漫「同居二日的爱素」](https://www.bilibili.com/read/cv33256086) | 南红枫SRMaple | 6570 |  |
+| [【MyGO!!!!!】【爱素】无法入睡（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv26686448) | Sinogi | 6432 |  |
+| [【MyGO!!!!!】【わたぬき】同人短漫「成年同居爱素」](https://www.bilibili.com/read/cv30523295) | 南红枫SRMaple | 6293 |  |
+| [【MyGO!!!!!】爱音×素世短漫（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv26553570) | Sinogi | 6086 |  |
+| [【MyGO!!!!!】【爱素】留不住的时间（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv27050367) | Sinogi | 6068 |  |
+| [【爱素/素世生贺（筹）/催泪治愈向】长崎素世的七十八个生日 一辈子之后#特辑](https://www.bilibili.com/read/cv41759768) | 灰色新月GrayCrescent | 5902 |  |
+| [MyGO!!!!! 4th Single限定盘封面爱素双人截修](https://www.bilibili.com/read/cv29105665) | 汐雾影 | 5853 |  |
+| [【MyGO!!!!!】【ひだま】(爱素)同人短漫](https://www.bilibili.com/read/cv27483084) | 南红枫SRMaple | 5712 |  |
+| [【MyGo/爱素】春之神风(6)](https://www.bilibili.com/read/cv41137086) | 灰白的花 | 5465 |  |
+| [【MyGO 爱素 万圣活动文】失真](https://www.bilibili.com/read/cv27356296) | 洛猫猫不是猫 | 5347 |  |
+| [【MyGO爱素/超短篇】彼岸呼唤](https://www.bilibili.com/read/cv31043588) | 缘素子 | 5009 |  |
+| [【MyGO!!!!!】【わたぬき】(爱素)同人短漫](https://www.bilibili.com/read/cv31358058) | 南红枫SRMaple | 4890 |  |
+| [【MyGO/爱素】擅长捉弄的素世同学](https://www.bilibili.com/read/cv27060896) | 好梦在何方nanoda | 4691 |  |
+| [爱素图](https://www.bilibili.com/read/cv31050186) | 轮回之焰 | 4688 |  |
+| [【爱素】农农万事屋#2素世世有喜欢的人了怎么办？](https://www.bilibili.com/read/cv40705345) | 千早小草 | 4604 |  |
+| [【MyGO!!!!!】【わたぬき】(爱素)同人短漫「寒冷的日子」](https://www.bilibili.com/read/cv29854229) | 南红枫SRMaple | 4596 |  |
+| [【MyGO!!!!!】【わたぬき】(爱素)同人短漫](https://www.bilibili.com/read/cv32322724) | 南红枫SRMaple | 4416 |  |
+| [【爱素】醒来变成小学生](https://www.bilibili.com/read/cv33262077) | 零-死前的百物语 | 4396 |  |
+| [【MYGO填词/爱素】惊世一跪惹人笑，从此荣获挺王称号](https://www.bilibili.com/read/cv37041091) | 季陌寂寞 | 4376 |  |
+| [【mygo/爱素】18岁的素世（下）](https://www.bilibili.com/read/cv27152914) | 不穿裤子的艾克斯 | 4343 |  |
+| [爱音X素世 无罪可赎](https://www.bilibili.com/read/cv26636204) | 方舟骑士ArkadiA | 4307 |  |
+| [【MyGO同人】【爱素】无可替代](https://www.bilibili.com/read/cv26469249) | 江鱼君 | 4200 |  |
+| [【MyGO 爱素】谎花if：大雨不停歇](https://www.bilibili.com/read/cv33185574) | 洛猫猫不是猫 | 4029 |  |
+| [【MyGO 爱素】暮雨、飞鸟](https://www.bilibili.com/read/cv33905822) | 洛猫猫不是猫 | 3975 |  |
+| [（爱素） 基于一个灵感而诞生的另一个灵感](https://www.bilibili.com/read/cv26897432) | 希马酋长最不可爱了 | 3956 |  |
+| [【MyGO!!!!!】【爱素】学习会（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv27196904) | Sinogi | 3784 |  |
+| [【MyGo/爱素】我们开启的故事](https://www.bilibili.com/read/cv26926860) | 好梦在何方nanoda | 3460 |  |
+| [【爱素/高糖微刀/团魂】一辈子之后#1.5 千早爱音的幸福之问](https://www.bilibili.com/read/cv42176098) | 灰色新月GrayCrescent | 3435 |  |
+| [爱素](https://www.bilibili.com/read/cv41924347) | 符烨桦 | 3419 |  |
+| [【MyGO!!!!!】【ちょくじょう】(爱素)同人短漫⑧「三明治制作」](https://www.bilibili.com/read/cv27789267) | 南红枫SRMaple | 3361 |  |
+| [【MyGO 爱素】意迟迟](https://www.bilibili.com/read/cv38704837) | 洛猫猫不是猫 | 3320 |  |
+| [（爱音X素世）   随便写写的怪东西](https://www.bilibili.com/read/cv26226875) | 希马酋长最不可爱了 | 3102 |  |
+| [【爱素】何时知女心](https://www.bilibili.com/read/cv38850666) | 零-死前的百物语 | 3083 |  |
+| [【MyGO 爱素】我早已喜欢上你](https://www.bilibili.com/read/cv26842390) | 风追の落叶 | 2967 |  |
+| [【MyGO 爱素】利兹与青鸟](https://www.bilibili.com/read/cv38502194) | 洛猫猫不是猫 | 2906 |  |
+| [【爱素】小故事两则（二）](https://www.bilibili.com/read/cv27040939) | HyToking | 2753 |  |
+| [【MyGO/爱素】淮观终临](https://www.bilibili.com/read/cv31300539) | SpringShann | 2748 |  |
+| [【MyGO同人】【爱素】夜谈](https://www.bilibili.com/read/cv26580839) | 江鱼君 | 2605 |  |
+| [【爱素】宽容](https://www.bilibili.com/read/cv42630394) | 玉澄渊 | 2530 |  |
+| [【授权翻译】白昼之萤只是区区虫豸【MyGO】【爱素/ansy】](https://www.bilibili.com/read/cv27914525) | 黑羽仙洛 | 2512 |  |
+| [【MyGO!!!!!】【爱素】【短篇】最后之后](https://www.bilibili.com/read/cv26699664) | 爆浆高松灯 | 2504 |  |
+| [【MyGO同人】【爱素】归国一夜](https://www.bilibili.com/read/cv26380344) | 江鱼君 | 2467 |  |
+| [【MyGO同人】【爱素】【一瞬一瞬】](https://www.bilibili.com/read/cv27010831) | 江鱼君 | 2426 |  |
+| [爱素](https://www.bilibili.com/read/cv43541411) | 长崎食素素 | 2402 |  |
+| [（爱素）  并不存在的童话](https://www.bilibili.com/read/cv31072815) | 希马酋长最不可爱了 | 2375 |  |
+| [（爱音X素世）  基于第11集所衍生出的一个灵感](https://www.bilibili.com/read/cv26351871) | 希马酋长最不可爱了 | 2340 |  |
+| [【MyGO同人】【爱素】托付认可](https://www.bilibili.com/read/cv26807064) | 江鱼君 | 2281 |  |
+| [【Mygo】【爱素】Zauberkoenig（上）](https://www.bilibili.com/read/cv39360992) | 猫头波比 | 2234 |  |
+| [【mygo同人/爱素糖】我们的故事](https://www.bilibili.com/read/cv40946022) | 黄岩君 | 2230 |  |
+| [【爱素同人】 天气预报](https://www.bilibili.com/read/cv42038557) | We四月糸雨 | 2181 |  |
+| [【爱素/ansy】我最讨厌的人是千早爱音（1）](https://www.bilibili.com/read/cv34030499) | 爱素食的千早爱1 | 2126 |  |
+| [【MyGO同人】【爱素】病名为孤独](https://www.bilibili.com/read/cv26425995) | 江鱼君 | 2093 |  |
+| [【MyGO同人】爱素短篇二则](https://www.bilibili.com/read/cv26658614) | 江鱼君 | 2090 |  |
+| [那么，我要怎样才能发泄属于我自己的愤怒呢？【爱素】](https://www.bilibili.com/read/cv50215138) | 瞎剪虾 | 1980 |  |
+| [【爱音x素世】烂人之恋（1）](https://www.bilibili.com/read/cv26735219) | 我是铜主任 | 1966 |  |
+| [【mygo/爱素】致爱音的信](https://www.bilibili.com/read/cv32160780) | 符文司制 | 1956 |  |
+| [【爱素/HE】于是长崎素世踏上旅途寻找神隐的爱音。｜“背对背的神隐”](https://www.bilibili.com/read/cv43334916) | SpringShann | 1886 |  |
+| [【MyGO！！！！！】【爱素】【纯糖】宁和之夜](https://www.bilibili.com/read/cv34481771) | 南道落花 | 1861 |  |
+| [【爱素】出……出轨？](https://www.bilibili.com/read/cv35512775) | 零-死前的百物语 | 1832 |  |
+| [mygo同人/爱素：第二次的回应](https://www.bilibili.com/read/cv29663205) | 我是咕咕子 | 1816 |  |
+| [爱素/ansy 二创 说不出口的话，你与我](https://www.bilibili.com/read/cv41571029) | 时雨家绫月 | 1778 |  |
+| [【玩偶与你】爱素同人漫全本](https://www.bilibili.com/read/cv47112031) | MeeiME | 1754 |  |
+| [【爱素｜曝光】](https://www.bilibili.com/read/cv42487383) | 季陌寂寞 | 1753 |  |
+| [【爱素】与心爱的你行至世界尽头#1](https://www.bilibili.com/read/cv41859539) | 樱小路陽炎 | 1683 |  |
+| [【爱素】我才不是千早爱音单推人](https://www.bilibili.com/read/cv33623501) | 零-死前的百物语 | 1680 |  |
+| [【爱素/催泪向/治愈向】一辈子之后#1 银杏叶与樱花瓣（重制版）](https://www.bilibili.com/read/cv41741482) | 灰色新月GrayCrescent | 1677 |  |
+| [【Mygo同人/爱素/ansy】放学，捡到一只栗色狐狸](https://www.bilibili.com/read/cv34830079) | 墨墨捂文 | 1677 |  |
+| [【MyGO/爱素】剧场版 穿越时空的恋与至死不渝的爱](https://www.bilibili.com/read/cv39269464) | 符文司制 | 1625 |  |
+| [『MyGO』 （爱素） 意义不明的怪东西2](https://www.bilibili.com/read/cv28350343) | 希马酋长最不可爱了 | 1591 |  |
+| [【爱素】魔法少女♥冒险家 到达！钢板城！](https://www.bilibili.com/read/cv47696483) | 赶稿星人赶稿爱 | 1575 |  |
+| [【MYGO&爱素】以考试作为比较的两人](https://www.bilibili.com/read/cv31171601) | 花火花是火花火 | 1571 |  |
+| [【mygo同人】【ansy｜爱素】零落泪滴化作雪](https://www.bilibili.com/read/cv28408303) | 广藿香-一种香草 | 1558 |  |
+| [【MyGO】【爱素】一丘之貉](https://www.bilibili.com/read/cv26899116) | 夜血冥殇 | 1546 |  |
+| [【爱素】渴血症](https://www.bilibili.com/read/cv32008596) | Index叶九 | 1546 |  |
+| [【架空/爱素】致化作光明的你](https://www.bilibili.com/read/cv42925796) | 灰色新月GrayCrescent | 1526 |  |
+| [【MyGo/爱素】春之神风(上)](https://www.bilibili.com/read/cv41400668) | 灰白的花 | 1473 |  |
+| [【爱素】于是我成为了长崎素世（下）](https://www.bilibili.com/read/cv28719070) | 零-死前的百物语 | 1444 |  |
+| [【爱素】与心爱的你行至世界尽头#2](https://www.bilibili.com/read/cv41939682) | 樱小路陽炎 | 1437 |  |
+| [爱素短篇两则 选餐挑战&过头的玩笑](https://www.bilibili.com/read/cv41094644) | 某科学的对苯二酚 | 1430 |  |
+| [【MyGO/爱音 x 素世】如果那天晚上爱音遇到了素世](https://www.bilibili.com/read/cv26898758) | 夏影-AIRness | 1415 |  |
+| [【爱音x素世】见习死神爱音酱！！（下）](https://www.bilibili.com/read/cv26778239) | 我是铜主任 | 1365 |  |
+| [【爱素】于是，我成为了长崎素世（上）](https://www.bilibili.com/read/cv28537132) | 零-死前的百物语 | 1305 |  |
+| [【爱素/ansy】相互依靠的迷子](https://www.bilibili.com/read/cv26534554) | 饼干_AmeKawa | 1296 |  |
+| [【爱素】生日当天吃了酒心巧克力](https://www.bilibili.com/read/cv39525220) | 零-死前的百物语 | 1284 |  |
+| [【爱素】长崎素世不会唱歌](https://www.bilibili.com/read/cv32461966) | 零-死前的百物语 | 1282 |  |
+| [爱素同人短篇《伪装的温度》](https://www.bilibili.com/read/cv43720174) | _黍黍我呀 | 1258 |  |
+| [【爱素/ansy】我最讨厌的人是千早爱音（2）](https://www.bilibili.com/read/cv34081659) | 爱素食的千早爱1 | 1231 |  |
+| [【MyGO/爱音 x 素世】遗忘](https://www.bilibili.com/read/cv26898678) | 夏影-AIRness | 1215 |  |
+| [爱素同人短篇《伪装的温度》](https://www.bilibili.com/read/cv43730161) | _黍黍我呀 | 1169 |  |
+| [【爱素】擅长写爱0的长崎素世](https://www.bilibili.com/read/cv34306992) | 零-死前的百物语 | 1168 |  |
+| [【爱素】于是我成为了长崎素世（中）](https://www.bilibili.com/read/cv28580659) | 零-死前的百物语 | 1147 |  |
+| [【爱素】 习惯](https://www.bilibili.com/read/cv27312529) | 百乐Airy | 1141 |  |
+| [【爱音x素世】见习死神爱音酱！！（上）](https://www.bilibili.com/read/cv26778011) | 我是铜主任 | 1105 |  |
+| [【爱素】爱撒娇的soyorin](https://www.bilibili.com/read/cv36003621) | 零-死前的百物语 | 1105 |  |
+| [【MyGo!!!!!同人二创/爱素】变小的爱音想要放弃恢复正常（1）](https://www.bilibili.com/read/cv39660760) | 雑魚大人 | 1070 |  |
+| [爱素文（soyo第一人称视角）——章二](https://www.bilibili.com/read/cv44919220) | 枕梦晚眠 | 1060 |  |
+| [【mygo/爱素】千早爱音想要喝草莓牛奶#1 上半先行文字版](https://www.bilibili.com/read/cv40092454) | 猫猫猫宫 | 1050 |  |
+| [【爱音x素世】见习死神爱音酱！！（中）](https://www.bilibili.com/read/cv26778113) | 我是铜主任 | 1015 |  |
+| [【爱素】笨蛋才把“喜欢”藏起来](https://www.bilibili.com/read/cv37688585) | 零-死前的百物语 | 1005 |  |
+| [【爱素/心情藏在另一面】](https://www.bilibili.com/read/cv40581134) | 鳩轉桜嵐LainHate | 985 |  |
+| [【爱素】爱音残响](https://www.bilibili.com/read/cv34454622) | 零-死前的百物语 | 949 |  |
+| [MyGo爱素同人 交换身体的一天](https://www.bilibili.com/read/cv26727151) | 快乐沙雕夏琉 | 936 |  |
+| [【MYGO/爱素ansy】夏日](https://www.bilibili.com/read/cv27072966) | 湖光无毁 | 928 |  |
+| [mygo：灵魂互换爱素/爱音家的晚上（5）](https://www.bilibili.com/read/cv35856970) | 我是咕咕子 | 898 |  |
+| [mygo:灵魂互换爱素/第三次的并肩](https://www.bilibili.com/read/cv35083103) | 我是咕咕子 | 896 |  |
+| [爱素](https://www.bilibili.com/read/cv40136970) | 符烨桦 | 889 |  |
+| [mygo/灵魂互换爱素：第四次，同居！](https://www.bilibili.com/read/cv35732776) | 我是咕咕子 | 869 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇3](https://www.bilibili.com/read/cv41196698) | -月下桜- | 862 |  |
+| [爱素 「同人」](https://www.bilibili.com/read/cv35434589) | 睦织墨提斯 | 813 |  |
+| [【爱素】爱音突然觉醒吸血鬼，还给素世吸小了?!](https://www.bilibili.com/read/cv50480074) | 赶稿星人赶稿爱 | 788 |  |
+| [雨天（爱素）](https://www.bilibili.com/read/cv26802006) | 雪夜观星 | 742 |  |
+| [【爱素/心情藏在另一面】](https://www.bilibili.com/read/cv40573189) | 鳩轉桜嵐LainHate | 715 |  |
+| [魔女素世与狗狗爱音 第一章（爱素）](https://www.bilibili.com/read/cv26985192) | トワツガイ-百合央 | 677 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇1](https://www.bilibili.com/read/cv41168260) | -月下桜- | 623 |  |
+| [爱素](https://www.bilibili.com/read/cv41492554) | 符烨桦 | 602 |  |
+| [【爱素】⭐️素世⭐️闪光⭐️](https://www.bilibili.com/read/cv46726802) | 赶稿星人赶稿爱 | 600 |  |
+| [【MyGo同人｜OOC】千早爱音和长崎爽世差点结婚了](https://www.bilibili.com/read/cv27833129) | 李问道 | 597 |  |
+| [爱妒忌的素世小姐-做梦篇（爱素）](https://www.bilibili.com/read/cv26913400) | トワツガイ-百合央 | 594 |  |
+| [【ansy/爱素】带着灵魂流浪（2）](https://www.bilibili.com/read/cv27659059) | 邱凌雁 | 572 |  |
+| [君の隣で息をする 爱素隐藏剧情](https://www.bilibili.com/read/cv27754279) | トワツガイ-百合央 | 571 |  |
+| [次日清晨的爱素](https://www.bilibili.com/read/cv28238800) | 土豆丝比尔 | 544 |  |
+| [『MyGO』 爱素的简单小短篇](https://www.bilibili.com/read/cv32379367) | 希马酋长最不可爱了 | 537 |  |
+| [【MyGO ｜ 爱素 ansy】 雨过天晴](https://www.bilibili.com/read/cv42153588) | Momster | 504 |  |
+| [【爱素/ansy】今天开始做妈妈（一）](https://www.bilibili.com/read/cv40811809) | 千鸟ちどり | 488 |  |
+| [【ansy/爱素】带着灵魂流浪（3）](https://www.bilibili.com/read/cv27803164) | 邱凌雁 | 486 |  |
+| [（爱素） 概念小短篇](https://www.bilibili.com/read/cv33342651) | 希马酋长最不可爱了 | 485 |  |
+| [【Mygo｜爱素】《曾经的你与现在的我》Chap.11](https://www.bilibili.com/read/cv41608142) | 眞縭 | 438 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇2](https://www.bilibili.com/read/cv41176836) | -月下桜- | 438 |  |
+| [【MyGO ｜ 爱素 ansy】 我要送你九十九朵玫瑰](https://www.bilibili.com/read/cv42187893) | Momster | 434 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇11](https://www.bilibili.com/read/cv41437766) | -月下桜- | 433 |  |
+| [【MyGO短篇/爱素】爱音的诗歌](https://www.bilibili.com/read/cv33247894) | 符文司制 | 428 |  |
+| [【MyGo同人｜爱素】暧昧](https://www.bilibili.com/read/cv27730977) | 李问道 | 420 |  |
+| [【MyGO/爱素同人】于命运中终将相遇的我们](https://www.bilibili.com/read/cv29087389) | 安然kaki | 417 |  |
+| [［爱素／ansy ］单翼](https://www.bilibili.com/read/cv44380253) | 羊宫家殃殃 | 400 |  |
+| [【Mygo｜爱素】《曾经的你与现在的我》Chap.8](https://www.bilibili.com/read/cv41464547) | 眞縭 | 392 |  |
+| [【爱素/ansy】 二分之一的天空（补档）](https://www.bilibili.com/read/cv40648662) | 千鸟ちどり | 386 |  |
+| [【MyGO ｜ 爱素 ansy】 只是想听你说爱我](https://www.bilibili.com/read/cv42145846) | Momster | 381 |  |
+| [爱素cp小作文](https://www.bilibili.com/read/cv41866819) | _丛雨_official | 379 |  |
+| [（爱素）喜欢你的眼睛](https://www.bilibili.com/read/cv41113576) | 孤九影墨 | 375 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇5](https://www.bilibili.com/read/cv41242689) | -月下桜- | 374 |  |
+| [【MyGO ｜ 爱素 ansy】 深海鱼](https://www.bilibili.com/read/cv42156789) | Momster | 367 |  |
+| [【短篇/爱素】美梦中的人生](https://www.bilibili.com/read/cv33379792) | 符文司制 | 361 |  |
+| [【Mygo/爱素】融雪冬音](https://www.bilibili.com/read/cv41486088) | 红烧鳗鱼饭_Yukika | 340 |  |
+| [mygo第十集爱素对线](https://www.bilibili.com/read/cv37651564) | K-brot马铃薯面包 | 336 |  |
+| [【爱素/ansy】掌心拢火（上）](https://www.bilibili.com/read/cv40746956) | 千鸟ちどり | 329 |  |
+| [【MyGO ｜ 爱素 ansy】 空间迷向](https://www.bilibili.com/read/cv42146030) | Momster | 311 |  |
+| [【MyGO ｜ 爱素 ansy】 安全距离](https://www.bilibili.com/read/cv42147715) | Momster | 308 |  |
+| [【MyGO同人｜爱素】月神](https://www.bilibili.com/read/cv34780442) | DMeower | 298 |  |
+| [【MyGo/爱素】勇者爱音与魔法师素世（1）](https://www.bilibili.com/read/cv31848147) | 符文司制 | 296 |  |
+| [【Mygo｜爱素】《曾经的你与现在的我》Chap.9](https://www.bilibili.com/read/cv41529379) | 眞縭 | 287 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇8](https://www.bilibili.com/read/cv41317417) | -月下桜- | 286 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇4](https://www.bilibili.com/read/cv41220128) | -月下桜- | 285 |  |
+| [【MyGo/爱素】勇者爱音与魔法师素世（2）](https://www.bilibili.com/read/cv31954971) | 符文司制 | 278 |  |
+| [【BanGdream It's MyGO】【同人】【爱素】《弦和雨夜》](https://www.bilibili.com/read/cv39902914) | 漠山浮路_陈道安 | 276 |  |
+| [【爱素】素世世，我家有猫，会翻跟头！](https://www.bilibili.com/read/cv53589780) | 中子水晶 | 271 |  |
+| [【MyGo/爱素】想要独占，想要藏起来（2）](https://www.bilibili.com/read/cv31719001) | 符文司制 | 270 |  |
+| [「Mygo/Ansy/爱素」我讨厌雨天，但是我更喜欢你](https://www.bilibili.com/read/cv44862457) | 莫十七- | 267 |  |
+| [【爱素】勇者爱音与魔法师素世（3）](https://www.bilibili.com/read/cv32003911) | 符文司制 | 265 |  |
+| [【MyGO/爱素】剧场版 穿越时空的恋与至死不渝的爱](https://www.bilibili.com/read/cv39281910) | -丨啾咪丨- | 264 |  |
+| [mygo爱素文卡壳，关于soyo的讨论](https://www.bilibili.com/read/cv25902006) | Krabs39 | 262 |  |
+| [mygo同人—当乐队只能有五个人是世界规则（爱素向）](https://www.bilibili.com/read/cv40597198) | 学美术七年的养猫萌新 | 260 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇10](https://www.bilibili.com/read/cv41403923) | -月下桜- | 256 |  |
+| [【MyGO｜爱素】：第一次拥抱](https://www.bilibili.com/read/cv50671063) | ゚゙八奈见杏菜 | 251 |  |
+| [爱素。暴雨。一千七百字短篇](https://www.bilibili.com/read/cv40796292) | ちずる千鶴 | 241 |  |
+| [【MyGO同人｜爱素】解脱感](https://www.bilibili.com/read/cv34306297) | DMeower | 233 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇9](https://www.bilibili.com/read/cv41338365) | -月下桜- | 231 |  |
+| [【爱素/素爱】候补之人（约4k）](https://www.bilibili.com/read/cv26564443) | 浅仓透今天吃什么 | 228 |  |
+| [【MyGO!!!!!】（爱素) アールグレイに角砂糖 短篇7](https://www.bilibili.com/read/cv41300845) | -月下桜- | 224 |  |
+| [【爱素】千早爱音今天的突然巨大化会震撼长崎素世一整年吗？](https://www.bilibili.com/read/cv41051230) | ValoeColober | 223 |  |
+| [【爱素】执着于过去，会被俘虏吗](https://www.bilibili.com/read/cv53475904) | 中子水晶 | 212 |  |
+| [【MyGo同人｜爱素】无事生非](https://www.bilibili.com/read/cv28407597) | 李问道 | 209 |  |
+| [【ANSY/爱素】红茶](https://www.bilibili.com/read/cv28106647) | スーパーサイヤ三三 | 203 |  |
+| [【MyGO同人｜爱素】安心感](https://www.bilibili.com/read/cv34306295) | DMeower | 198 |  |
+| [【MyGO ｜ 爱素 ansy】 太阳掉进了素世的红茶里](https://www.bilibili.com/read/cv42176187) | Momster | 198 |  |
+| [【MyGO｜爱素】：特殊的存在](https://www.bilibili.com/read/cv50818204) | ゚゙八奈见杏菜 | 192 |  |
+| [【MyGO｜爱素（四）】：她的颜色](https://www.bilibili.com/read/cv51217869) | ゚゙八奈见杏菜 | 172 |  |
+| [阳光素世和阴暗爱音？](https://www.bilibili.com/read/cv41164524) | 符烨桦 | 168 |  |
+| [【爱素】杂鱼体力素世不会遇知千早爱音帮她强身健体？](https://www.bilibili.com/read/cv42322439) | 启哈啊爱音 | 158 |  |
+| [千早爱音的土拨鼠之日 x 长崎素世的月之暗面 剧情解析](https://www.bilibili.com/read/cv50766710) | 凯Kesidge | 154 |  |
+| [【爱素】是，素世小姐](https://www.bilibili.com/read/cv41553363) | 启哈啊爱音 | 151 |  |
+| [MyGO！！！！！【爱素同人】灿若星河之物](https://www.bilibili.com/read/cv36988154) | 大天才日菜 | 145 |  |
+| [【MyGO｜爱素（五）】：此时恰好](https://www.bilibili.com/read/cv51514406) | ゚゙八奈见杏菜 | 145 |  |
+| [（爱素）爱人错过](https://www.bilibili.com/read/cv40946664) | 赤勒马 | 112 |  |
+| [【ansy/爱素/日常】假如爱素都是兽娘](https://www.bilibili.com/read/cv41613549) | 抹茶猫小猫 | 106 |  |
+| [〖mygo同人/「余爱」#8（爱素）〗](https://www.bilibili.com/read/cv42188319) | 楹莓_优门 | 92 |  |
+| [【mygo同人/爱素/ansy】那个粉色头发的女孩总是来我家过夜](https://www.bilibili.com/read/cv47838401) | 摸鱼卷毛凉 | 73 |  |
+| [［ansy/爱素］烟火升起前](https://www.bilibili.com/read/cv48842673)　专栏，同人文，约 4000 字 | 牛油幽悠果 |  | 2026-05 |
+| [【MyGO!!!!!】【爱素】早饭（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv33520575)　专栏，图 | Sinogi |  | 2025-02 |
+| [【MyGO!!!!!】【ちょくじょう】同人短漫⑪「爱素」](https://www.bilibili.com/read/cv29786548)　专栏，图 | 南红枫SRMaple |  | 2024-01 |
+| [【MyGO同人】【爱素】仪式感](https://www.bilibili.com/read/cv27294952)　专栏，同人文，约 5000 字 | 江鱼君 |  | 2023-10 |
+
+@[/details]
+
+**更多 pixiv 作品**（按收藏排）
+
+| 作品 | 作者 | 收藏 |
+|---|---|---|
+| [MyGOまんが　ねむれない](https://www.pixiv.net/artworks/111905255) | ちょくじょう | 3009 |
+| [Mygoまんが　あのそよ](https://www.pixiv.net/artworks/111659518) | ちょくじょう | 2651 |
+| [ansy](https://www.pixiv.net/artworks/119497278) | xian_ovo | 2097 |
+| [MyGOまんが　勉強会](https://www.pixiv.net/artworks/112697389) | ちょくじょう | 1879 |
+| [MyGOまんが　朝ごはん](https://www.pixiv.net/artworks/117432025) | ちょくじょう | 1726 |
+| [MyGOまんが　残せない](https://www.pixiv.net/artworks/112403272) | ちょくじょう | 1439 |
+| [ansy](https://www.pixiv.net/artworks/136918251) | 时一兹 | 589 |
+| [无题](https://www.pixiv.net/artworks/151521989) | 腹内 | 413 |
+| [编织的命运](https://www.pixiv.net/artworks/137696025) | V2Rockit | 304 |
+| [爱素的万圣节🎃](https://www.pixiv.net/artworks/151914754) | 兔猫锚 | 302 |
+| [烟花下的二人](https://www.pixiv.net/artworks/141286886) | TGrpF | 274 |
+
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [【安科/安价】【爱素】【COC】【MYGO+Avemijika】 迷子们和人偶们正在当调查员 (失去记忆的场所准备中)](https://bbs.nga.cn/read.php?tid=46320688)　同人文 | 2026-03 |
+| [【讨论】素世也爱音了？](https://bbs.nga.cn/read.php?tid=43730530)　讨论帖 | 2025-04 |
+| [【闲聊】爱素氵，恭喜多首的怪物主副tag携手突破合计500万浏览量](https://bbs.nga.cn/read.php?tid=43881275)　讨论帖 | 2025-04 |
+| [【吐槽】关于爱素关系和二创入脑](https://bbs.nga.cn/read.php?tid=43411997)　讨论帖 | 2025-03 |
+| [【假药】爱素铁暗恋假药算是让爱音变成素世心里的第一顺位了吧](https://bbs.nga.cn/read.php?tid=43419843)　讨论帖 | 2025-03 |
+| [【整活】我宣布"铁暗恋说"为爱素里程碑级别的理论](https://bbs.nga.cn/read.php?tid=43420087)　讨论帖 | 2025-03 |
+| [【假药】【推测】【讨论】柿本或许真的在第七集参入了他对爱素的理解](https://bbs.nga.cn/read.php?tid=43430802)　解析 | 2025-03 |
+| [【讨论】我发现有人对爱素是真的带点恨在里面啊](https://bbs.nga.cn/read.php?tid=43434507)　讨论帖 | 2025-03 |
+| [【讨论】【疑问】【闲聊】想问问各位对爱素关系的看法？](https://bbs.nga.cn/read.php?tid=43443776)　讨论帖 | 2025-03 |
+| [【疑问】 云观众问一下为什么剧情里祥子对所有人的魅力这么高，以及为什么爱素CP热度这么高？](https://bbs.nga.cn/read.php?tid=43469376)　讨论帖 | 2025-03 |
+| [【闲聊】【讨论】来点爱素新剧情](https://bbs.nga.cn/read.php?tid=43547678)　讨论帖 | 2025-03 |
+| [【搬运】爱素婚纱照cosplay](https://bbs.nga.cn/read.php?tid=43577238)　图 | 2025-03 |
+
+@[details](另有 13 条)
+
+| 作品 | 日期 |
+|---|---|
+| [【讨论】听说独角兽嗑爱素，柿本黑爱素](https://bbs.nga.cn/read.php?tid=43419255)　讨论帖 | 2025-03 |
+| [【讨论】 有无哪个大手子告诉我爱素的嗑点到底在哪？](https://bbs.nga.cn/read.php?tid=43293875)　讨论帖 | 2025-02 |
+| [【讨论】很好奇为什么会有人会觉得爱音和素世关系很好啊？](https://bbs.nga.cn/read.php?tid=43296653)　讨论帖 | 2025-02 |
+| [【讨论】 真的很佩服那些爱素太太](https://bbs.nga.cn/read.php?tid=43317176)　讨论帖 | 2025-02 |
+| [【吐槽氵】之前看二创以为素世心里爱音第一顺位](https://bbs.nga.cn/read.php?tid=43349299)　讨论帖 | 2025-02 |
+| [怎么在母鸡卡里也有爱素吃【Mujica】【略剧透】](https://bbs.nga.cn/read.php?tid=42913820)　讨论帖 | 2025-01 |
+| [【Mygo】爱素感觉有点立不住啊](https://bbs.nga.cn/read.php?tid=43009648)　讨论帖 | 2025-01 |
+| [mygo氵，不懂就问，二创为啥这么多爱素啊](https://bbs.nga.cn/read.php?tid=41136900)　讨论帖 | 2024-08 |
+| [【mygo】【爱素】自称爱音与长崎素世](https://bbs.nga.cn/read.php?tid=39580558)　同人文，约 3000 字 | 2024-03 |
+| [【爱素】长崎大小姐想让我告白](https://bbs.nga.cn/read.php?tid=39314314)　同人文，约 6000 字 | 2024-02 |
+| [【mygo同人漫画】【爱素糖】最好的礼物](https://bbs.nga.cn/read.php?tid=38237578)　图 | 2023-11 |
+| [(爱素)mygo 千早爱音，被花包围](https://bbs.nga.cn/read.php?tid=38200977)　同人文，约 5000 字 | 2023-10 |
+| [【mygo氵】爱音之后如何和soyo和解？](https://bbs.nga.cn/read.php?tid=37348632)　讨论帖 | 2023-08 |
 
 @[/details]
 
 - **更多贴吧帖子（按发布时间排）**：骰子🎲已经掷下《[我宣布“铁暗恋说”为爱素里程碑级别的理论](https://tieba.baidu.com/p/9537474153)》（讨论帖，2025-03）。
 
-- **更多 B 站动态（按发布时间排）**：季陌寂寞《[【爱素|沉默频率 】](https://www.bilibili.com/opus/1095939585092878339)》（同人文，约 4701 字，2025-08）；捅了带鱼窝的K2《[【爱素/mygo】未干燥的心跳](https://www.bilibili.com/opus/1054648413756325906)》（同人文，约 3415 字，2025-04）；启哈啊爱音《[【爱素】雨色下的爱恋](https://www.bilibili.com/opus/1055717319489093656)》（同人文，约 5752 字，2025-04）；启哈啊爱音《[【爱素】游园会](https://www.bilibili.com/opus/1060547972279828482)》（同人文，约 6312 字，2025-04）；王頂獵《[【爱素】真心话](https://www.bilibili.com/opus/1011732829982162964)》（同人文，约 2425 字，2024-12）；零-死前的百物语《[【爱素】何时知女心](https://www.bilibili.com/opus/963928856355405840)》（同人文，约 1 万 字，2024-08）；零-死前的百物语《[【爱素】捡到一只狗](https://www.bilibili.com/opus/932901389840941079)》（同人文，约 5516 字，2024-05）；零-死前的百物语《[【爱素】有距离的恋爱](https://www.bilibili.com/opus/906911447263477767)》（同人文，约 4369 字，2024-03）。
+**更多 B 站动态**（按发布时间排）
+
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [【爱素｜沉默频率 】](https://www.bilibili.com/opus/1095939585092878339)　同人文，约 4701 字 | 季陌寂寞 | 2025-08 |
+| [【爱素/mygo】未干燥的心跳](https://www.bilibili.com/opus/1054648413756325906)　同人文，约 3415 字 | 捅了带鱼窝的K2 | 2025-04 |
+| [【爱素】雨色下的爱恋](https://www.bilibili.com/opus/1055717319489093656)　同人文，约 5752 字 | 启哈啊爱音 | 2025-04 |
+| [【爱素】游园会](https://www.bilibili.com/opus/1060547972279828482)　同人文，约 6312 字 | 启哈啊爱音 | 2025-04 |
+| [【爱素】真心话](https://www.bilibili.com/opus/1011732829982162964)　同人文，约 2425 字 | 王頂獵 | 2024-12 |
+| [【爱素】何时知女心](https://www.bilibili.com/opus/963928856355405840)　同人文，约 1 万 字 | 零-死前的百物语 | 2024-08 |
+| [【爱素】捡到一只狗](https://www.bilibili.com/opus/932901389840941079)　同人文，约 5516 字 | 零-死前的百物语 | 2024-05 |
+| [【爱素】有距离的恋爱](https://www.bilibili.com/opus/906911447263477767)　同人文，约 4369 字 | 零-死前的百物语 | 2024-03 |
 
 ---
 

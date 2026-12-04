@@ -372,46 +372,70 @@ NGA《花叶式半身——睦祥关系的具象化》（tid 45783107）从这�
 显然，她已经完全被那对“半身”忘到九霄云外了。
 @[/原文]
 
-- **更多 B 站视频（按播放排）**：折耳33《[假药成真？拯救睦祥！！Mujica风评反转的最后一块拼图！！！【动画杂谈】](https://www.bilibili.com/video/BV1NFF2e8ENA)》（15.6 万播放，2025-02）；chord空《[【Mujica】睦墨双死 才是睦祥开始 续篇不写睦祥 我想不出来写什么 睦祥的欠债 也该还了吧](https://www.bilibili.com/video/BV1oiVQzdEpR)》（4.7 万播放，2025-05）；诡谲的绅士《[【我的小祥不可能那么可爱】#1我的妹妹哪有可能那么可爱](https://www.bilibili.com/video/BV1BQLJzVE7j)》（3.9 万播放，2025-04）；若葉睦子咪《[【Ave Mujica/睦祥睦】“自己都湿透了还想着为祥子打伞，一个两个都是笨蛋。”](https://www.bilibili.com/video/BV1GFftY9Evu)》（3.1 万播放，2025-01）；丰川祥子吧desuwa《[若叶睦结婚喊祥子当新娘？睦祥同人图合集【丰川祥子吧】](https://www.bilibili.com/video/BV1uou7z6ECL)》（2.4 万播放，2025-07）；我是一大乐乐dz《[【睦祥】Chu♡Chu♡Chu♡](https://www.bilibili.com/video/BV1R1Wb6qErT)》（2 万播放，2026-11）；麦昆爱蛋糕《[【睦祥/漫画】木木的箱游戏厅 其①](https://www.bilibili.com/video/BV1PRRnBBEC1)》（1.9 万播放，2026-05）；全麦面包无意义尖叫《[【睦祥手书】積み木の人形](https://www.bilibili.com/video/BV1whfnYJEy1)》（1.7 万播放，2025-01）；漫周驾到《[「睦祥」我和我最最最最好的朋友](https://www.bilibili.com/video/BV1CKpY6oErH)》（1.5 万播放，2026-10）；硫离子S2负《[【睦祥】累倒的神明与错会的睦](https://www.bilibili.com/video/BV1QCKPzcEdp)》（1.3 万播放，2025-06）；Tokai东海《[【MyGo/考据/烂活】 睦祥住址特定以及相关剧情发散](https://www.bilibili.com/video/BV1yK4y1c7yx)》（1.3 万播放，2023-09）；销声匿迹Q_Q《[【睦祥/Ave Mujica】若叶睦和丰川祥子的宿命论](https://www.bilibili.com/video/BV1DacReYEJ5)》（1.1 万播放，2025-01）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 32 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [假药成真？拯救睦祥！！Mujica风评反转的最后一块拼图！！！【动画杂谈】](https://www.bilibili.com/video/BV1NFF2e8ENA) | 折耳33 | 15.6 万 | 2025-02 |
+| [【Mujica】睦墨双死 才是睦祥开始 续篇不写睦祥 我想不出来写什么 睦祥的欠债 也该还了吧](https://www.bilibili.com/video/BV1oiVQzdEpR) | chord空 | 4.7 万 | 2025-05 |
+| [【我的小祥不可能那么可爱】#1我的妹妹哪有可能那么可爱](https://www.bilibili.com/video/BV1BQLJzVE7j) | 诡谲的绅士 | 3.9 万 | 2025-04 |
+| [【Ave Mujica/睦祥睦】“自己都湿透了还想着为祥子打伞，一个两个都是笨蛋。”](https://www.bilibili.com/video/BV1GFftY9Evu) | 若葉睦子咪 | 3.1 万 | 2025-01 |
+| [若叶睦结婚喊祥子当新娘？睦祥同人图合集【丰川祥子吧】](https://www.bilibili.com/video/BV1uou7z6ECL) | 丰川祥子吧desuwa | 2.4 万 | 2025-07 |
+| [【睦祥】Chu♡Chu♡Chu♡](https://www.bilibili.com/video/BV1R1Wb6qErT) | 我是一大乐乐dz | 2 万 | 2026-11 |
+| [【睦祥/漫画】木木的箱游戏厅 其①](https://www.bilibili.com/video/BV1PRRnBBEC1) | 麦昆爱蛋糕 | 1.9 万 | 2026-05 |
+| [【睦祥手书】積み木の人形](https://www.bilibili.com/video/BV1whfnYJEy1) | 全麦面包无意义尖叫 | 1.7 万 | 2025-01 |
+| [「睦祥」我和我最最最最好的朋友](https://www.bilibili.com/video/BV1CKpY6oErH) | 漫周驾到 | 1.5 万 | 2026-10 |
+| [【睦祥】累倒的神明与错会的睦](https://www.bilibili.com/video/BV1QCKPzcEdp) | 硫离子S2负 | 1.3 万 | 2025-06 |
+| [【MyGo/考据/烂活】 睦祥住址特定以及相关剧情发散](https://www.bilibili.com/video/BV1yK4y1c7yx) | Tokai东海 | 1.3 万 | 2023-09 |
+| [【睦祥/Ave Mujica】若叶睦和丰川祥子的宿命论](https://www.bilibili.com/video/BV1DacReYEJ5) | 销声匿迹Q_Q | 1.1 万 | 2025-01 |
 
-- 诡谲的绅士《[【睦祥】我的学生是青梅转世#1](https://www.bilibili.com/video/BV1rSviBtEwr)》（1.1 万播放，2025-12）
-- 头被狗吃了《[【睦祥/文字pv手书】大小姐和大少爷的反派生涯](https://www.bilibili.com/video/BV13gZ5Y1EpK)》（1 万播放，2025-03）
-- 稀饭仙人《[【睦祥/手书】ITAMI](https://www.bilibili.com/video/BV1kykAYZEbq)》（8923 播放，2024-12）
-- 丰川祥子吧desuwa《[和睦贴贴，亲亲，然后开一局…睦祥同人图合集2【丰川祥子吧】](https://www.bilibili.com/video/BV11vgEzqE3Y)》（8560 播放，2025-07）
-- 汉斯咖小啡《[【MyGO/睦祥】unhappy×Hate Me](https://www.bilibili.com/video/BV13AFYz8Eay)》（8268 播放，2026-02）
-- 下宫《[【睦祥】小祥的美貌，小睦的荣耀](https://www.bilibili.com/video/BV1uwVo6LEDX)》（7308 播放，2026-06）
-- 辛KiScarlet《[【睦祥/剧情MAD】“当初为什么要成为「一对」”](https://www.bilibili.com/video/BV1eFZYYNEun)》（7278 播放，2025-03）
-- Blick-Winkel《[【睦祥】我的青梅竹马在做我特别的写真集？](https://www.bilibili.com/video/BV1NvkFBmENG)》（7170 播放，2026-01）
-- 田木小熊《[【睦祥|手書】Time Machine](https://www.bilibili.com/video/BV1udhb6jEhh)》（6754 播放，2026-09）
-- 抹茶破忒头《[【睦祥/MAD】我们终将浑然难分,像水溶于水中](https://www.bilibili.com/video/BV1xGu3zjEuZ)》（6645 播放，2025-07）
-- 毋畏希望_QvQ《[睦祥之间的感情纠纷：二人矛盾源于什么? |精神分析祥子有哪些心理问题 Mujica 第三集万字解析](https://www.bilibili.com/video/BV1VFWi6pE9T)》（5886 播放，2026-11）
-- 睦之星与祥之月《[睦祥-叹云兮](https://www.bilibili.com/video/BV17upJztEkW)》（5778 播放，2025-09）
-- AveMujica-若叶睦《[七夕节的睦和祥](https://www.bilibili.com/video/BV1QVh9zwEv7)》（5010 播放，2025-08）
-- 烟梦轻羽《[【睦祥/MAD】越过斑驳之紫](https://www.bilibili.com/video/BV1jiX1YhE8K)》（4387 播放，2025-03）
-- 天才美少女阿侬《[【绘画/睦祥】半身姐妹](https://www.bilibili.com/video/BV1crvTzwE99)》（4063 播放，2025-08）
-- 丰川祥子吧desuwa《[（补档）祥子好像被睦囚禁了❤️睦祥同人图合集3【丰川祥子吧】](https://www.bilibili.com/video/BV1C1YhzZE5F)》（3455 播放，2025-08）
-- 一片傾心《[【睦祥】貼貼充電小動畫](https://www.bilibili.com/video/BV1eedzYEEDq)》（2775 播放，2025-04）
-- dan725《[【睦祥MAD｜剧情向】折翼的囚鸟又当如何飞翔](https://www.bilibili.com/video/BV1jNR8YWEEv)》（2604 播放，2025-03）
-- Blick-Winkel《[【睦祥】一种基于大脑因害羞过载而发热的取暖方式](https://www.bilibili.com/video/BV1S5um66E3N)》（2487 播放，2026-08）
-- 邓布利多军成员《[【Mujica/睦祥手书】小祥你幸福吗](https://www.bilibili.com/video/BV15kV46iEEd)》（2445 播放，2026-05）
-- 没有硬币了就这样吧《[【睦祥手书-睦生贺作】Mother Land](https://www.bilibili.com/video/BV1bPcSe7EZB)》（2194 播放，2025-01）
-- 纯困杉崽《[「睦祥\AMV」我真的爱你](https://www.bilibili.com/video/BV1N9EWzgESw)》（1733 播放，2025-05）
-- wrt823《[【Ave Mujica手书/睦祥】The Other Side Of Paradise](https://www.bilibili.com/video/BV1drngzoE7w)》（1537 播放，2025-09）
-- 7777777y《[『睦祥』雪山](https://www.bilibili.com/video/BV1vDHt6tEjv)》（1162 播放，2026-10）
-- 风十六夜《[【MAD/睦祥】《至少还有你》“你掌心的痣 我总记得在那里”](https://www.bilibili.com/video/BV1UXj16HE3q)》（799 播放，2026-06）
-- 別忆起《[【睦祥/AMV】了解彼此最能一挥就见血](https://www.bilibili.com/video/BV1pqFJeJEcj)》（783 播放，2025-01）
-- 玛提拉调蛋《[【睦祥】半身回响 人设崩塌](https://www.bilibili.com/video/BV1BQZaY6EfR)》（738 播放，2025-03）
-- 人工客服你好《[睦祥 随便发发](https://www.bilibili.com/video/BV1Qbckz4EbH)》（732 播放，2026-03）
-- 瀬戸悠悠子《[【睦祥】月が綺麗ねと言われたい！](https://www.bilibili.com/video/BV1kDKz6AEdc)》（681 播放，2026-07）
-- cell_0930《[睦祥手书｜回到过去·倒转她留下的那盘旧磁带](https://www.bilibili.com/video/BV11bWg6iEkP)》（607 播放，2026-11）
-- 春日殘息將影《[睦祥](https://www.bilibili.com/video/BV148wyztESU)》（461 播放，2026-03）
-- cell_0930《[睦祥手书｜晴朗天空·伞外大雨倾盆伞内却是蓝天白云](https://www.bilibili.com/video/BV1mbWg6iEzZ)》（256 播放，2026-11）
+@[details](另有 32 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【睦祥】我的学生是青梅转世#1](https://www.bilibili.com/video/BV1rSviBtEwr) | 诡谲的绅士 | 1.1 万 | 2025-12 |
+| [【睦祥/文字pv手书】大小姐和大少爷的反派生涯](https://www.bilibili.com/video/BV13gZ5Y1EpK) | 头被狗吃了 | 1 万 | 2025-03 |
+| [【睦祥/手书】ITAMI](https://www.bilibili.com/video/BV1kykAYZEbq) | 稀饭仙人 | 8923 | 2024-12 |
+| [和睦贴贴，亲亲，然后开一局…睦祥同人图合集2【丰川祥子吧】](https://www.bilibili.com/video/BV11vgEzqE3Y) | 丰川祥子吧desuwa | 8560 | 2025-07 |
+| [【MyGO/睦祥】unhappy×Hate Me](https://www.bilibili.com/video/BV13AFYz8Eay) | 汉斯咖小啡 | 8268 | 2026-02 |
+| [【睦祥】小祥的美貌，小睦的荣耀](https://www.bilibili.com/video/BV1uwVo6LEDX) | 下宫 | 7308 | 2026-06 |
+| [【睦祥/剧情MAD】“当初为什么要成为「一对」”](https://www.bilibili.com/video/BV1eFZYYNEun) | 辛KiScarlet | 7278 | 2025-03 |
+| [【睦祥】我的青梅竹马在做我特别的写真集？](https://www.bilibili.com/video/BV1NvkFBmENG) | Blick-Winkel | 7170 | 2026-01 |
+| [【睦祥｜手書】Time Machine](https://www.bilibili.com/video/BV1udhb6jEhh) | 田木小熊 | 6754 | 2026-09 |
+| [【睦祥/MAD】我们终将浑然难分,像水溶于水中](https://www.bilibili.com/video/BV1xGu3zjEuZ) | 抹茶破忒头 | 6645 | 2025-07 |
+| [睦祥之间的感情纠纷：二人矛盾源于什么? ｜精神分析祥子有哪些心理问题 Mujica 第三集万字解析](https://www.bilibili.com/video/BV1VFWi6pE9T) | 毋畏希望_QvQ | 5886 | 2026-11 |
+| [睦祥-叹云兮](https://www.bilibili.com/video/BV17upJztEkW) | 睦之星与祥之月 | 5778 | 2025-09 |
+| [七夕节的睦和祥](https://www.bilibili.com/video/BV1QVh9zwEv7) | AveMujica-若叶睦 | 5010 | 2025-08 |
+| [【睦祥/MAD】越过斑驳之紫](https://www.bilibili.com/video/BV1jiX1YhE8K) | 烟梦轻羽 | 4387 | 2025-03 |
+| [【绘画/睦祥】半身姐妹](https://www.bilibili.com/video/BV1crvTzwE99) | 天才美少女阿侬 | 4063 | 2025-08 |
+| [（补档）祥子好像被睦囚禁了❤️睦祥同人图合集3【丰川祥子吧】](https://www.bilibili.com/video/BV1C1YhzZE5F) | 丰川祥子吧desuwa | 3455 | 2025-08 |
+| [【睦祥】貼貼充電小動畫](https://www.bilibili.com/video/BV1eedzYEEDq) | 一片傾心 | 2775 | 2025-04 |
+| [【睦祥MAD｜剧情向】折翼的囚鸟又当如何飞翔](https://www.bilibili.com/video/BV1jNR8YWEEv) | dan725 | 2604 | 2025-03 |
+| [【睦祥】一种基于大脑因害羞过载而发热的取暖方式](https://www.bilibili.com/video/BV1S5um66E3N) | Blick-Winkel | 2487 | 2026-08 |
+| [【Mujica/睦祥手书】小祥你幸福吗](https://www.bilibili.com/video/BV15kV46iEEd) | 邓布利多军成员 | 2445 | 2026-05 |
+| [【睦祥手书-睦生贺作】Mother Land](https://www.bilibili.com/video/BV1bPcSe7EZB) | 没有硬币了就这样吧 | 2194 | 2025-01 |
+| [「睦祥\AMV」我真的爱你](https://www.bilibili.com/video/BV1N9EWzgESw) | 纯困杉崽 | 1733 | 2025-05 |
+| [【Ave Mujica手书/睦祥】The Other Side Of Paradise](https://www.bilibili.com/video/BV1drngzoE7w) | wrt823 | 1537 | 2025-09 |
+| [『睦祥』雪山](https://www.bilibili.com/video/BV1vDHt6tEjv) | 7777777y | 1162 | 2026-10 |
+| [【MAD/睦祥】《至少还有你》“你掌心的痣 我总记得在那里”](https://www.bilibili.com/video/BV1UXj16HE3q) | 风十六夜 | 799 | 2026-06 |
+| [【睦祥/AMV】了解彼此最能一挥就见血](https://www.bilibili.com/video/BV1pqFJeJEcj) | 別忆起 | 783 | 2025-01 |
+| [【睦祥】半身回响 人设崩塌](https://www.bilibili.com/video/BV1BQZaY6EfR) | 玛提拉调蛋 | 738 | 2025-03 |
+| [睦祥 随便发发](https://www.bilibili.com/video/BV1Qbckz4EbH) | 人工客服你好 | 732 | 2026-03 |
+| [【睦祥】月が綺麗ねと言われたい！](https://www.bilibili.com/video/BV1kDKz6AEdc) | 瀬戸悠悠子 | 681 | 2026-07 |
+| [睦祥手书｜回到过去·倒转她留下的那盘旧磁带](https://www.bilibili.com/video/BV11bWg6iEkP) | cell_0930 | 607 | 2026-11 |
+| [睦祥](https://www.bilibili.com/video/BV148wyztESU) | 春日殘息將影 | 461 | 2026-03 |
+| [睦祥手书｜晴朗天空·伞外大雨倾盆伞内却是蓝天白云](https://www.bilibili.com/video/BV1mbWg6iEzZ) | cell_0930 | 256 | 2026-11 |
 
 @[/details]
 
-- **更多 pixiv 作品（按收藏排）**：猫猫猫耳朵《[婚礼](https://www.pixiv.net/artworks/141295535)》（收藏 1220）；灰烬《[回不到的CRYCHIC。](https://www.pixiv.net/artworks/111835256)》（收藏 966）；佐倉ツバメ＠お仕事募集中《[むつさきアクナイコラボ](https://www.pixiv.net/artworks/141912303)》（收藏 763）；佐倉ツバメ＠お仕事募集中《[むつさきコラボカフェ衣装](https://www.pixiv.net/artworks/145533922)》（收藏 527）。
+**更多 pixiv 作品**（按收藏排）
+
+| 作品 | 作者 | 收藏 |
+|---|---|---|
+| [婚礼](https://www.pixiv.net/artworks/141295535) | 猫猫猫耳朵 | 1220 |
+| [回不到的CRYCHIC。](https://www.pixiv.net/artworks/111835256) | 灰烬 | 966 |
+| [むつさきアクナイコラボ](https://www.pixiv.net/artworks/141912303) | 佐倉ツバメ＠お仕事募集中 | 763 |
+| [むつさきコラボカフェ衣装](https://www.pixiv.net/artworks/145533922) | 佐倉ツバメ＠お仕事募集中 | 527 |
 
 - **更多 YouTube 视频**：Angel Allen《[Bandori Our Notes it's MyGO Sakiko tells Mutsumi to stop telling everyone her business](https://www.youtube.com/watch?v=YslDFjBCOxE)》。
 

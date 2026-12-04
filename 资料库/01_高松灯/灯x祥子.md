@@ -277,20 +277,63 @@ mygo7 告别 / mygo13 告别 plus / mujica7 告别 promax / mujica13 告别 ultr
 
 @[bilibili](BV1NeHezyEZP "【灯祥手书】- 言って。· 作者：Arcgi4")
 
-- **WebGal / 长篇**：硫离子S2负《[【灯祥/已完结】高松灯想要追逐](https://www.bilibili.com/video/BV18C7QzdE4u)》（简介说基于素祥卡面剧情）；圆脸型小祥《[【灯祥cp向】如果能在这个世界相爱的话——（少女レイ）#7](https://www.bilibili.com/video/BV1JpkJBtExm)》《[#8](https://www.bilibili.com/video/BV1h1Nuz3EaD)》（简介说是灯和祥子互相救赎的故事，语音用 GPT-SoVITS，原文在 LOFTER）、《[【灯祥】主唱貌似在和隔壁键盘手一起孵蛋的样子（上）](https://www.bilibili.com/video/BV1jJx76CEve)》（同一作者，原作者是 LOFTER 的十分钟马娘速配玉龙飞霆）；咸鱼北A《【mygo/灯祥】回到过去的高松灯》（BV1jMQoYxEE9）、《【mygo/灯祥】假如高松灯在乐队解散后尝试自杀》（BV1F5PuecEXX，致郁向）；《【MYGO剧情向】嗜睡症候群#13伪结局-赎罪者与春日之影》（BV1Cp8ozoEas）；《【mygo】【灯祥】再不亲亲，别人就要换台了!》（BV1V6zLYuE46）；《【灯祥/番外】午后的秘密时间》（BV1DAT9zvEk4）。灯祥吧的推荐帖说：「B 站的小甜文比较多？很少在 b 站看到灯祥的 be 向作品」，回帖却是「我们灯祥是这样苦大仇深的 cp 吗，放眼望去全是 be 啊」。
-- **填词**：《[【灯祥|填词】孤独患者](https://www.bilibili.com/video/BV1xPxJ6aEUJ)》（Susser_11，约 6500 播放；简介说歌词是两年前写的，人声用 ACE，视频剪辑这次交给了 Claude）、《[[灯祥填词/巴赫旧约] 我虽从没忘记，却已爱不起](https://www.bilibili.com/video/BV1pUtveNEbG)》（季陌寂寞，ACE Studio，标了「灯祥」「祥灯」两个 tag）、《[【灯祥/填词】《富士山下》：做一场好梦如旧](https://www.bilibili.com/video/BV1rE6EBWEho)》（NP已满的大英雄，约 4500 播放；作者在评论里说「这首歌是以灯的视角写给祥的，计划还有一首祥写给灯的爱情转移」）、《[【灯祥】合唱《晴天》](https://www.bilibili.com/video/BV1nZUwBwEeG)》（请叫我魔王夜言sama，约 5700 播放，AI 翻唱，作者做了和声）
-- **MAD**：《【灯祥/MAD】“我不擦去你名字不可”》（卡夫卡永不加班，BV19iN9e1ECh，七十多万播放）、《【灯祥/MAD】「我、不是什么神明大人」》（Mikoi_，BV12K4y1c7Eq，六十多万）、《【灯祥动画】你会不会是我编的一个谎？》（健康死亡，BV1eQQnYJEcs）、《【MyGO/灯祥】❤坏 女 孩❤——明明是为你才会改变，却回不到从前》（狗剩G_saint，BV1cN4y1f7n4）、《【灯祥/MAD】“别离的歌，早已哼在了嘴边”》（tuleviku，BV16Jt4zaEM1）、《【灯祥/MAD】这一餐名为幸福》（皮药药，BV18PpN6sEYz，简介说用了 AI 生成素材）
+**WebGal / 长篇**
+
+- 硫离子S2负《[【灯祥/已完结】高松灯想要追逐](https://www.bilibili.com/video/BV18C7QzdE4u)》（简介说基于素祥卡面剧情）
+- 圆脸型小祥《[【灯祥cp向】如果能在这个世界相爱的话——（少女レイ）#7](https://www.bilibili.com/video/BV1JpkJBtExm)》《[#8](https://www.bilibili.com/video/BV1h1Nuz3EaD)》（简介说是灯和祥子互相救赎的故事，语音用 GPT-SoVITS，原文在 LOFTER）
+- 《[【灯祥】主唱貌似在和隔壁键盘手一起孵蛋的样子（上）](https://www.bilibili.com/video/BV1jJx76CEve)》（同一作者，原作者是 LOFTER 的十分钟马娘速配玉龙飞霆）
+- 咸鱼北A《【mygo/灯祥】回到过去的高松灯》（BV1jMQoYxEE9）
+- 《【mygo/灯祥】假如高松灯在乐队解散后尝试自杀》（BV1F5PuecEXX，致郁向）
+- 《【MYGO剧情向】嗜睡症候群#13伪结局-赎罪者与春日之影》（BV1Cp8ozoEas）
+- 《【mygo】【灯祥】再不亲亲，别人就要换台了!》（BV1V6zLYuE46）
+- 《【灯祥/番外】午后的秘密时间》（BV1DAT9zvEk4）。灯祥吧的推荐帖说：「B 站的小甜文比较多？很少在 b 站看到灯祥的 be 向作品」，回帖却是「我们灯祥是这样苦大仇深的 cp 吗，放眼望去全是 be 啊」
+
+**填词**
+
+- 《[【灯祥|填词】孤独患者](https://www.bilibili.com/video/BV1xPxJ6aEUJ)》（Susser_11，约 6500 播放；简介说歌词是两年前写的，人声用 ACE，视频剪辑这次交给了 Claude）
+- 《[［灯祥填词/巴赫旧约］ 我虽从没忘记，却已爱不起](https://www.bilibili.com/video/BV1pUtveNEbG)》（季陌寂寞，ACE Studio，标了「灯祥」「祥灯」两个 tag）
+- 《[【灯祥/填词】《富士山下》：做一场好梦如旧](https://www.bilibili.com/video/BV1rE6EBWEho)》（NP已满的大英雄，约 4500 播放；作者在评论里说「这首歌是以灯的视角写给祥的，计划还有一首祥写给灯的爱情转移」）
+- 《[【灯祥】合唱《晴天》](https://www.bilibili.com/video/BV1nZUwBwEeG)》（请叫我魔王夜言sama，约 5700 播放，AI 翻唱，作者做了和声）
+
+**MAD**
+
+- 《【灯祥/MAD】“我不擦去你名字不可”》（卡夫卡永不加班，BV19iN9e1ECh，七十多万播放）
+- 《【灯祥/MAD】「我、不是什么神明大人」》（Mikoi_，BV12K4y1c7Eq，六十多万）
+- 《【灯祥动画】你会不会是我编的一个谎？》（健康死亡，BV1eQQnYJEcs）
+- 《【MyGO/灯祥】❤坏 女 孩❤——明明是为你才会改变，却回不到从前》（狗剩G_saint，BV1cN4y1f7n4）
+- 《【灯祥/MAD】“别离的歌，早已哼在了嘴边”》（tuleviku，BV16Jt4zaEM1）
+- 《【灯祥/MAD】这一餐名为幸福》（皮药药，BV18PpN6sEYz，简介说用了 AI 生成素材）
 
 @[bilibili](BV1C8Hx6PEVY "所以你和我丨灯祥 · 作者：九坨可怜")
 
-- **pixiv「ともさき」**：FriesVanquisher《Nyaaa~》（5500 多收藏）、yogurt_pt「AveMyGo LOG」系列、火车乌乌《灯祥万岁》、E-fa-Dorn《近期的灯祥合集》；「さきとも」：Seine《あなたに夢中になるの》（https://www.pixiv.net/artworks/115081105 ）、神前ときと《神無月の迷子》。
-- **NGA 上的同人长篇**：《[同人][Mygo][黑白祥] 二重身》（[tid=38766786](https://bbs.nga.cn/read.php?tid=38766786&page=11)，黑白两个祥子同时存在的设定）、《高松灯似乎被什么东西附身了》（[tid=40414259](https://bbs.nga.cn/read.php?tid=40414259&page=178)，超自然 AU）、《迷子与人偶在神秘世界的飘摇行路》（[tid=46698195](https://nga.178.com/read.php?page=3&tid=46698195)，异世界 AU）、《龙族灯穿越》（[tid=45967410](https://nga.178.com/read.php?page=2&tid=45967410)）、《祥丁的早晨 / 百变小祥》（[tid=40596330](https://bbs.nga.cn/read.php?page=2&tid=40596330)）；安科《羽丘日谭 ~ 爱灯祥的一千零一个日夜》（[tid=46968291](https://nga.178.com/read.php?pid=871553856&tid=46968291)），标题带「爱灯祥」，以灯祥线为主。
+**pixiv「ともさき」**
+
+- FriesVanquisher《Nyaaa~》（5500 多收藏）、yogurt_pt「AveMyGo LOG」系列
+- 火车乌乌《灯祥万岁》
+- E-fa-Dorn《近期的灯祥合集》
+- 「さきとも」：Seine《あなたに夢中になるの》（https://www.pixiv.net/artworks/115081105 ）
+- 神前ときと《神無月の迷子》
+
+**NGA 上的同人长篇**
+
+- 《[同人][Mygo][黑白祥] 二重身》（[tid=38766786](https://bbs.nga.cn/read.php?tid=38766786&page=11)，黑白两个祥子同时存在的设定）
+- 《高松灯似乎被什么东西附身了》（[tid=40414259](https://bbs.nga.cn/read.php?tid=40414259&page=178)，超自然 AU）
+- 《迷子与人偶在神秘世界的飘摇行路》（[tid=46698195](https://nga.178.com/read.php?page=3&tid=46698195)，异世界 AU）
+- 《龙族灯穿越》（[tid=45967410](https://nga.178.com/read.php?page=2&tid=45967410)）
+- 《祥丁的早晨 / 百变小祥》（[tid=40596330](https://bbs.nga.cn/read.php?page=2&tid=40596330)）
+- 安科《羽丘日谭 ~ 爱灯祥的一千零一个日夜》（[tid=46968291](https://nga.178.com/read.php?pid=871553856&tid=46968291)），标题带「爱灯祥」，以灯祥线为主
 - **LOFTER**：「待完成乐章 24h」是灯祥圈的一次 24 小时接力企划，在 LOFTER 搜标签 #待完成乐章24h 可以看到全部作品；上面那条《春/嵐》是它在 B 站的分镜版。图文可以去 NGA「高松灯 真爱楼」（[tid=43963127](https://bbs.nga.cn/read.php?page=411&tid=43963127)、[2.0 版 tid=46998010](https://ngabbs.com/read.php?page=57&tid=46998010)）里找 LOFTER 外链。
 - **贴吧**：《监禁祥子的灯》（2024-10）。
 
 更多见《祥子x灯.md》。
 
-- **更多 B 站视频（按播放排）**：谷歌咕咕鸽《[【mygo/填词/灯祥】听一万遍春日影能重建crychic吗](https://www.bilibili.com/video/BV1Kgx4eGEWD)》（5426 播放，2024-09）；NP已满的大英雄《[【填词/灯祥对唱】《兰亭序》](https://www.bilibili.com/video/BV1wZptzoEFN)》（2182 播放，2025-09）；托尔斯泰滑稽《[灯祥【MyGo！！！！！！】/带我去找夜生活](https://www.bilibili.com/video/BV1gt42157uP)》（189 播放，2024-03）。
+**更多 B 站视频**（按播放排）
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【mygo/填词/灯祥】听一万遍春日影能重建crychic吗](https://www.bilibili.com/video/BV1Kgx4eGEWD) | 谷歌咕咕鸽 | 5426 | 2024-09 |
+| [【填词/灯祥对唱】《兰亭序》](https://www.bilibili.com/video/BV1wZptzoEFN) | NP已满的大英雄 | 2182 | 2025-09 |
+| [灯祥【MyGo！！！！！！】/带我去找夜生活](https://www.bilibili.com/video/BV1gt42157uP) | 托尔斯泰滑稽 | 189 | 2024-03 |
 
 - **更多 NGA 帖子（按发布时间排）**：《[晚上泛式聊到灯祥关系](https://bbs.nga.cn/read.php?tid=43176777)》（讨论帖，2025-02）。
 

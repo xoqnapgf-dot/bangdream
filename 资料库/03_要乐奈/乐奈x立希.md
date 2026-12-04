@@ -384,10 +384,34 @@ MyGO!!!!! 动画公式书附赠的广播剧 CD 里有一段猫希，B 站切片�
 
   - 《【Mygo/猫希】野犬与野良猫》（-六尾妖姬-，#1 BV1qwx2eEEXH，10 万播放；#2 BV1xa9tYPEDj），简介「起因是感觉B站上的猫希创作太少不够看，干脆尝试着自己也写一个」
   - 《【Mygo/猫希】懵懂或不懂的两人》（徒花町，BV13s3zeJEa8，6 万播放）、《【mygo/猫希】通宵，与猫》（東佰anon，BV14GC6YuEBN，2.9 万播放）、《【MYGO/猫希】小猫坠入爱河》（柏珂怔琉，BV1uYNweoEZX，原作 LOFTER 抹茶荞麦）、《【Mygo】【猫希】孤魂立希不会爱上阴阳眼猫猫#1》（Agarpain，BV1YKRUYvEiK）、《【mygo二创/猫希/日常】木头立希读不懂猫猫的喜欢》（哈喽笨小梦，BV1rhRLBUEGz）、《【猫希】荞麦面喷泉》（绿草如茵的丰茵，BV19LYi6CEFb）、《【MYGO/猫希】抹茶味的勇气》（7zee奖励俱乐部，BV1fin76PEEW，简介「b站的猫希二创我基本都看完了…就自己产点粮吃吧」）、《【OurNotes/MyGO】立希捡到淋湿的猫（猫希#1）》（轰擂金刚希，BV1ASaV6FEAi）
-- **手书和 MMD**：《（猫希）被留下印记的立希》（千早上飞，BV17C3azYEdR，7.2 万播放）、《【猫希】儿童节的礼物（补）》（饥之恶-EvilofHunger，BV1CKTVz3E3z，7.2 万播放）、《两个笨蛋怎么谈恋爱啊【MyGO/猫希】》（早田忧Hayata，BV1drwzeNETE）、《【MyGo手书/猫希】ステンドノクターン》（FiozxBll，BV1GhKxeAEpo）、《【猫希猫/手书】如果你碰到我我就会》（BV1wERHYkEUA）、《【猫希cp向】【手书】假药，慎吃》（邪王睡不着，BV185vPekEfz）
-- **剪辑**：《猫猫向Rikki撒娇十分钟（自用）》（椎名乐奈，BV1cu4y1A7jd，10 万播放）、《要乐奈抓立希手一分钟》（Akihi1124，BV1yQRQYhEs1）、《【MyGo/中字】立希：我不叫抹茶芭菲》（赤月陌七，MyGO 小剧场熟肉，BV1U8CrY1EAb，「猫：抹茶芭菲 立希：我的名字不是抹茶芭菲 猫：rikki……抹茶芭菲」）
-- **填词和 AI 翻唱**：《【MyGO填词/猫希对唱】立希去哪儿》（梓倩与威廉卡特，BV1wiiiBwE2G，简介「其实立希cp里最喜欢的还是猫希」）、《【MyGO填词/猫希】“有你在不孤单，有你陪更心安”《越长大越孤单》2026立希生贺》（发癫Nemo，BV1zpu86GEtk）、《【AI猫希】顶天立地の小曲“我本将心向明月，奈何明月照沟渠”》（得soyo得天下，BV1W6FazLEhj，13 万播放）
-- **pixiv**：「らなたき」下 Xutarros 的一串【猫希】（《🐱蹭🐺》https://www.pixiv.net/artworks/141714977 、《猫儿批发》https://www.pixiv.net/artworks/149208231 ），魚魚《貓希》（https://www.pixiv.net/artworks/139998909 ）；「たきらな」下 KAIDOU《RANA&RIKI》（https://www.pixiv.net/artworks/147350939 ）、すず《おねだりの成功率を上げようとする楽奈ちゃん》（想提高撒娇成功率的乐奈，https://www.pixiv.net/artworks/145359479 ）、チリデ《面倒をみる》（https://www.pixiv.net/artworks/148691203 ）。
+
+**手书和 MMD**
+
+- 《（猫希）被留下印记的立希》（千早上飞，BV17C3azYEdR，7.2 万播放）
+- 《【猫希】儿童节的礼物（补）》（饥之恶-EvilofHunger，BV1CKTVz3E3z，7.2 万播放）
+- 《两个笨蛋怎么谈恋爱啊【MyGO/猫希】》（早田忧Hayata，BV1drwzeNETE）
+- 《【MyGo手书/猫希】ステンドノクターン》（FiozxBll，BV1GhKxeAEpo）
+- 《【猫希猫/手书】如果你碰到我我就会》（BV1wERHYkEUA）
+- 《【猫希cp向】【手书】假药，慎吃》（邪王睡不着，BV185vPekEfz）
+
+**剪辑**
+
+- 《猫猫向Rikki撒娇十分钟（自用）》（椎名乐奈，BV1cu4y1A7jd，10 万播放）
+- 《要乐奈抓立希手一分钟》（Akihi1124，BV1yQRQYhEs1）
+- 《【MyGo/中字】立希：我不叫抹茶芭菲》（赤月陌七，MyGO 小剧场熟肉，BV1U8CrY1EAb，「猫：抹茶芭菲 立希：我的名字不是抹茶芭菲 猫：rikki……抹茶芭菲」）
+
+**填词和 AI 翻唱**
+
+- 《【MyGO填词/猫希对唱】立希去哪儿》（梓倩与威廉卡特，BV1wiiiBwE2G，简介「其实立希cp里最喜欢的还是猫希」）
+- 《【MyGO填词/猫希】“有你在不孤单，有你陪更心安”《越长大越孤单》2026立希生贺》（发癫Nemo，BV1zpu86GEtk）
+- 《【AI猫希】顶天立地の小曲“我本将心向明月，奈何明月照沟渠”》（得soyo得天下，BV1W6FazLEhj，13 万播放）
+
+**pixiv**
+
+- 「らなたき」下 Xutarros 的一串【猫希】（《🐱蹭🐺》https://www.pixiv.net/artworks/141714977 、《猫儿批发》https://www.pixiv.net/artworks/149208231 ），魚魚《貓希》（https://www.pixiv.net/artworks/139998909 ）
+- 「たきらな」下 KAIDOU《RANA&RIKI》（https://www.pixiv.net/artworks/147350939 ）
+- すず《おねだりの成功率を上げようとする楽奈ちゃん》（想提高撒娇成功率的乐奈，https://www.pixiv.net/artworks/145359479 ）
+- チリデ《面倒をみる》（https://www.pixiv.net/artworks/148691203 ）
 
 ![乐奈与立希 · KAIDOU《RANA&RIKI》（pixiv）](https://embed.pixiv.net/artwork.php?illust_id=147350939 "pixiv · KAIDOU《RANA&RIKI》")
 

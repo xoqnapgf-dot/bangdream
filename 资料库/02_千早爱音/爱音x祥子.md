@@ -193,14 +193,62 @@ Ave Mujica 第 5 话，祥子在鞋柜里的便利贴「小祥，你幸福吗？
 
 @[bilibili](BV1xT421i7yN "【OOC注意/手书】ハッピーエンドじゃ愛せない【爱祥无差】 · 作者：羽見hanemi")
 
-- **pixiv**：BBSiNDaY《爱祥》（3500 多收藏，https://www.pixiv.net/artworks/113740633 ）、FriesVanquisher《Precious Time Together》（https://www.pixiv.net/artworks/133790673 ）、二狗子茶壶BRH《IF 开始》、you-q《バンドリ漫画35》、Grover.Y《爱音祥子贴贴》；「さきあの」几乎是水牛一个人画的，《捏造*3》《毕业快乐》《正月》。
-- **B 站手书 / 填词**：《ハッピーエンドじゃ愛せない》（羽見hanemi，BV1xT421i7yN，十万播放，评论区点赞最高的是「爱祥爽点解析：《被乐队嫌弃的我拐走了她们的白月光》」）、《【Mygo/爱祥/手书】ブラウニー》（一般路过たこ焼，BV1BG411U71v）、《【爱祥/填词】不该》（iya莫莫，BV1zchcz8EKu，约 2.6 万播放，周杰伦原曲）
+**pixiv**
+
+- BBSiNDaY《爱祥》（3500 多收藏，https://www.pixiv.net/artworks/113740633 ）
+- FriesVanquisher《Precious Time Together》（https://www.pixiv.net/artworks/133790673 ）
+- 二狗子茶壶BRH《IF 开始》
+- you-q《バンドリ漫画35》
+- Grover.Y《爱音祥子贴贴》
+- 「さきあの」几乎是水牛一个人画的，《捏造*3》《毕业快乐》《正月》
+
+**B 站手书 / 填词**
+
+- 《ハッピーエンドじゃ愛せない》（羽見hanemi，BV1xT421i7yN，十万播放，评论区点赞最高的是「爱祥爽点解析：《被乐队嫌弃的我拐走了她们的白月光》」）
+- 《【Mygo/爱祥/手书】ブラウニー》（一般路过たこ焼，BV1BG411U71v）
+- 《【爱祥/填词】不该》（iya莫莫，BV1zchcz8EKu，约 2.6 万播放，周杰伦原曲）
 - **B 站动画 / 小剧场**：《爱祥：吃雪糕》（欧邓酱，BV1sRNrzsEMW，二十一万播放）
-- **B 站 WebGal / 有声长篇**：《【MyGO/爱祥】二周目爱音，但是爱祥》系列（摸鱼王紧张又刺激，BV1WM4m1R7Xt，第一集二十三万播放）、《【MyGO/爱祥】未婚妻是坏脾气大小姐》（我一贯主张吃全麦面包，BV1nfQHYeEAg，全 14 集）、《【爱祥/十分糖】祥音花开四季春》（千早小草，BV1594nerEbC）、《【爱祥爱/长篇】倘若能予你之爱》（百变丰川祥，BV1o11KYvEB8）、《【MyGO/爱祥】圣剑使爱音》（粉彩祥，BV1dsTPzTExS）
-- **《倘若能予你之爱》**：百变丰川祥把晓月美时情如焰丶（改编自老福特同名作品）的爱祥长篇做成了 WebGAL 视频，简介写的是：「天降浩劫后的爱音，债务缠身的祥子，两个可怜的少女因为缘分暂时住在同一个屋檐下，困顿在温饱线的二人会走出怎样的故事，做出怎样的挣扎呢？」UP 称这是自己最喜欢的爱祥剧情向系列。依次是：[#0 序](https://www.bilibili.com/video/BV1vLyPYsED8)（2024-10-17，11.3 万播放）、[#01 覆巢](https://www.bilibili.com/video/BV1hCyAYjEG1)（3.7 万）、[#2 上 寄篱](https://www.bilibili.com/video/BV1o11KYvEB8)、[#2 下 解围](https://www.bilibili.com/video/BV1LU1KYeEpf)、[#3 风雨穷途心何甘 重拾吉他意未宁](https://www.bilibili.com/video/BV1Q7SGYXEZ1)、[#3.5 虑前路千早三思 搏未来爱音入队](https://www.bilibili.com/video/BV1e7DaYEEec)、[#4 心忐忑鸡团聚首 天赋现爱音练琴](https://www.bilibili.com/video/BV1MfBmYpE4u)、[#5 人偶合练筹预演，爱音独行探病房](https://www.bilibili.com/video/BV1TbiDYXEQ9)、[#5.5 往日之影](https://www.bilibili.com/video/BV18eqQYwEk8)、[#6 巧相遇初华推心 得点拨爱音图变](https://www.bilibili.com/video/BV1UBkzYBETB)。评论里一条说：「我愿封之为最正统爱祥。比起爱音拉扯堕入黑暗的祥子，或者当共犯伤害别人，把爱音也干下来就显得两人对等多了。完美的cp感，完全可以成为真正的灵魂伴侣。两人一同战胜生活的困难，爬出谷底，日久生情，太甜辣」；另一条说：「历经沧桑的大蓝章鱼带着小粉章鱼在社会上闯荡的样子。太美味了，烟火味使得这对爱祥不同我看过的充满青春气息的爱祥，变得别有一番风味」。
-- **B 站 WebGal / 剪辑（续）**：《【爱祥】假如初中爱音遇见了打工小祥？》系列（ChihayaTomor1n，BV1VY3h63EtT，2026 年连载）、《【MyGO/爱祥】如果爱音和祥子是同班》系列（古月丶星宇，BV1bZ421x7Pn，第一集十二万播放）、《【MyGO/爱祥】丰川祥子无法抗拒千早爱音？》（粉彩祥，2025-03）
-- **NGA 安科**：《[安科/安价][迷途之子][颂乐人偶][爱祥]千早爱音的传奇大冒险》（2025-10 起连载）、《[安科][mygo][爱祥][短篇]丰川大小姐想让我告白～学生会的恋爱头脑战～》（tid=43176967，2025-02；开篇设定是「恋爱即是战争！！！！！最先喜欢上别人的一方，最先向对方告白的一方。——便是输家。」爱音是学生会长，祥子是推举人）、《[同人][mygo][爱祥]爱，相依偎的一千零一夜》（tid=41360986，2024-08-21；北海道的民宿里，爱音在钢琴上弹起《亚麻色头发的少女》，闪回到初遇）、《[同人][安科][安价]魔法少女爱祥与 168 本魔道书》（tid=46011675，2026 年 2 月起；开头：「这个世界的魔法少女吗？还请原谅，我无法理解你们之中派系的差别。」）
-- **贴吧文**：《（爱祥重力小作文）幽灵小姐》（萌战吧，2023-08）、《【祥子生贺】（大正爱祥）东京假日》（萌战吧，2024-02）、《（爱祥）Initial Fantasy》（mygo 吧，2024-05）、《【爱祥】踊之子》（mygo 吧，2024-06）
+
+**B 站 WebGal / 有声长篇**
+
+- 《【MyGO/爱祥】二周目爱音，但是爱祥》系列（摸鱼王紧张又刺激，BV1WM4m1R7Xt，第一集二十三万播放）
+- 《【MyGO/爱祥】未婚妻是坏脾气大小姐》（我一贯主张吃全麦面包，BV1nfQHYeEAg，全 14 集）
+- 《【爱祥/十分糖】祥音花开四季春》（千早小草，BV1594nerEbC）
+- 《【爱祥爱/长篇】倘若能予你之爱》（百变丰川祥，BV1o11KYvEB8）
+- 《【MyGO/爱祥】圣剑使爱音》（粉彩祥，BV1dsTPzTExS）
+
+**《倘若能予你之爱》**
+
+- 百变丰川祥把晓月美时情如焰丶（改编自老福特同名作品）的爱祥长篇做成了 WebGAL 视频，简介写的是：「天降浩劫后的爱音，债务缠身的祥子，两个可怜的少女因为缘分暂时住在同一个屋檐下，困顿在温饱线的二人会走出怎样的故事，做出怎样的挣扎呢？」UP 称这是自己最喜欢的爱祥剧情向系列。依次是：[#0 序](https://www.bilibili.com/video/BV1vLyPYsED8)（2024-10-17，11.3 万播放）
+- [#01 覆巢](https://www.bilibili.com/video/BV1hCyAYjEG1)（3.7 万）
+- [#2 上 寄篱](https://www.bilibili.com/video/BV1o11KYvEB8)
+- [#2 下 解围](https://www.bilibili.com/video/BV1LU1KYeEpf)
+- [#3 风雨穷途心何甘 重拾吉他意未宁](https://www.bilibili.com/video/BV1Q7SGYXEZ1)
+- [#3.5 虑前路千早三思 搏未来爱音入队](https://www.bilibili.com/video/BV1e7DaYEEec)
+- [#4 心忐忑鸡团聚首 天赋现爱音练琴](https://www.bilibili.com/video/BV1MfBmYpE4u)
+- [#5 人偶合练筹预演，爱音独行探病房](https://www.bilibili.com/video/BV1TbiDYXEQ9)
+- [#5.5 往日之影](https://www.bilibili.com/video/BV18eqQYwEk8)
+- [#6 巧相遇初华推心 得点拨爱音图变](https://www.bilibili.com/video/BV1UBkzYBETB)。评论里一条说：「我愿封之为最正统爱祥。比起爱音拉扯堕入黑暗的祥子，或者当共犯伤害别人，把爱音也干下来就显得两人对等多了。完美的cp感，完全可以成为真正的灵魂伴侣。两人一同战胜生活的困难，爬出谷底，日久生情，太甜辣」；另一条说：「历经沧桑的大蓝章鱼带着小粉章鱼在社会上闯荡的样子。太美味了，烟火味使得这对爱祥不同我看过的充满青春气息的爱祥，变得别有一番风味」
+
+**B 站 WebGal / 剪辑（续）**
+
+- 《【爱祥】假如初中爱音遇见了打工小祥？》系列（ChihayaTomor1n，BV1VY3h63EtT，2026 年连载）
+- 《【MyGO/爱祥】如果爱音和祥子是同班》系列（古月丶星宇，BV1bZ421x7Pn，第一集十二万播放）
+- 《【MyGO/爱祥】丰川祥子无法抗拒千早爱音？》（粉彩祥，2025-03）
+
+**NGA 安科**
+
+- 《[安科/安价][迷途之子][颂乐人偶][爱祥]千早爱音的传奇大冒险》（2025-10 起连载）
+- 《[安科][mygo][爱祥][短篇]丰川大小姐想让我告白～学生会的恋爱头脑战～》（tid=43176967，2025-02；开篇设定是「恋爱即是战争！！！！！最先喜欢上别人的一方，最先向对方告白的一方。——便是输家。」爱音是学生会长，祥子是推举人）
+- 《[同人][mygo][爱祥]爱，相依偎的一千零一夜》（tid=41360986，2024-08-21；北海道的民宿里，爱音在钢琴上弹起《亚麻色头发的少女》，闪回到初遇）
+- 《[同人][安科][安价]魔法少女爱祥与 168 本魔道书》（tid=46011675，2026 年 2 月起；开头：「这个世界的魔法少女吗？还请原谅，我无法理解你们之中派系的差别。」）
+
+**贴吧文**
+
+- 《（爱祥重力小作文）幽灵小姐》（萌战吧，2023-08）
+- 《【祥子生贺】（大正爱祥）东京假日》（萌战吧，2024-02）
+- 《（爱祥）Initial Fantasy》（mygo 吧，2024-05）
+- 《【爱祥】踊之子》（mygo 吧，2024-06）
 
 @[bilibili](BV1wS411N7wU "【MyGO/爱祥】丰川祥子梦到自己跟千早爱音接吻?（#1） · 作者：呃吩咐的沟通呢")
 
@@ -208,13 +256,59 @@ Ave Mujica 第 5 话，祥子在鞋柜里的便利贴「小祥，你幸福吗？
 
 - **目录**：千羽鸿漪（简介里推贴吧的爱祥吧）做过两份爱祥长篇二创的索引：[《个人推荐向｜B站视频化mygo爱祥长篇二创收集贴》](https://www.bilibili.com/read/cv41519870)（1.4 万阅读）和[《薄溟之际，魄月初舞｜mujica后时代爱祥长篇二创介绍（附DLC）》](https://www.bilibili.com/read/cv41391513)（约 4900 阅读）。第一份把「三大山」列为必看：《骆驼祥子能找到自己的爱吗》《二周目爱音，但是爱祥》《丰川祥子梦到自己跟千早爱音接吻?》。
 - **三大山**：[《【MYGO】骆驼祥子能找到自己的爱吗？》](https://www.bilibili.com/video/BV1hG411a7DB)（丧心病狂的喵星人，2023 年 12 月开更，#1 播放 20.8 万；[#14](https://www.bilibili.com/video/BV167421K77q) 的简介写道：「爱音基本上了解了祥子的一切，但是祥子对爱音的本质却知道的并不多……而越是不对等关系，又往往越容易滋生病态的感情」）；[《【MyGO/爱祥】丰川祥子梦到自己跟千早爱音接吻?》](https://www.bilibili.com/video/BV1wS411N7wU)（呃吩咐的沟通呢，28.1 万播放，2024 年 6 月，Lofter 原作的视频化，社区叫「联机作梦」）。
-- **更多长篇**：[《【MyGO】经典灵魂互换，但是爱音和祥子》](https://www.bilibili.com/video/BV1Mq421w7t7)（客服小祥_official，26.7 万）、[《【规则怪谈 X Mygo】羽丘封校篇》](https://www.bilibili.com/video/BV1p9vjeeEoL)（西伯利亚带带带仓鼠，23.2 万）、[《【Mentiris#1】「我，无畏谎言」——从第九集开始的 if》](https://www.bilibili.com/video/BV1Zi4y1v78Z)（长情薇欧拉，22 万，2023 年 12 月）、[《祥子和爱音的异世界冒险》](https://www.bilibili.com/video/BV1G1ZcY5Ep1)（宫永美穗是勇者，14.5 万）、[《出门，然后捡到路边饿晕的爱音》](https://www.bilibili.com/video/BV1vLyPYsED8)（百变丰川祥，11.3 万）、[《千早爱音的凋亡》](https://www.bilibili.com/video/BV1Y88SehESQ)（夏日消溶L，9 万）、[《假如爱音捡到祥子》](https://www.bilibili.com/video/BV1uZ9yYnER6)（贪生若叶睦，8.2 万）、[《如果祥子也去英国留学》](https://www.bilibili.com/video/BV1kt421M7dz)（紫砂壶里装拿铁，7.2 万）、[《从相亲开始的恋爱喜剧》](https://www.bilibili.com/video/BV1XC41177U3)（镜刹那，5.7 万）、[《假如千早爱音是小提琴手》](https://www.bilibili.com/video/BV1Z998YdEjC)（小不点儿先生，6.3 万）、[《街角魔族》](https://www.bilibili.com/video/BV1CkxTemEW2)（千早小草，6.3 万）、[《变成猫的千早爱音》](https://www.bilibili.com/video/BV1fH4y1j7LC)（泥丸呀，5.4 万）、[《破产，然后成为驻家女仆》](https://www.bilibili.com/video/BV1M1H3etEEq)（HIBIKI家的初，4 万）、[《假如千早爱音曾是丰川祥子的初中同学》](https://www.bilibili.com/video/BV1oZV8zwEud)（高松家灯皇，2025 年 5 月起，2026 年 4 月更到[第八章](https://www.bilibili.com/video/BV1mNDjBDEvQ)）、[《被抛弃后爱音决定搞爱祥》](https://www.bilibili.com/video/BV1abhU6iEc2)（闲鱼tudou，2026 年 9 月）。
+
+**更多长篇**
+
+- [《【MyGO】经典灵魂互换，但是爱音和祥子》](https://www.bilibili.com/video/BV1Mq421w7t7)（客服小祥_official，26.7 万）
+- [《【规则怪谈 X Mygo】羽丘封校篇》](https://www.bilibili.com/video/BV1p9vjeeEoL)（西伯利亚带带带仓鼠，23.2 万）
+- [《【Mentiris#1】「我，无畏谎言」——从第九集开始的 if》](https://www.bilibili.com/video/BV1Zi4y1v78Z)（长情薇欧拉，22 万，2023 年 12 月）
+- [《祥子和爱音的异世界冒险》](https://www.bilibili.com/video/BV1G1ZcY5Ep1)（宫永美穗是勇者，14.5 万）
+- [《出门，然后捡到路边饿晕的爱音》](https://www.bilibili.com/video/BV1vLyPYsED8)（百变丰川祥，11.3 万）
+- [《千早爱音的凋亡》](https://www.bilibili.com/video/BV1Y88SehESQ)（夏日消溶L，9 万）
+- [《假如爱音捡到祥子》](https://www.bilibili.com/video/BV1uZ9yYnER6)（贪生若叶睦，8.2 万）
+- [《如果祥子也去英国留学》](https://www.bilibili.com/video/BV1kt421M7dz)（紫砂壶里装拿铁，7.2 万）
+- [《从相亲开始的恋爱喜剧》](https://www.bilibili.com/video/BV1XC41177U3)（镜刹那，5.7 万）
+- [《假如千早爱音是小提琴手》](https://www.bilibili.com/video/BV1Z998YdEjC)（小不点儿先生，6.3 万）
+- [《街角魔族》](https://www.bilibili.com/video/BV1CkxTemEW2)（千早小草，6.3 万）
+- [《变成猫的千早爱音》](https://www.bilibili.com/video/BV1fH4y1j7LC)（泥丸呀，5.4 万）
+- [《破产，然后成为驻家女仆》](https://www.bilibili.com/video/BV1M1H3etEEq)（HIBIKI家的初，4 万）
+- [《假如千早爱音曾是丰川祥子的初中同学》](https://www.bilibili.com/video/BV1oZV8zwEud)（高松家灯皇，2025 年 5 月起，2026 年 4 月更到[第八章](https://www.bilibili.com/video/BV1mNDjBDEvQ)）
+- [《被抛弃后爱音决定搞爱祥》](https://www.bilibili.com/video/BV1abhU6iEc2)（闲鱼tudou，2026 年 9 月）
 - **羽丘爱祥学生会**：晚月樱的系列，[#1 春之篇](https://www.bilibili.com/video/BV1HR5bzuEND)（4.1 万播放）到[#4 冬之篇](https://www.bilibili.com/video/BV1CkE7zpE15)，简介说原文是《【圣诞爱祥接力 41h】White Spell》（奈良良柴犬）。
-- **龙虾NL 的 Lofter 视频化**：[《假如爱音说谎前置装甲就会变厚！》](https://www.bilibili.com/video/BV1wPMMzwEYh)（9.5 万）、[《丰川祥子卡在墙里了？》](https://www.bilibili.com/video/BV1stKczyE5a)、[《如果爱音一说丰川集团四个字，丰川祥子身体就会起反应的话》](https://www.bilibili.com/video/BV1gcMjzKEf7)、[《这次不会再被推开》](https://www.bilibili.com/video/BV1DsN9zeEpP)、[《所有风平浪静的明天》](https://www.bilibili.com/video/BV1Y77uzCEqF)。
-- **安科视频**：[《丰川祥子、为了人类的未来而战……真的能战吗？》](https://www.bilibili.com/video/BV1PQ9iYpE46)（九月九的鱼，8 万）、[《祥子的未来婚活大作战！帮帮我，哆啦喵梦~》](https://www.bilibili.com/video/BV1iRfKYiEaB)（高松希卡利，6.9 万）、[《迷子和人偶们在破坏霍格沃茨的世界观》](https://www.bilibili.com/video/BV1TWmDYjE1V)（圣白圣白莲，6.4 万）、[《爱祥探案集：1924》](https://www.bilibili.com/video/BV1UVo7YjE6n)（月落咕啼鸽一天）。
-- **手书和短篇**：[《【手书/爱祥/再见宣言】向曾软弱的我说再见》](https://www.bilibili.com/video/BV1zUpReMEB6)（千早小草，2024 年 8 月，简介说是第一次做手书、通宵做完的）、[《来玩二字接龙吧》](https://www.bilibili.com/video/BV1LcLT6SEcK)（长行载歌，2026 年 5 月）、[《"如果可以"的话 能做我一人的"太阳/月亮"吗》](https://www.bilibili.com/video/BV1UwSuYTEk6)（雾雨DuD，误解向 MAD）、[《鸡狗公演海报爱祥互相模仿对方的动作，爱祥赢？》](https://www.bilibili.com/video/BV1tSuezJEbW)（丰川祥子吧的共用号，1.9 万）、[《病娇爱祥的恋爱日常》](https://www.bilibili.com/video/BV1pq2VBtETQ)（双鱼味道的来来）。
+
+**龙虾NL 的 Lofter 视频化**
+
+- [《假如爱音说谎前置装甲就会变厚！》](https://www.bilibili.com/video/BV1wPMMzwEYh)（9.5 万）
+- [《丰川祥子卡在墙里了？》](https://www.bilibili.com/video/BV1stKczyE5a)
+- [《如果爱音一说丰川集团四个字，丰川祥子身体就会起反应的话》](https://www.bilibili.com/video/BV1gcMjzKEf7)
+- [《这次不会再被推开》](https://www.bilibili.com/video/BV1DsN9zeEpP)
+- [《所有风平浪静的明天》](https://www.bilibili.com/video/BV1Y77uzCEqF)
+
+**安科视频**
+
+- [《丰川祥子、为了人类的未来而战……真的能战吗？》](https://www.bilibili.com/video/BV1PQ9iYpE46)（九月九的鱼，8 万）
+- [《祥子的未来婚活大作战！帮帮我，哆啦喵梦~》](https://www.bilibili.com/video/BV1iRfKYiEaB)（高松希卡利，6.9 万）
+- [《迷子和人偶们在破坏霍格沃茨的世界观》](https://www.bilibili.com/video/BV1TWmDYjE1V)（圣白圣白莲，6.4 万）
+- [《爱祥探案集：1924》](https://www.bilibili.com/video/BV1UVo7YjE6n)（月落咕啼鸽一天）
+
+**手书和短篇**
+
+- [《【手书/爱祥/再见宣言】向曾软弱的我说再见》](https://www.bilibili.com/video/BV1zUpReMEB6)（千早小草，2024 年 8 月，简介说是第一次做手书、通宵做完的）
+- [《来玩二字接龙吧》](https://www.bilibili.com/video/BV1LcLT6SEcK)（长行载歌，2026 年 5 月）
+- [《"如果可以"的话 能做我一人的"太阳/月亮"吗》](https://www.bilibili.com/video/BV1UwSuYTEk6)（雾雨DuD，误解向 MAD）
+- [《鸡狗公演海报爱祥互相模仿对方的动作，爱祥赢？》](https://www.bilibili.com/video/BV1tSuezJEbW)（丰川祥子吧的共用号，1.9 万）
+- [《病娇爱祥的恋爱日常》](https://www.bilibili.com/video/BV1pq2VBtETQ)（双鱼味道的来来）
 - **专栏小说**：百合是文明进步的阶梯《[日常生活（爱祥）](https://www.bilibili.com/opus/1055529689539411970)》（2025-04）：祥子彻底脱离丰川家后，爱音一个月里天天来表白，祥子最后说「如果你是认真的，那我们交往吧」；都是只有刀《[月季，玫瑰【新年番外】](https://www.bilibili.com/opus/886915063098638355)》（2024-01），设定是两个祥子和爱音同住。
-- **LOFTER**：叁水合甘草糖（[wisteria249](https://www.lofter.com/app/wisteria249)）同时写「爱祥」和「祥爱」，用的标签里有「あのさきで恋に落ちた」；《三打绿豆冰》的摘要是羽丘高二、学生会换届，蓝发键盘手以微弱优势赢过粉毛吉他手。NGA 帖里给出的合集有《一同受困于这场雨中》（相合伞）、《迷路日～与你共绘的每一天》、《平凡的我和不平凡的你》（一年 B 班的爱音）、《假戏真做》（假扮女友）、《酸甜爱祥短篇集》。
+
+**LOFTER**
+
+- 叁水合甘草糖（[wisteria249](https://www.lofter.com/app/wisteria249)）同时写「爱祥」和「祥爱」，用的标签里有「あのさきで恋に落ちた」
+- 《三打绿豆冰》的摘要是羽丘高二
+- 学生会换届，蓝发键盘手以微弱优势赢过粉毛吉他手。NGA 帖里给出的合集有《一同受困于这场雨中》（相合伞）
+- 《迷路日～与你共绘的每一天》
+- 《平凡的我和不平凡的你》（一年 B 班的爱音）
+- 《假戏真做》（假扮女友）
+- 《酸甜爱祥短篇集》
 
 《日常生活（爱祥）》的全文：
 
@@ -353,39 +447,56 @@ Ave Mujica 第 5 话，祥子在鞋柜里的便利贴「小祥，你幸福吗？
 
 @[/原文]
 
-- **更多 B 站视频（按播放排）**：莉洁贝尔酱《[【爱祥】我怎么可能成为你的妻子？！不行不行！ ......也不是不行！](https://www.bilibili.com/video/BV1VC6dYpEzt)》（7.8 万播放，2025-01）；莉洁贝尔酱《[【爱祥】#1 糟糕我被祥，祥！祥？包围了    千早祥子被陨石解放了](https://www.bilibili.com/video/BV1cpLtzKEqy)》（5.3 万播放，2025-04）；许我再相依《[【Mygo/爱祥】假如祥子是虾头女（上）](https://www.bilibili.com/video/BV1gZS9YqEsX)》（4.6 万播放，2024-11）；千早小草《[【爱祥/剧场版】圣诞老人被我告白了☆笨蛋们的恋爱头脑战](https://www.bilibili.com/video/BV12LChYLEo7)》（4.5 万播放，2024-12）；粉彩祥《[【MyGO/爱祥】灵魂连结剧场版2025](https://www.bilibili.com/video/BV1pA5wzFEvZ)》（4.2 万播放，2025-05）；沉迷星叫《[【爱祥】假如千早爱音和丰川祥子是宿敌(迫真)](https://www.bilibili.com/video/BV1SpKWzjEdx)》（4.1 万播放，2025-06）；龙虾NL《[【Mygo-爱祥】软糯小爱音不会遇上丰川家大小姐？](https://www.bilibili.com/video/BV1gRjMziE5d)》（3.9 万播放，2025-05）；悠闲的小狐桑《[【Mygo/爱祥】魅魔小祥与美味爱音#1](https://www.bilibili.com/video/BV15CQ8Y2ExD)》（3.8 万播放，2025-03）；Caffe1ne-《[【MyGO/爱祥】余烬能成为谁人的太阳吗？#1](https://www.bilibili.com/video/BV1yZNJeYEPB)》（3.6 万播放，2025-02）；安临漾原Elucarlipo《[【MyGo!!/爱祥】 救救我吧，爱音同学!!! #1](https://www.bilibili.com/video/BV1dnVYeyEzQ)》（3.6 万播放，2024-06）；缘素子《[【爱祥向/MyGO】祥子别哭#1](https://www.bilibili.com/video/BV1xj411W7y7)》（3.6 万播放，2023-12）；账号已注销《[【MyGo!!!!!/二创/爱祥】月追残日#1  遗失的太阳](https://www.bilibili.com/video/BV1fANreSEK7)》（3 万播放，2025-02）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 29 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【爱祥】我怎么可能成为你的妻子？！不行不行！ ......也不是不行！](https://www.bilibili.com/video/BV1VC6dYpEzt) | 莉洁贝尔酱 | 7.8 万 | 2025-01 |
+| [【爱祥】#1 糟糕我被祥，祥！祥？包围了    千早祥子被陨石解放了](https://www.bilibili.com/video/BV1cpLtzKEqy) | 莉洁贝尔酱 | 5.3 万 | 2025-04 |
+| [【Mygo/爱祥】假如祥子是虾头女（上）](https://www.bilibili.com/video/BV1gZS9YqEsX) | 许我再相依 | 4.6 万 | 2024-11 |
+| [【爱祥/剧场版】圣诞老人被我告白了☆笨蛋们的恋爱头脑战](https://www.bilibili.com/video/BV12LChYLEo7) | 千早小草 | 4.5 万 | 2024-12 |
+| [【MyGO/爱祥】灵魂连结剧场版2025](https://www.bilibili.com/video/BV1pA5wzFEvZ) | 粉彩祥 | 4.2 万 | 2025-05 |
+| [【爱祥】假如千早爱音和丰川祥子是宿敌(迫真)](https://www.bilibili.com/video/BV1SpKWzjEdx) | 沉迷星叫 | 4.1 万 | 2025-06 |
+| [【Mygo-爱祥】软糯小爱音不会遇上丰川家大小姐？](https://www.bilibili.com/video/BV1gRjMziE5d) | 龙虾NL | 3.9 万 | 2025-05 |
+| [【Mygo/爱祥】魅魔小祥与美味爱音#1](https://www.bilibili.com/video/BV15CQ8Y2ExD) | 悠闲的小狐桑 | 3.8 万 | 2025-03 |
+| [【MyGO/爱祥】余烬能成为谁人的太阳吗？#1](https://www.bilibili.com/video/BV1yZNJeYEPB) | Caffe1ne- | 3.6 万 | 2025-02 |
+| [【MyGo!!/爱祥】 救救我吧，爱音同学!!! #1](https://www.bilibili.com/video/BV1dnVYeyEzQ) | 安临漾原Elucarlipo | 3.6 万 | 2024-06 |
+| [【爱祥向/MyGO】祥子别哭#1](https://www.bilibili.com/video/BV1xj411W7y7) | 缘素子 | 3.6 万 | 2023-12 |
+| [【MyGo!!!!!/二创/爱祥】月追残日#1  遗失的太阳](https://www.bilibili.com/video/BV1fANreSEK7) | 账号已注销 | 3 万 | 2025-02 |
 
-- 与羽衣共眠《[【MyGo二创/爱祥】假如千早爱音坏掉了01—相遇](https://www.bilibili.com/video/BV1JoorYNELh)》（3 万播放，2025-03）
-- 三日月夜猫子《[【mygo/爱祥】爱音想要辅导她#0](https://www.bilibili.com/video/BV1iC4y1S7SQ)》（2.7 万播放，2023-12）
-- 結城由加莉《[【mygo假药 爱祥】假如千早爱音家开面包店#1四月的暖阳](https://www.bilibili.com/video/BV1GUN2esELS)》（2.7 万播放，2025-02）
-- 三角中枢《[【mygo二创/爱祥】祥子睡觉爱音就会被传送？ #1](https://www.bilibili.com/video/BV1zrZzYhEAt)》（2.6 万播放，2025-03）
-- KaLerSIN安《[【MyGO/爱祥】少女们驶向明日的方舟#0坠落，睁眼是不一样的天空](https://www.bilibili.com/video/BV17NqnYDEw2)》（2.2 万播放，2024-12）
-- 最纯良的一集《[【MyGO/爱祥】丰川祥子回到过去...一定可以“幸福”的方式（上）](https://www.bilibili.com/video/BV1hpVjzUEhi)》（2.2 万播放，2025-05）
-- _EOF《[【MyGO/爱祥】致我们伟大的友谊与爱情](https://www.bilibili.com/video/BV14qAkebEPr)》（2 万播放，2025-02）
-- 账号已注销《[【爱祥/剧场版】追逐百年的爱](https://www.bilibili.com/video/BV1xaskeEEWU)》（1.6 万播放，2024-09）
-- 莉洁贝尔酱《[【爱祥】失心，错开与再遇 EP1](https://www.bilibili.com/video/BV1gqUcY7Ehc)》（1.3 万播放，2024-11）
-- 夜语千梦《[【MyGo二创/爱祥】打工祥子不会遇到雨中爱音（1）](https://www.bilibili.com/video/BV1E6LwzZERR)》（1.3 万播放，2025-04）
-- 一白鸟合龙《[【爱祥】  租赁女友 1#](https://www.bilibili.com/video/BV1LBNnz1EYi)》（1.2 万播放，2025-06）
-- 乐yue浮生《[【爱祥TV】奔向夜晚。#1消失的她和休学的她](https://www.bilibili.com/video/BV1RRtKeBEbj)》（1.2 万播放，2024-09）
-- 蝎偶秽《[从第一集开始的爱祥#1（？）](https://www.bilibili.com/video/BV1BnRbYWEwL)》（1.2 万播放，2025-03）
-- 晚月樱《[(爱祥)二十八公尺的永恒(上)](https://www.bilibili.com/video/BV1jvXeYaERE)》（1.1 万播放，2025-03）
-- 悠闲的小狐桑《[【Mygo/爱祥】爱音获得了时停能力？小剧场](https://www.bilibili.com/video/BV1teQ6YYEbN)》（9906 播放，2025-03）
-- 花落千早祥《[【MyGO/爱祥】太阳还会升起/陽はまた昇る(上)—我与你的Off Course #0](https://www.bilibili.com/video/BV1xMDLYnErc)》（9606 播放，2024-11）
-- 瑟瑟发抖小萌新Pro《[【MyGO】【爱祥IF线】 我的心永远…… #1 【骆驼祥子/三创/共犯-零落线】](https://www.bilibili.com/video/BV195ZrYoE2i)》（9567 播放，2025-03）
-- 最纯良的一集《[【爱祥/二创】雨下的相遇#1](https://www.bilibili.com/video/BV1Pm7szuEub)》（9567 播放，2025-05）
-- 最纯良的一集《[【MyGO/爱祥】丰川祥子回到过去...拨云见日（下·完）](https://www.bilibili.com/video/BV1bHVZzhEej)》（8871 播放，2025-05）
-- 朝暮不言-《[【爱祥】被禁止和Mujica的大家接触了？](https://www.bilibili.com/video/BV1mevpBwE9y)》（8145 播放，2025-12）
-- 奈小伍《[【MyGO/爱祥】与你共奏的秋日序曲#1](https://www.bilibili.com/video/BV1fFNmzxEwp)》（6246 播放，2025-06）
-- 弦动睦轻哼《[【爱祥】超时空同居 part1](https://www.bilibili.com/video/BV1Qq9VYYEP9)》（5932 播放，2025-02）
-- 时雨时英《[（中世纪 爱祥）乡下丑女与空洞人偶1 mygo/ave mujica](https://www.bilibili.com/video/BV1Kyd5YvE8y)》（4912 播放，2025-04）
-- 账号已注销《[文学社的爱祥](https://www.bilibili.com/video/BV1rKZRY6EGV)》（4503 播放，2025-04）
-- 麟钰Ciallo《[【爱祥】我与女仆祥子共度的一月](https://www.bilibili.com/video/BV1WNYb6MECH)》（4116 播放，2026-09）
-- 千羽鸿漪《[爱祥这么可愛真是抱歉！desuwa](https://www.bilibili.com/video/BV1qBGC6JEya)》（3291 播放，2026-05）
-- 双鱼味道的来来《[【Mujica/MyGO/爱祥】这个爱音明明是天才却对什么都不感兴趣，直到……（大结局）](https://www.bilibili.com/video/BV1S4UDB2Ev9)》（3109 播放，2025-11）
-- 最纯良的一集《[【爱祥/二创】雨下的相遇#5美好的愿景](https://www.bilibili.com/video/BV1HcMKzxEWL)》（2509 播放，2025-06）
-- Sakura__y《[【Mygo/爱祥】未完成的作品#1](https://www.bilibili.com/video/BV1UZNmz2EHr)》（1897 播放，2025-06）
+@[details](另有 29 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【MyGo二创/爱祥】假如千早爱音坏掉了01—相遇](https://www.bilibili.com/video/BV1JoorYNELh) | 与羽衣共眠 | 3 万 | 2025-03 |
+| [【mygo/爱祥】爱音想要辅导她#0](https://www.bilibili.com/video/BV1iC4y1S7SQ) | 三日月夜猫子 | 2.7 万 | 2023-12 |
+| [【mygo假药 爱祥】假如千早爱音家开面包店#1四月的暖阳](https://www.bilibili.com/video/BV1GUN2esELS) | 結城由加莉 | 2.7 万 | 2025-02 |
+| [【mygo二创/爱祥】祥子睡觉爱音就会被传送？ #1](https://www.bilibili.com/video/BV1zrZzYhEAt) | 三角中枢 | 2.6 万 | 2025-03 |
+| [【MyGO/爱祥】少女们驶向明日的方舟#0坠落，睁眼是不一样的天空](https://www.bilibili.com/video/BV17NqnYDEw2) | KaLerSIN安 | 2.2 万 | 2024-12 |
+| [【MyGO/爱祥】丰川祥子回到过去...一定可以“幸福”的方式（上）](https://www.bilibili.com/video/BV1hpVjzUEhi) | 最纯良的一集 | 2.2 万 | 2025-05 |
+| [【MyGO/爱祥】致我们伟大的友谊与爱情](https://www.bilibili.com/video/BV14qAkebEPr) | _EOF | 2 万 | 2025-02 |
+| [【爱祥/剧场版】追逐百年的爱](https://www.bilibili.com/video/BV1xaskeEEWU) | 账号已注销 | 1.6 万 | 2024-09 |
+| [【爱祥】失心，错开与再遇 EP1](https://www.bilibili.com/video/BV1gqUcY7Ehc) | 莉洁贝尔酱 | 1.3 万 | 2024-11 |
+| [【MyGo二创/爱祥】打工祥子不会遇到雨中爱音（1）](https://www.bilibili.com/video/BV1E6LwzZERR) | 夜语千梦 | 1.3 万 | 2025-04 |
+| [【爱祥】  租赁女友 1#](https://www.bilibili.com/video/BV1LBNnz1EYi) | 一白鸟合龙 | 1.2 万 | 2025-06 |
+| [【爱祥TV】奔向夜晚。#1消失的她和休学的她](https://www.bilibili.com/video/BV1RRtKeBEbj) | 乐yue浮生 | 1.2 万 | 2024-09 |
+| [从第一集开始的爱祥#1（？）](https://www.bilibili.com/video/BV1BnRbYWEwL) | 蝎偶秽 | 1.2 万 | 2025-03 |
+| [(爱祥)二十八公尺的永恒(上)](https://www.bilibili.com/video/BV1jvXeYaERE) | 晚月樱 | 1.1 万 | 2025-03 |
+| [【Mygo/爱祥】爱音获得了时停能力？小剧场](https://www.bilibili.com/video/BV1teQ6YYEbN) | 悠闲的小狐桑 | 9906 | 2025-03 |
+| [【MyGO/爱祥】太阳还会升起/陽はまた昇る(上)—我与你的Off Course #0](https://www.bilibili.com/video/BV1xMDLYnErc) | 花落千早祥 | 9606 | 2024-11 |
+| [【MyGO】【爱祥IF线】 我的心永远…… #1 【骆驼祥子/三创/共犯-零落线】](https://www.bilibili.com/video/BV195ZrYoE2i) | 瑟瑟发抖小萌新Pro | 9567 | 2025-03 |
+| [【爱祥/二创】雨下的相遇#1](https://www.bilibili.com/video/BV1Pm7szuEub) | 最纯良的一集 | 9567 | 2025-05 |
+| [【MyGO/爱祥】丰川祥子回到过去...拨云见日（下·完）](https://www.bilibili.com/video/BV1bHVZzhEej) | 最纯良的一集 | 8871 | 2025-05 |
+| [【爱祥】被禁止和Mujica的大家接触了？](https://www.bilibili.com/video/BV1mevpBwE9y) | 朝暮不言- | 8145 | 2025-12 |
+| [【MyGO/爱祥】与你共奏的秋日序曲#1](https://www.bilibili.com/video/BV1fFNmzxEwp) | 奈小伍 | 6246 | 2025-06 |
+| [【爱祥】超时空同居 part1](https://www.bilibili.com/video/BV1Qq9VYYEP9) | 弦动睦轻哼 | 5932 | 2025-02 |
+| [（中世纪 爱祥）乡下丑女与空洞人偶1 mygo/ave mujica](https://www.bilibili.com/video/BV1Kyd5YvE8y) | 时雨时英 | 4912 | 2025-04 |
+| [文学社的爱祥](https://www.bilibili.com/video/BV1rKZRY6EGV) | 账号已注销 | 4503 | 2025-04 |
+| [【爱祥】我与女仆祥子共度的一月](https://www.bilibili.com/video/BV1WNYb6MECH) | 麟钰Ciallo | 4116 | 2026-09 |
+| [爱祥这么可愛真是抱歉！desuwa](https://www.bilibili.com/video/BV1qBGC6JEya) | 千羽鸿漪 | 3291 | 2026-05 |
+| [【Mujica/MyGO/爱祥】这个爱音明明是天才却对什么都不感兴趣，直到……（大结局）](https://www.bilibili.com/video/BV1S4UDB2Ev9) | 双鱼味道的来来 | 3109 | 2025-11 |
+| [【爱祥/二创】雨下的相遇#5美好的愿景](https://www.bilibili.com/video/BV1HcMKzxEWL) | 最纯良的一集 | 2509 | 2025-06 |
+| [【Mygo/爱祥】未完成的作品#1](https://www.bilibili.com/video/BV1UZNmz2EHr) | Sakura__y | 1897 | 2025-06 |
 
 @[/details]
 

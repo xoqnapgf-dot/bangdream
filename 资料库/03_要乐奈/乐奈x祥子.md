@@ -202,14 +202,44 @@ mygo剧场版，网上找不到资源，只能确定这场live是在ring，有�
 @[bilibili](BV18fh96nE8Y "【猫祥】猫把自己的叉烧分给祥子，猫好。 · 作者：绿草如茵的丰茵")
 
 - **WebGal**：《【猫祥】猫把自己的叉烧分给祥子，猫好。》（绿草如茵的丰茵，BV18fh96nE8Y）；《【mygo/祥猫】玩世不恭大小姐。》（冰原与遗迹，#01 BV1NT7Lz1EA3，1.5 万播放，共 8 集），合集简介「祥子回到同伴们身边的故事。这个故事已经在lofter上完结了，所以不用怕断更哦！」
-- **ktil6108 的小动画**：《猫祥 强势小猫把祥咬》（BV1KBPLz7Ehz）、《猫祥“或许是遥远的未来？”》（BV1h9AYzKEi4）、《猫祥 陪小猫吃巴菲的小祥》（BV1DrfpBfEWf）、《猫祥 照顾小猫的小祥》（BV1bcfCBmE78）、《猫祥 儿时玩乐》（BV1zXPPzMET2）、《猫祥“儿时共奏”》（BV1CzcBzPEra）、《猫祥“何以交心？”》（BV1eeA4zREfe）、《猫祥 能够共同前进的原因》（BV1dtAmznEkE）、《猫祥“雪中玩乐”》（BV1pMAFzZEN1）、《猫祥“依恋”》（BV1ZmQdBEExD）、《猫祥联合演出休息》（BV11ywjz5Ezs）、《猫祥 治愈小动画》（BV1MpLp6DE7y，后有 2、3）、《猫祥树荫休息》（BV1UVbv6HEUd）、《猫祥炎炎夏日》（BV1ymtu6uE7E）；带上灯的有《猫灯祥 图书馆》（BV1VBen6qEZc）、《猫灯祥秋日闲逸》（BV1wDtT68Ecq）、《猫灯祥 冬日闲逸》（BV1idYL6dEQA）
+
+**ktil6108 的小动画**
+
+- 《猫祥 强势小猫把祥咬》（BV1KBPLz7Ehz）
+- 《猫祥“或许是遥远的未来？”》（BV1h9AYzKEi4）
+- 《猫祥 陪小猫吃巴菲的小祥》（BV1DrfpBfEWf）
+- 《猫祥 照顾小猫的小祥》（BV1bcfCBmE78）
+- 《猫祥 儿时玩乐》（BV1zXPPzMET2）
+- 《猫祥“儿时共奏”》（BV1CzcBzPEra）
+- 《猫祥“何以交心？”》（BV1eeA4zREfe）
+- 《猫祥 能够共同前进的原因》（BV1dtAmznEkE）
+- 《猫祥“雪中玩乐”》（BV1pMAFzZEN1）
+- 《猫祥“依恋”》（BV1ZmQdBEExD）
+- 《猫祥联合演出休息》（BV11ywjz5Ezs）
+- 《猫祥 治愈小动画》（BV1MpLp6DE7y，后有 2、3）
+- 《猫祥树荫休息》（BV1UVbv6HEUd）
+- 《猫祥炎炎夏日》（BV1ymtu6uE7E）
+- 带上灯的有《猫灯祥 图书馆》（BV1VBen6qEZc）
+- 《猫灯祥秋日闲逸》（BV1wDtT68Ecq）
+- 《猫灯祥 冬日闲逸》（BV1idYL6dEQA）
 
 @[bilibili](BV1KBPLz7Ehz "猫祥 强势小猫把祥咬 · 作者：ktil6108")
 
 - **同人文**：B 站专栏《祥要（邦多利mygo同人）》（黑露保护协会，cv33822090，首发 LOFTER）；NGA 安科《如果丰川祥子真的忘记一切》（tid=45524073），祥子失忆后第一个认出她的人被骰成了乐奈，两人一路买菜做饭。
 - **pixiv**：画失联《祥，打工》（https://www.pixiv.net/artworks/150300918 ），祥子在「人工智能冰淇淋机器」里头手忙脚乱地挤抹茶冰淇淋，乐奈在外面拉把手。
 
-- **更多 B 站视频（按播放排）**：ktil6108《[?!猫祥!? 恶龙突袭!](https://www.bilibili.com/video/BV1PhHj6kE7U)》（509 播放，2026-10）；ktil6108《[猫祥治愈小动画3](https://www.bilibili.com/video/BV1y7t46XELX)》（454 播放，2026-08）；ktil6108《[猫祥“废弃素材”](https://www.bilibili.com/video/BV18xYs6MEeg)》（427 播放，2026-09）；ktil6108《[猫祥 “烟火、星空之下”](https://www.bilibili.com/video/BV1iQPpzDELG)》（363 播放，2026-03）；ktil6108《[猫祥治愈小动画2](https://www.bilibili.com/video/BV1eJ496VEPX)》（338 播放，2026-08）；ktil6108《[猫祥 Deep seek和 Gpt（](https://www.bilibili.com/video/BV18MHY6aEvV)》（263 播放，2026-10）；ktil6108《[猫祥炎炎夏日2](https://www.bilibili.com/video/BV1KPtn6uE4B)》（255 播放，2026-09）；ktil6108《[猫祥“萌芽”](https://www.bilibili.com/video/BV189PzzWE9t)》（233 播放，2026-03）。
+**更多 B 站视频**（按播放排）
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [?!猫祥!? 恶龙突袭!](https://www.bilibili.com/video/BV1PhHj6kE7U) | ktil6108 | 509 | 2026-10 |
+| [猫祥治愈小动画3](https://www.bilibili.com/video/BV1y7t46XELX) | ktil6108 | 454 | 2026-08 |
+| [猫祥“废弃素材”](https://www.bilibili.com/video/BV18xYs6MEeg) | ktil6108 | 427 | 2026-09 |
+| [猫祥 “烟火、星空之下”](https://www.bilibili.com/video/BV1iQPpzDELG) | ktil6108 | 363 | 2026-03 |
+| [猫祥治愈小动画2](https://www.bilibili.com/video/BV1eJ496VEPX) | ktil6108 | 338 | 2026-08 |
+| [猫祥 Deep seek和 Gpt（](https://www.bilibili.com/video/BV18MHY6aEvV) | ktil6108 | 263 | 2026-10 |
+| [猫祥炎炎夏日2](https://www.bilibili.com/video/BV1KPtn6uE4B) | ktil6108 | 255 | 2026-09 |
+| [猫祥“萌芽”](https://www.bilibili.com/video/BV189PzzWE9t) | ktil6108 | 233 | 2026-03 |
 
 ---
 

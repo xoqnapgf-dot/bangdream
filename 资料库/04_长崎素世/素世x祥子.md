@@ -97,92 +97,156 @@ NGA 卡面公布那天的帖子标题是《卖素祥了居然！我在做梦吗�
 
 @[bilibili](BV1Qm42157hM "【MyGO/素祥/误解向】我怀念的 · 作者：呆板穗乃果")
 
-- **MAD 和误解向**：《【MyGO/素祥/误解向】我怀念的》（呆板穗乃果，BV1Qm42157hM，177 万播放）、《【MyGO/素祥】我 还 想 她》（学姐圆，BV1CEbxzTEDH，42 万播放）、《【MyGO/素祥】死一样的跪过》（在原-七罪，BV181421t7py）、《【MAD/MyGO!!!!!】God Knowns...，但是素祥》（BV1sm42177BJ）
-- **手书**：《【素祥】如果只转身后退就能回到那个春天》（靠近暗水，BV1sRa763EfJ，25 万播放）、牛头苦力怕《【MyGo手书/素祥】初恋日记》（BV1fm411X7Tf，24 万播放）和《【AveMujica│MyGO│手书】素祥-尸蜡》（BV161FkeGEwS，20 万播放）、《【素祥】根本不明白吧》（善良的嬤嬤，BV1hJuh6AEe9，18 万播放）、《〖素祥〗狼煙meme》（珂菈菈，BV1wLdsB1E2X）、《【MyGO素祥手书】ラブソング》（BV1wfQZYgEzi）、《【mygo/素祥/原作向手书】❅さようなら、花泥棒❅》（BV1NGeRzYEd4）
+**MAD 和误解向**
+
+- 《【MyGO/素祥/误解向】我怀念的》（呆板穗乃果，BV1Qm42157hM，177 万播放）
+- 《【MyGO/素祥】我 还 想 她》（学姐圆，BV1CEbxzTEDH，42 万播放）
+- 《【MyGO/素祥】死一样的跪过》（在原-七罪，BV181421t7py）
+- 《【MAD/MyGO!!!!!】God Knowns...，但是素祥》（BV1sm42177BJ）
+
+**手书**
+
+- 《【素祥】如果只转身后退就能回到那个春天》（靠近暗水，BV1sRa763EfJ，25 万播放）
+- 牛头苦力怕《【MyGo手书/素祥】初恋日记》（BV1fm411X7Tf，24 万播放）和《【AveMujica│MyGO│手书】素祥-尸蜡》（BV161FkeGEwS，20 万播放）
+- 《【素祥】根本不明白吧》（善良的嬤嬤，BV1hJuh6AEe9，18 万播放）
+- 《〖素祥〗狼煙meme》（珂菈菈，BV1wLdsB1E2X）
+- 《【MyGO素祥手书】ラブソング》（BV1wfQZYgEzi）
+- 《【mygo/素祥/原作向手书】❅さようなら、花泥棒❅》（BV1NGeRzYEd4）
 
 @[bilibili](BV1sRa763EfJ "【素祥】如果只转身后退就能回到那个春天 · 作者：靠近暗水")
 
-- **WebGal 和剧情**：大家要讲道理的《【MYGO/素祥】假如素世继续坚持追回祥子》系列（#1 BV1hsDrYvENH，#4 完结 BV13E6TYLEJ5，番外 #if-2-2 BV1LQPyeDEGz）；《【Mygo!!!!!】十年后穿越来的素世，但是素祥#01》（向后退真白，BV17x421C7oD）；丸菈的《【素祥】什么叫乐队妈妈黑化成病娇后强制爱》（BV1PDbK6eEPo）、《【素祥】不算代餐的代餐（CRYCHIC没有解散的世界）》（BV1vbaf6gEhs）；Blick-Winkel 的《【素祥】徒于四海》（BV1KCamz3E5V）、《【素祥】夏祭》（BV1KSzWByEdc）；《[素祥]献给小狐狸的紫藤花 #1（完）》（祥月爽风，BV1aeimYQEND）
+**WebGal 和剧情**
+
+- 大家要讲道理的《【MYGO/素祥】假如素世继续坚持追回祥子》系列（#1 BV1hsDrYvENH，#4 完结 BV13E6TYLEJ5，番外 #if-2-2 BV1LQPyeDEGz）
+- 《【Mygo!!!!!】十年后穿越来的素世，但是素祥#01》（向后退真白，BV17x421C7oD）
+- 丸菈的《【素祥】什么叫乐队妈妈黑化成病娇后强制爱》（BV1PDbK6eEPo）
+- 《【素祥】不算代餐的代餐（CRYCHIC没有解散的世界）》（BV1vbaf6gEhs）
+- Blick-Winkel 的《【素祥】徒于四海》（BV1KCamz3E5V）
+- 《【素祥】夏祭》（BV1KSzWByEdc）
+- 《[素祥]献给小狐狸的紫藤花 #1（完）》（祥月爽风，BV1aeimYQEND）
 - **整活**：《Ave Mujica 素世和祥子的巅峰对决！》（月夜-涙，BV1oFKFevECN，12 万播放）；《长崎素世向丰川祥子下跪，那种事情不要啊！……》（喵田森森，BV12w4m1R7tg）
 - **官方卡面熟肉**：《【邦多利中字/对邦限定卡面剧情/素祥】袒露的自己 上篇》（克图格亚121，BV1rvLozSEsL）；丰川祥子吧《素祥卡面官方译本明确爽世在拍小祥，甜》（BV1qm4QzxEup）
-- **解析**：《【MYGO】深度解析08：飞鸟山之战惊世一跪，素祥ptsd碰撞而生的悲剧》（惜玉老师，BV1Dpgt64Emf）；NGA《在第十三集后，以素祥二人的错位为主题重审第八集的展开》（tid=37729280）、《Ave Mujica 第七集，黑素世第一视点拉片，拒绝洗白》（tid=43291190）
 
-- **更多 B 站视频（按播放排）**：淮阴点子王《[【素祥/整活向】假如素世教育祥子的办法是开do](https://www.bilibili.com/video/BV1kBKLeREkr)》（1.2 万播放，2025-02）；三水令泠《[【素祥手书】不良素和清纯祥的来去打工](https://www.bilibili.com/video/BV1rujzzqEYN)》（1.1 万播放，2025-05）；薇欧拉妺妹《[【素祥】小祥，为什么要走？](https://www.bilibili.com/video/BV1kBa866Em1)》（7681 播放，2026-09）；丸菈《[【素祥】离异素世不会遇到下海前妻（租借小祥）](https://www.bilibili.com/video/BV1rf4N6HEwD)》（7373 播放，2026-11）；雾亦茫茫_《[素祥之官粮来了，雨中祈晴漫画画师泡沫老师的画的哦](https://www.bilibili.com/video/BV1w2JczzEHn)》（7085 播放，2025-05）；御剑怜侍official_《[【素祥cos］恶魔素世把小祥变成猫咪了……](https://www.bilibili.com/video/BV1PFxi6gEa9)》（7024 播放，2026-10）；绿草如茵的丰茵《[【素祥】枕边的玩偶变成真人了？](https://www.bilibili.com/video/BV1FieS6aEQe)》（6999 播放，2026-09）；丰川祥子吧desuwa《[素世八周年卡面剧情素祥糖-奶茶味蛋糕【丰川祥子吧】](https://www.bilibili.com/video/BV1g4WxzPEsC)》（6316 播放，2025-10）；AAA黄包车小祥《[【mygo\素祥】午夜凶“祥”](https://www.bilibili.com/video/BV1QsowBAEMy)》（6222 播放，2026-04）；War3玩家《[【素祥】《樱花初开时》](https://www.bilibili.com/video/BV1usGQz3EST)》（6016 播放，2025-05）；禾里里_《[［Mygo!!!!!/素祥］conspiracy手书](https://www.bilibili.com/video/BV16meAz2EhP)》（5628 播放，2025-08）；Blick-Winkel《[【素祥】睡眠延迟综合症](https://www.bilibili.com/video/BV1nrxfzSECH)》（5350 播放，2025-10）。
+**解析**
 
-@[details](另有 59 条，同样按播放排)
+- 《【MYGO】深度解析08：飞鸟山之战惊世一跪，素祥ptsd碰撞而生的悲剧》（惜玉老师，BV1Dpgt64Emf）
+- NGA《在第十三集后，以素祥二人的错位为主题重审第八集的展开》（tid=37729280）
+- 《Ave Mujica 第七集，黑素世第一视点拉片，拒绝洗白》（tid=43291190）
 
-- _向四季起誓__《[【素祥手书】反正](https://www.bilibili.com/video/BV1cdMk65EZC)》（5341 播放，2026-08）
-- 落下幸福的眼淚吧《[【素祥】Cat Reincarnation（猫重生）](https://www.bilibili.com/video/BV1VhbkzPEJ4)》（4722 播放，2025-08）
-- 蓝色章鱼祥《[【mygo二创/素祥】当祥子渐渐被遗忘#5  素世的选择](https://www.bilibili.com/video/BV1J35LzwEr1)》（4249 播放，2025-05）
-- 来自曼哈德的恋恋《[【祥子在FNAF 番外】 保安祥子被弹簧素世狂追](https://www.bilibili.com/video/BV17me3egEi5)》（4211 播放，2024-08）
-- AAA黄包车小祥《[【素祥】假如祥子退出乐队是因为有了素世的孩子？](https://www.bilibili.com/video/BV1nrqHBsEYq)》（4144 播放，2025-12）
-- 发癫Nemo《[【MyGO填词/素祥】《我们的爱》像被咀嚼的素材](https://www.bilibili.com/video/BV1JUKzzyEhV)》（4112 播放，2025-06）
-- 一只还能做视频的熊《[素祥：我们曾是《最佳损友》【MyGO/Mujica】](https://www.bilibili.com/video/BV1uCH9zuErv)》（3404 播放，2025-09）
-- 粥原鸣农撸刀go瓦洲《[【素祥/官粮】素祥送别之柜子出征](https://www.bilibili.com/video/BV1xKWnzVEM2)》（3279 播放，2025-10）
-- 沐风丶凌霄《[素祥剑道切磋，谁输谁当0](https://www.bilibili.com/video/BV11ypy68ExP)》（3256 播放，2026-10）
-- 薇欧拉妺妹《[【素祥】乐奈的由来](https://www.bilibili.com/video/BV1Dka66mE5Y)》（3240 播放，2026-10）
-- 澪夜16《[【素祥】踏进圣域的素世与假面下的伪神](https://www.bilibili.com/video/BV1JG5LzhEFG)》（2865 播放，2025-05）
-- 十六夜_蕾米《[［素祥］你好nyan~](https://www.bilibili.com/video/BV1tBMdzVEtd)》（2733 播放，2025-07）
-- 大爱RD《[【素祥/MYGO】下雨天](https://www.bilibili.com/video/BV1wx4y1i7eV)》（2613 播放，2024-05）
-- 鼠王大帝《[【素祥】女孩是个同姓恋](https://www.bilibili.com/video/BV1pivKeKEnC)》（2582 播放，2024-07）
-- 五樱桜《[【素祥/催泪MAD/素世篇】小祥，我多希望，你能一直在我身边......请你记得我......](https://www.bilibili.com/video/BV1SdzTBvEeE)》（2572 播放，2026-01）
-- 落花待微风《[〔素祥〕雨停会代表重逢吗（上）chapter3](https://www.bilibili.com/video/BV1tY89zsEk2)》（2518 播放，2025-07）
-- 双层吉士牛肉堡最高《[素祥关系个人解析](https://www.bilibili.com/video/BV1JDCnYrEJy)》（2447 播放，2024-12）
-- 猫郎中KAZMA《[【素祥/草稿流手书】mirror mirrir](https://www.bilibili.com/video/BV1HQs36eE9j)》（2372 播放，2026-11）
-- 揮舞手中的咖喱棒《[『素祥』回到愛的時間線](https://www.bilibili.com/video/BV19XJ46nELp)》（2333 播放，2026-10）
-- 托儿_松山下的小蟲子《[【素祥？】飞鸟山公园里热血交流的两人#1【完】](https://www.bilibili.com/video/BV1STJaziEVb)》（2024 播放，2025-05）
-- lwe__《[【MYGO/素祥】你用指尖描摹云朵](https://www.bilibili.com/video/BV1kbYpzqEtH)》（1745 播放，2025-08）
-- O甜妹本甜O《[素祥之送别【MYGO】](https://www.bilibili.com/video/BV1G4dyYbEVh)》（1672 播放，2025-04）
-- Blick-Winkel《[【素祥】和暧昧期准女友出去玩车子抛锚了怎么办？](https://www.bilibili.com/video/BV16PNMznEtF)》（1606 播放，2026-03）
-- 超高校级的大港《[【素祥】甚至不知道自己在胡言乱语](https://www.bilibili.com/video/BV1Wcxm6MEc4)》（1548 播放，2026-11）
-- Aloereed《[【MyGO/素祥MAD】你说你会哭 不是因为在乎](https://www.bilibili.com/video/BV1ny411i7xn)》（1458 播放，2024-07）
-- 夜皇依月《[【奇怪的素祥】送外卖的丰川祥子](https://www.bilibili.com/video/BV1TN4z64EX9)》（1265 播放，2026-11）
-- 合法的法是魔法的法《[「素祥」坏心思的神明给我带来了礼物](https://www.bilibili.com/video/BV1sQsB6EE1s)》（1249 播放，2026-11）
-- 橘雪莉是也《[【素祥】早死的遗书](https://www.bilibili.com/video/BV1nHsS6BESc)》（1221 播放，2026-11）
-- 重生之我是草种批发商《[【MyGo!!!!!/素祥】我本人](https://www.bilibili.com/video/BV1PUqhYwEvn)》（1163 播放，2024-12）
-- 邪恶的兔嬷《[【素祥】剪切线手书](https://www.bilibili.com/video/BV1TAxk6aEeX)》（1138 播放，2026-10）
-- 头圆の耋耄《[【MyGo】到素祥复活后，现在或许可以聊一下飞鸟山之战的本质🤷](https://www.bilibili.com/video/BV1umdDYuESt)》（1129 播放，2025-04）
-- 卡贴OVO《[【素祥/剧情向】一个人想着一个人](https://www.bilibili.com/video/BV1AGR7YcEne)》（895 播放，2025-03）
-- 丞相亮《[素祥(祥素）的四季诗之武道馆(“素”流“祥”清）篇](https://www.bilibili.com/video/BV1ouMs6QE8P)》（894 播放，2026-07）
-- 霖凛Lain《[【素祥向/AI丰川祥子】《我知道》--“一切都是我 太过骄纵 以为你会懂”-By2](https://www.bilibili.com/video/BV1ZK4h6XEbt)》（788 播放，2026-11）
-- LIAOKO《[素祥](https://www.bilibili.com/video/BV1DHHr6REUk)》（693 播放，2026-10）
-- 橘雪莉是也《[【素祥】残阳](https://www.bilibili.com/video/BV1EPsN6GEQa)》（682 播放，2026-11）
-- 广铁の川崎鏡《[【AI素祥】Sweet Duet](https://www.bilibili.com/video/BV16qZNYKEr8)》（674 播放，2025-03）
-- forsseven《[【MyGO/素祥】「キネマ」爱是不是 不开口才珍贵](https://www.bilibili.com/video/BV11hFMe9EeQ)》（595 播放，2025-01）
-- 星月萤空《[【素祥/MAD】素世：“忘不掉的你”](https://www.bilibili.com/video/BV14FqzBjE5n)》（594 播放，2025-12）
-- 传奇爱蕾王《[【素祥/MAD/误解向】你厌恶的眼神，让我不敢承认](https://www.bilibili.com/video/BV1JRs36aEMD)》（586 播放，2026-11）
-- 霖凛Lain《[【素祥向/素祥对唱】《会呼吸的痛》--“你拆了城墙 让我去流浪 在原地等我 把自己捆绑”-梁静茹](https://www.bilibili.com/video/BV19w4p6WETF)》（564 播放，2026-11）
-- i想下班《[【素祥】求你别离开我Ⅰ海屿你](https://www.bilibili.com/video/BV1B3XCBJERR)》（535 播放，2026-03）
-- Tach11tto《[素祥｜现在 你才不幸福](https://www.bilibili.com/video/BV1KYaCzaEgr)》（532 播放，2025-09）
-- ktil6108《[素祥 “真心”](https://www.bilibili.com/video/BV1R9NKzMELd)》（526 播放，2026-03）
-- 季摹了《[【素祥】夕阳](https://www.bilibili.com/video/BV1hcAKzoEdn)》（509 播放，2026-03）
-- _水無月時雨_《[《祥素祥｜Sleeping pretend 》＊soyo中心向Bgm: sleeping pretend-真理歌](https://www.bilibili.com/video/BV1sWAVe1ETf)》（488 播放，2025-02）
-- 无心插柳势在必得《[【邦邦MYGO华语金曲|素祥|电音|】冷酷到底并不坏](https://www.bilibili.com/video/BV1GE4m1R7WT)》（437 播放，2024-07）
-- 科斯祥子睦《[【MyGO/素祥】上帝保佑](https://www.bilibili.com/video/BV1YxrQYGET7)》（424 播放，2025-01）
-- MingTvT《[【MyGo/MAD/素祥/淘汰】我们 终将淘汰](https://www.bilibili.com/video/BV1mT4y1b71Y)》（388 播放，2024-01）
-- Aeternis《[【素祥MAD】该怎么办](https://www.bilibili.com/video/BV1yv5E6wEZQ)》（388 播放，2026-05）
-- 账号已注销《[【MyGO/素祥】不值得](https://www.bilibili.com/video/BV1zu411M7jw)》（355 播放，2023-10）
-- 无心插柳势在必得《[【邦邦MYGO华语金曲|素祥|误解向】我是不是你最疼爱的人](https://www.bilibili.com/video/BV1oCk7YREd4)》（351 播放，2024-12）
-- 一直无法进入《[【哪里都是你/MAD】素祥向](https://www.bilibili.com/video/BV1ccske6E55)》（347 播放，2024-09）
-- 春晓林霜落《[【mygo/素祥】王心凌《第一次爱的人》](https://www.bilibili.com/video/BV1Tu4y147XX)》（314 播放，2023-10）
-- 波耶西亚狂想曲《[【MYGO/素祥】"Guess my lover was a snake"|这就是心碎的感觉](https://www.bilibili.com/video/BV1tt421g76N)》（297 播放，2024-05）
-- Shina-Yoimiya《[【素祥/mad】“就好像我们两个没爱过一样”](https://www.bilibili.com/video/BV1JLLH6iEkB)》（246 播放，2026-05）
-- 提灯老李《[（重置版）【素祥/MAD】晴](https://www.bilibili.com/video/BV17e3UzyEqA)》（234 播放，2025-07）
-- 上原西木野《[纵然我的相思有千千万万重，你的心却轻似一阵风【素祥/MAD】](https://www.bilibili.com/video/BV1ALsS6CEuE)》（230 播放，2026-11）
-- 退芙羽《[【素祥/mygo】爱你不再是我的秘密](https://www.bilibili.com/video/BV16DhN6aE4s)》（172 播放，2026-08）
+**更多 B 站视频**（按播放排）
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【素祥/整活向】假如素世教育祥子的办法是开do](https://www.bilibili.com/video/BV1kBKLeREkr) | 淮阴点子王 | 1.2 万 | 2025-02 |
+| [【素祥手书】不良素和清纯祥的来去打工](https://www.bilibili.com/video/BV1rujzzqEYN) | 三水令泠 | 1.1 万 | 2025-05 |
+| [【素祥】小祥，为什么要走？](https://www.bilibili.com/video/BV1kBa866Em1) | 薇欧拉妺妹 | 7681 | 2026-09 |
+| [【素祥】离异素世不会遇到下海前妻（租借小祥）](https://www.bilibili.com/video/BV1rf4N6HEwD) | 丸菈 | 7373 | 2026-11 |
+| [素祥之官粮来了，雨中祈晴漫画画师泡沫老师的画的哦](https://www.bilibili.com/video/BV1w2JczzEHn) | 雾亦茫茫_ | 7085 | 2025-05 |
+| [【素祥cos］恶魔素世把小祥变成猫咪了……](https://www.bilibili.com/video/BV1PFxi6gEa9) | 御剑怜侍official_ | 7024 | 2026-10 |
+| [【素祥】枕边的玩偶变成真人了？](https://www.bilibili.com/video/BV1FieS6aEQe) | 绿草如茵的丰茵 | 6999 | 2026-09 |
+| [素世八周年卡面剧情素祥糖-奶茶味蛋糕【丰川祥子吧】](https://www.bilibili.com/video/BV1g4WxzPEsC) | 丰川祥子吧desuwa | 6316 | 2025-10 |
+| [【mygo\素祥】午夜凶“祥”](https://www.bilibili.com/video/BV1QsowBAEMy) | AAA黄包车小祥 | 6222 | 2026-04 |
+| [【素祥】《樱花初开时》](https://www.bilibili.com/video/BV1usGQz3EST) | War3玩家 | 6016 | 2025-05 |
+| [［Mygo!!!!!/素祥］conspiracy手书](https://www.bilibili.com/video/BV16meAz2EhP) | 禾里里_ | 5628 | 2025-08 |
+| [【素祥】睡眠延迟综合症](https://www.bilibili.com/video/BV1nrxfzSECH) | Blick-Winkel | 5350 | 2025-10 |
+
+@[details](另有 59 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【素祥手书】反正](https://www.bilibili.com/video/BV1cdMk65EZC) | _向四季起誓__ | 5341 | 2026-08 |
+| [【素祥】Cat Reincarnation（猫重生）](https://www.bilibili.com/video/BV1VhbkzPEJ4) | 落下幸福的眼淚吧 | 4722 | 2025-08 |
+| [【mygo二创/素祥】当祥子渐渐被遗忘#5  素世的选择](https://www.bilibili.com/video/BV1J35LzwEr1) | 蓝色章鱼祥 | 4249 | 2025-05 |
+| [【祥子在FNAF 番外】 保安祥子被弹簧素世狂追](https://www.bilibili.com/video/BV17me3egEi5) | 来自曼哈德的恋恋 | 4211 | 2024-08 |
+| [【素祥】假如祥子退出乐队是因为有了素世的孩子？](https://www.bilibili.com/video/BV1nrqHBsEYq) | AAA黄包车小祥 | 4144 | 2025-12 |
+| [【MyGO填词/素祥】《我们的爱》像被咀嚼的素材](https://www.bilibili.com/video/BV1JUKzzyEhV) | 发癫Nemo | 4112 | 2025-06 |
+| [素祥：我们曾是《最佳损友》【MyGO/Mujica】](https://www.bilibili.com/video/BV1uCH9zuErv) | 一只还能做视频的熊 | 3404 | 2025-09 |
+| [【素祥/官粮】素祥送别之柜子出征](https://www.bilibili.com/video/BV1xKWnzVEM2) | 粥原鸣农撸刀go瓦洲 | 3279 | 2025-10 |
+| [素祥剑道切磋，谁输谁当0](https://www.bilibili.com/video/BV11ypy68ExP) | 沐风丶凌霄 | 3256 | 2026-10 |
+| [【素祥】乐奈的由来](https://www.bilibili.com/video/BV1Dka66mE5Y) | 薇欧拉妺妹 | 3240 | 2026-10 |
+| [【素祥】踏进圣域的素世与假面下的伪神](https://www.bilibili.com/video/BV1JG5LzhEFG) | 澪夜16 | 2865 | 2025-05 |
+| [［素祥］你好nyan~](https://www.bilibili.com/video/BV1tBMdzVEtd) | 十六夜_蕾米 | 2733 | 2025-07 |
+| [【素祥/MYGO】下雨天](https://www.bilibili.com/video/BV1wx4y1i7eV) | 大爱RD | 2613 | 2024-05 |
+| [【素祥】女孩是个同姓恋](https://www.bilibili.com/video/BV1pivKeKEnC) | 鼠王大帝 | 2582 | 2024-07 |
+| [【素祥/催泪MAD/素世篇】小祥，我多希望，你能一直在我身边......请你记得我......](https://www.bilibili.com/video/BV1SdzTBvEeE) | 五樱桜 | 2572 | 2026-01 |
+| [〔素祥〕雨停会代表重逢吗（上）chapter3](https://www.bilibili.com/video/BV1tY89zsEk2) | 落花待微风 | 2518 | 2025-07 |
+| [素祥关系个人解析](https://www.bilibili.com/video/BV1JDCnYrEJy) | 双层吉士牛肉堡最高 | 2447 | 2024-12 |
+| [【素祥/草稿流手书】mirror mirrir](https://www.bilibili.com/video/BV1HQs36eE9j) | 猫郎中KAZMA | 2372 | 2026-11 |
+| [『素祥』回到愛的時間線](https://www.bilibili.com/video/BV19XJ46nELp) | 揮舞手中的咖喱棒 | 2333 | 2026-10 |
+| [【素祥？】飞鸟山公园里热血交流的两人#1【完】](https://www.bilibili.com/video/BV1STJaziEVb) | 托儿_松山下的小蟲子 | 2024 | 2025-05 |
+| [【MYGO/素祥】你用指尖描摹云朵](https://www.bilibili.com/video/BV1kbYpzqEtH) | lwe__ | 1745 | 2025-08 |
+| [素祥之送别【MYGO】](https://www.bilibili.com/video/BV1G4dyYbEVh) | O甜妹本甜O | 1672 | 2025-04 |
+| [【素祥】和暧昧期准女友出去玩车子抛锚了怎么办？](https://www.bilibili.com/video/BV16PNMznEtF) | Blick-Winkel | 1606 | 2026-03 |
+| [【素祥】甚至不知道自己在胡言乱语](https://www.bilibili.com/video/BV1Wcxm6MEc4) | 超高校级的大港 | 1548 | 2026-11 |
+| [【MyGO/素祥MAD】你说你会哭 不是因为在乎](https://www.bilibili.com/video/BV1ny411i7xn) | Aloereed | 1458 | 2024-07 |
+| [【奇怪的素祥】送外卖的丰川祥子](https://www.bilibili.com/video/BV1TN4z64EX9) | 夜皇依月 | 1265 | 2026-11 |
+| [「素祥」坏心思的神明给我带来了礼物](https://www.bilibili.com/video/BV1sQsB6EE1s) | 合法的法是魔法的法 | 1249 | 2026-11 |
+| [【素祥】早死的遗书](https://www.bilibili.com/video/BV1nHsS6BESc) | 橘雪莉是也 | 1221 | 2026-11 |
+| [【MyGo!!!!!/素祥】我本人](https://www.bilibili.com/video/BV1PUqhYwEvn) | 重生之我是草种批发商 | 1163 | 2024-12 |
+| [【素祥】剪切线手书](https://www.bilibili.com/video/BV1TAxk6aEeX) | 邪恶的兔嬷 | 1138 | 2026-10 |
+| [【MyGo】到素祥复活后，现在或许可以聊一下飞鸟山之战的本质🤷](https://www.bilibili.com/video/BV1umdDYuESt) | 头圆の耋耄 | 1129 | 2025-04 |
+| [【素祥/剧情向】一个人想着一个人](https://www.bilibili.com/video/BV1AGR7YcEne) | 卡贴OVO | 895 | 2025-03 |
+| [素祥(祥素）的四季诗之武道馆(“素”流“祥”清）篇](https://www.bilibili.com/video/BV1ouMs6QE8P) | 丞相亮 | 894 | 2026-07 |
+| [【素祥向/AI丰川祥子】《我知道》--“一切都是我 太过骄纵 以为你会懂”-By2](https://www.bilibili.com/video/BV1ZK4h6XEbt) | 霖凛Lain | 788 | 2026-11 |
+| [素祥](https://www.bilibili.com/video/BV1DHHr6REUk) | LIAOKO | 693 | 2026-10 |
+| [【素祥】残阳](https://www.bilibili.com/video/BV1EPsN6GEQa) | 橘雪莉是也 | 682 | 2026-11 |
+| [【AI素祥】Sweet Duet](https://www.bilibili.com/video/BV16qZNYKEr8) | 广铁の川崎鏡 | 674 | 2025-03 |
+| [【MyGO/素祥】「キネマ」爱是不是 不开口才珍贵](https://www.bilibili.com/video/BV11hFMe9EeQ) | forsseven | 595 | 2025-01 |
+| [【素祥/MAD】素世：“忘不掉的你”](https://www.bilibili.com/video/BV14FqzBjE5n) | 星月萤空 | 594 | 2025-12 |
+| [【素祥/MAD/误解向】你厌恶的眼神，让我不敢承认](https://www.bilibili.com/video/BV1JRs36aEMD) | 传奇爱蕾王 | 586 | 2026-11 |
+| [【素祥向/素祥对唱】《会呼吸的痛》--“你拆了城墙 让我去流浪 在原地等我 把自己捆绑”-梁静茹](https://www.bilibili.com/video/BV19w4p6WETF) | 霖凛Lain | 564 | 2026-11 |
+| [【素祥】求你别离开我Ⅰ海屿你](https://www.bilibili.com/video/BV1B3XCBJERR) | i想下班 | 535 | 2026-03 |
+| [素祥｜现在 你才不幸福](https://www.bilibili.com/video/BV1KYaCzaEgr) | Tach11tto | 532 | 2025-09 |
+| [素祥 “真心”](https://www.bilibili.com/video/BV1R9NKzMELd) | ktil6108 | 526 | 2026-03 |
+| [【素祥】夕阳](https://www.bilibili.com/video/BV1hcAKzoEdn) | 季摹了 | 509 | 2026-03 |
+| [《祥素祥｜Sleeping pretend 》＊soyo中心向Bgm: sleeping pretend-真理歌](https://www.bilibili.com/video/BV1sWAVe1ETf) | _水無月時雨_ | 488 | 2025-02 |
+| [【邦邦MYGO华语金曲｜素祥｜电音｜】冷酷到底并不坏](https://www.bilibili.com/video/BV1GE4m1R7WT) | 无心插柳势在必得 | 437 | 2024-07 |
+| [【MyGO/素祥】上帝保佑](https://www.bilibili.com/video/BV1YxrQYGET7) | 科斯祥子睦 | 424 | 2025-01 |
+| [【MyGo/MAD/素祥/淘汰】我们 终将淘汰](https://www.bilibili.com/video/BV1mT4y1b71Y) | MingTvT | 388 | 2024-01 |
+| [【素祥MAD】该怎么办](https://www.bilibili.com/video/BV1yv5E6wEZQ) | Aeternis | 388 | 2026-05 |
+| [【MyGO/素祥】不值得](https://www.bilibili.com/video/BV1zu411M7jw) | 账号已注销 | 355 | 2023-10 |
+| [【邦邦MYGO华语金曲｜素祥｜误解向】我是不是你最疼爱的人](https://www.bilibili.com/video/BV1oCk7YREd4) | 无心插柳势在必得 | 351 | 2024-12 |
+| [【哪里都是你/MAD】素祥向](https://www.bilibili.com/video/BV1ccske6E55) | 一直无法进入 | 347 | 2024-09 |
+| [【mygo/素祥】王心凌《第一次爱的人》](https://www.bilibili.com/video/BV1Tu4y147XX) | 春晓林霜落 | 314 | 2023-10 |
+| [【MYGO/素祥】"Guess my lover was a snake"｜这就是心碎的感觉](https://www.bilibili.com/video/BV1tt421g76N) | 波耶西亚狂想曲 | 297 | 2024-05 |
+| [【素祥/mad】“就好像我们两个没爱过一样”](https://www.bilibili.com/video/BV1JLLH6iEkB) | Shina-Yoimiya | 246 | 2026-05 |
+| [（重置版）【素祥/MAD】晴](https://www.bilibili.com/video/BV17e3UzyEqA) | 提灯老李 | 234 | 2025-07 |
+| [纵然我的相思有千千万万重，你的心却轻似一阵风【素祥/MAD】](https://www.bilibili.com/video/BV1ALsS6CEuE) | 上原西木野 | 230 | 2026-11 |
+| [【素祥/mygo】爱你不再是我的秘密](https://www.bilibili.com/video/BV16DhN6aE4s) | 退芙羽 | 172 | 2026-08 |
 
 @[/details]
 
-- **更多 NGA 帖子（按发布时间排）**：《[【闲聊】 素祥——那场偶遇的后续](https://bbs.nga.cn/read.php?tid=44244122)》（同人文，2025-06）；《[【讨论】看了这次素世卡面后篇，素祥还有机会吗](https://bbs.nga.cn/read.php?tid=43550866)》（讨论帖，2025-03）；《[【疑问】看太太都说暖色调飞鸟山是素祥关系的毁灭性要素](https://bbs.nga.cn/read.php?tid=43596083)》（讨论帖，2025-03）；《[【吐槽】卧槽了，所以素祥是纯的不能再纯的前任文学](https://bbs.nga.cn/read.php?tid=43646340)》（解析，2025-03）；《[【闲聊】素祥还有机会吗？](https://bbs.nga.cn/read.php?tid=43683607)》（讨论帖，2025-03）；《[看了内鬼对偶说，另附一个“素祥对称”的例子](https://bbs.nga.cn/read.php?tid=43205285)》（解析，2025-02）；《[【假药氵】 素祥会是同父异母的姐妹吗](https://bbs.nga.cn/read.php?tid=43245176)》（讨论帖，2025-02）；《[【剧透】漫画素祥卖疯了](https://bbs.nga.cn/read.php?tid=43401358)》（图，2025-02）；《[重走mygo路-从零开始的素祥生活](https://bbs.nga.cn/read.php?tid=42667660)》（讨论帖，2024-12）；百人一首《[素祥关系这块应该还是藏了事情没讲](https://bbs.nga.cn/read.php?tid=42700231)》（讨论帖，2024-12）；《[【mygo】素祥是不是一種命定的悲劇論](https://bbs.nga.cn/read.php?tid=42514487)》（解析，2024-11）；《[【同人】【Mygo】【素祥代餐】长崎家的人偶两三事【生贺完结】](https://bbs.nga.cn/read.php?tid=40281099)》（同人文，约 6000 字，2024-05）。
+**更多 NGA 帖子**（按发布时间排）
 
-@[details](另有 2 条，同样按发布时间排)
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [【闲聊】 素祥——那场偶遇的后续](https://bbs.nga.cn/read.php?tid=44244122)　同人文 |  | 2025-06 |
+| [【讨论】看了这次素世卡面后篇，素祥还有机会吗](https://bbs.nga.cn/read.php?tid=43550866)　讨论帖 |  | 2025-03 |
+| [【疑问】看太太都说暖色调飞鸟山是素祥关系的毁灭性要素](https://bbs.nga.cn/read.php?tid=43596083)　讨论帖 |  | 2025-03 |
+| [【吐槽】卧槽了，所以素祥是纯的不能再纯的前任文学](https://bbs.nga.cn/read.php?tid=43646340)　解析 |  | 2025-03 |
+| [【闲聊】素祥还有机会吗？](https://bbs.nga.cn/read.php?tid=43683607)　讨论帖 |  | 2025-03 |
+| [看了内鬼对偶说，另附一个“素祥对称”的例子](https://bbs.nga.cn/read.php?tid=43205285)　解析 |  | 2025-02 |
+| [【假药氵】 素祥会是同父异母的姐妹吗](https://bbs.nga.cn/read.php?tid=43245176)　讨论帖 |  | 2025-02 |
+| [【剧透】漫画素祥卖疯了](https://bbs.nga.cn/read.php?tid=43401358)　图 |  | 2025-02 |
+| [重走mygo路-从零开始的素祥生活](https://bbs.nga.cn/read.php?tid=42667660)　讨论帖 |  | 2024-12 |
+| [素祥关系这块应该还是藏了事情没讲](https://bbs.nga.cn/read.php?tid=42700231)　讨论帖 | 百人一首 | 2024-12 |
+| [【mygo】素祥是不是一種命定的悲劇論](https://bbs.nga.cn/read.php?tid=42514487)　解析 |  | 2024-11 |
+| [【同人】【Mygo】【素祥代餐】长崎家的人偶两三事【生贺完结】](https://bbs.nga.cn/read.php?tid=40281099)　同人文，约 6000 字 |  | 2024-05 |
+
+@[details](另有 2 条)
 
 - 《[【mygo水】素祥两个人真是充满对比的倒位啊，祥子对素世的态度是否也与此有关呢？](https://bbs.nga.cn/read.php?tid=38015590)》（解析，2023-10）
 - 《[【同人】 【MyGO】【素祥向】无可救药的两人(9.19已完结)](https://bbs.nga.cn/read.php?tid=37737831)》（同人文，约 4000 字，2023-09）
 
 @[/details]
 
-- **更多 B 站动态（按发布时间排）**：花城_远子《[【素祥｜二创】EP7.雨过天晴](https://www.bilibili.com/opus/1035893829163548697)》（同人文，约 4130 字，2025-02）；北极暖水港《[【素祥】重组家庭（01）](https://www.bilibili.com/opus/896316128040583175)》（同人文，约 4256 字，2024-02）；松本不是酒蒙子《[【邦邦/mygo】素世X祥子 离别日记](https://www.bilibili.com/opus/828478201919438880)》（同人文，约 3097 字，2023-08）。
+**更多 B 站动态**（按发布时间排）
+
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [【素祥｜二创】EP7.雨过天晴](https://www.bilibili.com/opus/1035893829163548697)　同人文，约 4130 字 | 花城_远子 | 2025-02 |
+| [【素祥】重组家庭（01）](https://www.bilibili.com/opus/896316128040583175)　同人文，约 4256 字 | 北极暖水港 | 2024-02 |
+| [【邦邦/mygo】素世X祥子 离别日记](https://www.bilibili.com/opus/828478201919438880)　同人文，约 3097 字 | 松本不是酒蒙子 | 2023-08 |
 
 ---
 

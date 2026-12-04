@@ -42,7 +42,13 @@
 - 《【素猫】平野》（四石Fst，BV1bRZeBdE4L）
 - 《【素猫/助眠】你就听着我的心跳，像听一首没有歌词的歌。睡吧，乐奈，我在这儿》（柯行希，助眠音声，BV1B54y6REJx）
 
-- **更多 pixiv 作品（按收藏排）**：長崎 楽奈《[そよらな③](https://www.pixiv.net/artworks/138142209)》（收藏 50）；ベア베아🐻《[そよらな](https://www.pixiv.net/artworks/125664028)》（收藏 41）；渡辺 陸《[{ MyGO!!!!! 爽世×樂奈 }《單聲道》插圖之二](https://www.pixiv.net/artworks/149112553)》（收藏 29）。
+**更多 pixiv 作品**（按收藏排）
+
+| 作品 | 作者 | 收藏 |
+|---|---|---|
+| [そよらな③](https://www.pixiv.net/artworks/138142209) | 長崎 楽奈 | 50 |
+| [そよらな](https://www.pixiv.net/artworks/125664028) | ベア베아🐻 | 41 |
+| [{ MyGO!!!!! 爽世×樂奈 }《單聲道》插圖之二](https://www.pixiv.net/artworks/149112553) | 渡辺 陸 | 29 |
 
 - **更多 B 站视频（按播放排）**：素猫喵呜《[◆素猫翻唱◆ #01 大きな古时计 古老的大钟 宫崎骏侧耳倾听剪辑](https://www.bilibili.com/video/BV1dx411M7km)》（1032 播放，2017-10）。
 

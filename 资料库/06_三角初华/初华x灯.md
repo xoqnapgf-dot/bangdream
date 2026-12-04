@@ -149,8 +149,20 @@ B 站有人把两人各自翻唱的《ノンブレス・オブリージュ》混
 
 @[bilibili](BV15vaHzDEip "【Mygo/ 初灯】乐队的大家都背着我们偷偷恋爱了怎么办？· 作者：龙虾NL（原文：LOFTER gystc《【初灯】教会，照映，共鸣》）")
 
-- **WebGal / 有声**：《【Mygo/ 初灯】乐队的大家都背着我们偷偷恋爱了怎么办？》（龙虾NL，BV15vaHzDEip，评论区「谁家夫妻团」「曾经有一位元老说过，主唱是星星」）、《【初灯祥I女同警告】天文馆的两张年票》（幻海落梦，BV1qrZeBvET1，评论区「华灯初上是极好的」）、《［初灯］你，我，和星星#1初遇》（路过的普通B站用户，BV14JFqzNESH，评论区「是我最爱的观星组」）、《【电台】你是三角初华，在天文馆里碰到了两个和你一样来看星星的小女孩》（漆晴弦卷心，BV1ck2sB9EB4）
-- **手书 / MAD / 剪辑**：《【It's MYGO!/初华x灯】祥子的左右翅膀在转角『遇见』了彼此》（柠檬橘丝，BV1cX4y147aL）、《【MyGO扭曲向/若能化作星座】华祥灯的夏季大三角》（江南塔兰多纳，BV18x4y1f7bN）、《【初灯初】numb numb》（蓦然回首nvn，BV1djNh68E2g，评论区「两颗星星的相遇啊…」「woc，是超少见的初灯」）、《【灯初】御/茶/会/议》（用户O用途，BV1qV6yBXEsE）、《天文馆里过于社恐而说不出话的两人》（沐风www，BV1zv421i71Y）
+**WebGal / 有声**
+
+- 《【Mygo/ 初灯】乐队的大家都背着我们偷偷恋爱了怎么办？》（龙虾NL，BV15vaHzDEip，评论区「谁家夫妻团」「曾经有一位元老说过，主唱是星星」）
+- 《【初灯祥I女同警告】天文馆的两张年票》（幻海落梦，BV1qrZeBvET1，评论区「华灯初上是极好的」）
+- 《［初灯］你，我，和星星#1初遇》（路过的普通B站用户，BV14JFqzNESH，评论区「是我最爱的观星组」）
+- 《【电台】你是三角初华，在天文馆里碰到了两个和你一样来看星星的小女孩》（漆晴弦卷心，BV1ck2sB9EB4）
+
+**手书 / MAD / 剪辑**
+
+- 《【It's MYGO!/初华x灯】祥子的左右翅膀在转角『遇见』了彼此》（柠檬橘丝，BV1cX4y147aL）
+- 《【MyGO扭曲向/若能化作星座】华祥灯的夏季大三角》（江南塔兰多纳，BV18x4y1f7bN）
+- 《【初灯初】numb numb》（蓦然回首nvn，BV1djNh68E2g，评论区「两颗星星的相遇啊…」「woc，是超少见的初灯」）
+- 《【灯初】御/茶/会/议》（用户O用途，BV1qV6yBXEsE）
+- 《天文馆里过于社恐而说不出话的两人》（沐风www，BV1zv421i71Y）
 - **生日 / 翻唱**：《【初灯】星与星的连结——2026初华生日会单品》（千辰万晓，BV1usj96CECz，简介「两位星星般的主唱，唱一首生日快乐」）、《【佐佐木李子x高松灯/双声道/完整版】ノンブレス・オブリージュ》（Aloereed，BV1sZ421h7Yw）
 - **整活**：《多年共事，高松灯一路将三角初华提拔起来，下属那点小心眼，当领导的还能不知道？》（魔女之卵，BV1U67PzpEGK，把两人写成机关官场文，评论区「灯和华，害怕」）
 - **YouTube**：「【It's MyGO!!!!!】【Ave Mujica】ともり×ういか集」（オノマトペ天使）、「Tomori and Uika Get Close」（灯和初华走近了）「Uika Flirts With Tomori」（Soy Plush）、kei senpai 的一组「Uika x Tomori」AMV
@@ -165,10 +177,27 @@ shiny不吃《燈初 一起逛天文館》：https://www.pixiv.net/artworks/1292
 
 ### 5.3 文
 
-- LOFTER：gystc《【初灯】教会，照映，共鸣》；年轻的麦子《两张天文馆优先年票》（灯初，贴吧 ournotes内鬼吧也贴过全文；祥子走后，初华把多出来的那张年票给了灯，接着是一句「现在，我们是……败者组了吗？」）；2024 年贴吧冷门 CP 安利帖把灯初写成「西瓜虫和独角仙的邂逅」「憧憬之人跌落凡尘的恍然」，推荐的老福特作品有《西瓜虫小姐和独角仙小姐的第四十四次日落》《椎名立希的火热之夏》
+**LOFTER**
+
+- gystc《【初灯】教会，照映，共鸣》
+- 年轻的麦子《两张天文馆优先年票》（灯初，贴吧 ournotes内鬼吧也贴过全文；祥子走后，初华把多出来的那张年票给了灯，接着是一句「现在，我们是……败者组了吗？」）
+- 2024 年贴吧冷门 CP 安利帖把灯初写成「西瓜虫和独角仙的邂逅」「憧憬之人跌落凡尘的恍然」，推荐的老福特作品有《西瓜虫小姐和独角仙小姐的第四十四次日落》《椎名立希的火热之夏》
 - 贴吧：《初灯祥观星三人组，但有人坏掉了》（邦多利怀孕吧，2026-07）
 
-- **更多 B 站视频（按播放排）**：抹茶味绿箭GreenArrow《[【MyGO】华灯初上🚀，当最美太空人](https://www.bilibili.com/video/BV1zi421a7dY)》（1.6 万播放，2024-06）；七海杜伊《[【中日双语】初灯语音-MyGO!!!!!×Ave Mujica ツーマンライブ「“moment  memory”」](https://www.bilibili.com/video/BV14ZAYzYEU4)》（1.2 万播放，2026-03）；SSSS久樽《[【初灯&剧情向】死后，合而为一#1 vita](https://www.bilibili.com/video/BV17vsHzKE4d)》（8084 播放，2025-10）；龙虾NL《[【Mygo/初灯】纸短情长（上）](https://www.bilibili.com/video/BV1UEkDBhERt)》（3927 播放，2025-11）；SSSS久樽《[【初灯&剧情向】死后，合而为一#2 我](https://www.bilibili.com/video/BV1PZCDBZEv5)》（2850 播放，2025-11）；SSSS久樽《[【初灯&剧情向】死后，合而为一#4 姐妹](https://www.bilibili.com/video/BV1GkrPBvEAG)》（1624 播放，2026-01）；如果能在梦中梦到你《[【绘画过程/mygo】初灯加油请大卖](https://www.bilibili.com/video/BV1FE421P7zo)》（1082 播放，2024-07）；SSSS久樽《[【初灯&剧情向】死后，合而为一#5 UIKA（下）  第一部分完](https://www.bilibili.com/video/BV1Vmjm6eEBH)》（1075 播放，2026-06）；蓦然回首nvn《[【初灯初】假如被灰熊袭击了！](https://www.bilibili.com/video/BV1fBDVBhEXL)》（422 播放，2026-04）；Keisenpai《[【AMV/ 华灯初上】 Uika x Tomori (BanG Dream! Ave Mujica) | Is Uika following Tomori?](https://www.bilibili.com/video/BV1gyfUY5E9A)》（68 播放，2025-01）。
+**更多 B 站视频**（按播放排）
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【MyGO】华灯初上🚀，当最美太空人](https://www.bilibili.com/video/BV1zi421a7dY) | 抹茶味绿箭GreenArrow | 1.6 万 | 2024-06 |
+| [【中日双语】初灯语音-MyGO!!!!!×Ave Mujica ツーマンライブ「“moment  memory”」](https://www.bilibili.com/video/BV14ZAYzYEU4) | 七海杜伊 | 1.2 万 | 2026-03 |
+| [【初灯&剧情向】死后，合而为一#1 vita](https://www.bilibili.com/video/BV17vsHzKE4d) | SSSS久樽 | 8084 | 2025-10 |
+| [【Mygo/初灯】纸短情长（上）](https://www.bilibili.com/video/BV1UEkDBhERt) | 龙虾NL | 3927 | 2025-11 |
+| [【初灯&剧情向】死后，合而为一#2 我](https://www.bilibili.com/video/BV1PZCDBZEv5) | SSSS久樽 | 2850 | 2025-11 |
+| [【初灯&剧情向】死后，合而为一#4 姐妹](https://www.bilibili.com/video/BV1GkrPBvEAG) | SSSS久樽 | 1624 | 2026-01 |
+| [【绘画过程/mygo】初灯加油请大卖](https://www.bilibili.com/video/BV1FE421P7zo) | 如果能在梦中梦到你 | 1082 | 2024-07 |
+| [【初灯&剧情向】死后，合而为一#5 UIKA（下）  第一部分完](https://www.bilibili.com/video/BV1Vmjm6eEBH) | SSSS久樽 | 1075 | 2026-06 |
+| [【初灯初】假如被灰熊袭击了！](https://www.bilibili.com/video/BV1fBDVBhEXL) | 蓦然回首nvn | 422 | 2026-04 |
+| [【AMV/ 华灯初上】 Uika x Tomori (BanG Dream! Ave Mujica) ｜ Is Uika following Tomori?](https://www.bilibili.com/video/BV1gyfUY5E9A) | Keisenpai | 68 | 2025-01 |
 
 - **更多 NGA 帖子（按发布时间排）**：《[【闲聊】 以后要是能卖点初灯就好了](https://bbs.nga.cn/read.php?tid=43742542)》（讨论帖，2025-04）；《[看完了春日影，哦不Mygo.，好磕灯和初华啊](https://bbs.nga.cn/read.php?tid=37913409)》（讨论帖，2023-10）。
 

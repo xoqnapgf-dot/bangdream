@@ -319,13 +319,19 @@ mygo ep11 就出现了爱音常服戴心形项链，而从喵梦视频里可以�
 - [《sumimi小曲，但是爱音喵梦》](https://www.bilibili.com/video/BV19M386BE8a)（常温苹果，6.7 万播放，2026 年 7 月）：舞蹈翻跳。
 
 - [《🥰退了我的SC还想装无辜？腹黑大喵的「爱音捕获计划」🥵》](https://www.bilibili.com/video/BV1kmduBqEe2)（咕嘎的灯灯，1.1 万播放，2026 年 5 月）。
-- [《[微sox]fw喵梦圈钱，炒粉不成反被炒》](https://www.bilibili.com/video/BV1QNbtz9Exb)（不哈气的基米，2025 年 8 月）。
+- [《［微sox］fw喵梦圈钱，炒粉不成反被炒》](https://www.bilibili.com/video/BV1QNbtz9Exb)（不哈气的基米，2025 年 8 月）。
 - [《爱音酱看美妆博主喵姆亲视频合集》](https://www.bilibili.com/video/BV1NKXzYoEcY)（青逸尤，2025 年 3 月）：MyGO!!!!! 第 5 话、第 11 话两处的切片合集。
 - [《电击疗法（爱大猫）》](https://www.bilibili.com/video/BV1hoL36ZEu6)（rxpvovkcyfd，2026 年 5 月）。
 - [《【爱喵】喵梦邀爱音 爽吃流量美滋滋 直播一辈子》](https://www.bilibili.com/video/BV1RmbazrE2m)（才羽家桃井，2025 年 8 月）：评论里 UP 说自己忘了挂原作者。
 - [《喵梦X爱音【君の名字】我的雷呢？我怎么变粉毛了？假如喵梦与爱音互换身体》](https://www.bilibili.com/video/BV1LkHA6oEPD)（不会写歌词，2026 年 10 月）。
 - [《理性讨论喵梦亲为什么吸引爱音》](https://www.bilibili.com/video/BV1PtdwYZEQi)（战天暴龙酱，2025 年 4 月）。
-- 喵梦亲咸塔的几条小短片：[《🐱爱音!追星喵梦亲大成功!!!》](https://www.bilibili.com/video/BV1PFmGBZE5o)（2025 年 12 月，用 Sora 制作；第一条高赞评论是「偶遇喵梦亲，追星成功被拐走，留宿碎觉觉」）、[《大主播喵梦亲诱拐爱音！》](https://www.bilibili.com/video/BV1EXYMzREVo)（原作阿修羅クモ，2025 年 9 月）、[《爱音沉迷观看喵梦亲频道！》](https://www.bilibili.com/video/BV171PpzREty)（2026 年 3 月）、[《🐱喵梦亲20000日元祝福开源 购买力很强！》](https://www.bilibili.com/video/BV1SeWrzCEZg)（2025 年 10 月，简介：「榜一大哥圣爱音下了单20000日元祝福」）。
+
+**喵梦亲咸塔的几条小短片**
+
+- [《🐱爱音!追星喵梦亲大成功!!!》](https://www.bilibili.com/video/BV1PFmGBZE5o)（2025 年 12 月，用 Sora 制作；第一条高赞评论是「偶遇喵梦亲，追星成功被拐走，留宿碎觉觉」）
+- [《大主播喵梦亲诱拐爱音！》](https://www.bilibili.com/video/BV1EXYMzREVo)（原作阿修羅クモ，2025 年 9 月）
+- [《爱音沉迷观看喵梦亲频道！》](https://www.bilibili.com/video/BV171PpzREty)（2026 年 3 月）
+- [《🐱喵梦亲20000日元祝福开源 购买力很强！》](https://www.bilibili.com/video/BV1SeWrzCEZg)（2025 年 10 月，简介：「榜一大哥圣爱音下了单20000日元祝福」）
 - [《(补档)爱音被O日记（一）》](https://www.bilibili.com/video/BV14oXpYmEhh)（尼特辉夜姬，5.1 万播放，2025 年 3 月，标签「误解向」）：简介说爱音完成了喵梦亲的委托，与她面基，才发现她私下是个「O粉主播」；GPT-SoVITS 配音。
 - [《爱音怒喷脑袋尖尖龅牙喵梦亲娃娃》](https://www.bilibili.com/video/BV1awskzEE46)（佑天寺若智，1.4 万播放，2025 年 10 月）：UP 说，花了 1.5 倍价钱买的喵梦亲娃娃没有好好确认品相，「我已经渐渐想不起来我喜欢喵梦亲的原因是什么了」。
 

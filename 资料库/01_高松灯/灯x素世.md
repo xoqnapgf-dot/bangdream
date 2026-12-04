@@ -309,51 +309,108 @@ soyo对此会抱有什么心情，不耐烦？愧疚？感激？
 - **手书**
   - 《[【mygo手书/灯素】被灯抓住的话……](https://www.bilibili.com/video/BV14j411i76G)》（九维22334，约 3.7 万播放；简介说看到第 10 集灯拽着素世一路拉上台，「突然觉得灯的手也许力气很大」）
   - 《[【长崎素世生贺手书】ハルノ寂寞](https://www.bilibili.com/video/BV1mVjSzyEHM)》（就喜欢黑长直怎么了，约 3.5 万播放，简介说是第一次做手书）
-  - 《[[MyGO手书/灯素]quiet/room](https://www.bilibili.com/video/BV1Lh4y167tb)》（不想下雨哈，约 1 万播放；简介写「画的是两个不愿视不言语的crychic幽灵被我捆绑在一起live完会去家庭餐厅吃地瓜一人一半」）；同一作者另有《[dizzy/dizzy](https://www.bilibili.com/video/BV1HGWYe7Ebt)》《[アンノウン・マザーグース](https://www.bilibili.com/video/BV1PTWYeDEHw)》
-  - 椰狼の鸣菓：《[【灯素灯】小灯把小素世弄哭了……](https://www.bilibili.com/video/BV1Jd7n6TEHo)》（约 9000 播放）、《[【素灯素】素世不让小灯睡觉……](https://www.bilibili.com/video/BV12FMb65EAi)》、《[【灯素】素世看见了小灯的歌词本……](https://www.bilibili.com/video/BV1dY3g6SELY)》
+  - 《[［MyGO手书/灯素］quiet/room](https://www.bilibili.com/video/BV1Lh4y167tb)》（不想下雨哈，约 1 万播放；简介写「画的是两个不愿视不言语的crychic幽灵被我捆绑在一起live完会去家庭餐厅吃地瓜一人一半」）；同一作者另有《[dizzy/dizzy](https://www.bilibili.com/video/BV1HGWYe7Ebt)》《[アンノウン・マザーグース](https://www.bilibili.com/video/BV1PTWYeDEHw)》
+
+**椰狼の鸣菓**
+
+- 《[【灯素灯】小灯把小素世弄哭了……](https://www.bilibili.com/video/BV1Jd7n6TEHo)》（约 9000 播放）
+- 《[【素灯素】素世不让小灯睡觉……](https://www.bilibili.com/video/BV12FMb65EAi)》
+- 《[【灯素】素世看见了小灯的歌词本……](https://www.bilibili.com/video/BV1dY3g6SELY)》
   - 《[【灯素】魔法少女幸福论](https://www.bilibili.com/video/BV1GLjdzBE9r)》（黑山羊阿慕，素世生日）
 
 @[bilibili](BV14j411i76G "【mygo手书/灯素】被灯抓住的话…… · 作者：九维22334")
 
-- **MAD / 剪辑**：《[【MyGO/灯素】有为青年（StatTrak™）| On My Own——别丢下我孤身一人](https://www.bilibili.com/video/BV12SbweEETn)》（K1n9Sun1337，约 7 万播放）、《[【MyGO/灯素】《我也很想她》——我们都一样](https://www.bilibili.com/video/BV1wW421d7G8)》（好女孩日奈哒，简介：「MyGO团里能拴住素世的是爱音，但是能救赎素世的只有灯了」）、《[【MyGO/灯素AMV】长崎素世的Crychic毕业旅行（Da Capo）](https://www.bilibili.com/video/BV1hF41167ua)》、《[【MyGO/灯素】準透明少年](https://www.bilibili.com/video/BV1kaSbYEEjb)》、《[【MyGO】回留](https://www.bilibili.com/video/BV1VKCdYbEWi)》
-- **剧情向 / 小剧场**：《[我朋友说我能火](https://www.bilibili.com/video/BV1Joezz7Ezz)》（白石仞，约 2.5 万播放，tag 有素灯、灯素、泪目，简介说格式参考了暗阳花夏）；椰狼の鸣菓的《[【灯素】假如高松灯穿越回mygo第七集结尾](https://www.bilibili.com/video/BV1xehc6oErQ)》、《[“灯素”羁绊剧情](https://www.bilibili.com/video/BV14aaT6jE9M)》《[羁绊剧情2](https://www.bilibili.com/video/BV1soab6zELU)》（Our Notes 羁绊故事）、《[长崎素世和高松灯似乎早就在交往了](https://www.bilibili.com/video/BV1ZpYk6AE79)》；《[就像是真正的人类一样](https://www.bilibili.com/video/BV1Zz42197Xr)》（濑登，游戏剧情汉化）；敲钟家真白《[【完结/长篇】高松灯想要和解！END A 素世补完计划](https://www.bilibili.com/video/BV1y5rsB5EXg)》（WebGal）
+**MAD / 剪辑**
+
+- 《[【MyGO/灯素】有为青年（StatTrak™）| On My Own——别丢下我孤身一人](https://www.bilibili.com/video/BV12SbweEETn)》（K1n9Sun1337，约 7 万播放）
+- 《[【MyGO/灯素】《我也很想她》——我们都一样](https://www.bilibili.com/video/BV1wW421d7G8)》（好女孩日奈哒，简介：「MyGO团里能拴住素世的是爱音，但是能救赎素世的只有灯了」）
+- 《[【MyGO/灯素AMV】长崎素世的Crychic毕业旅行（Da Capo）](https://www.bilibili.com/video/BV1hF41167ua)》
+- 《[【MyGO/灯素】準透明少年](https://www.bilibili.com/video/BV1kaSbYEEjb)》
+- 《[【MyGO】回留](https://www.bilibili.com/video/BV1VKCdYbEWi)》
+
+**剧情向 / 小剧场**
+
+- 《[我朋友说我能火](https://www.bilibili.com/video/BV1Joezz7Ezz)》（白石仞，约 2.5 万播放，tag 有素灯、灯素、泪目，简介说格式参考了暗阳花夏）
+- 椰狼の鸣菓的《[【灯素】假如高松灯穿越回mygo第七集结尾](https://www.bilibili.com/video/BV1xehc6oErQ)》
+- 《[“灯素”羁绊剧情](https://www.bilibili.com/video/BV14aaT6jE9M)》《[羁绊剧情2](https://www.bilibili.com/video/BV1soab6zELU)》（Our Notes 羁绊故事）
+- 《[长崎素世和高松灯似乎早就在交往了](https://www.bilibili.com/video/BV1ZpYk6AE79)》
+- 《[就像是真正的人类一样](https://www.bilibili.com/video/BV1Zz42197Xr)》（濑登，游戏剧情汉化）
+- 敲钟家真白《[【完结/长篇】高松灯想要和解！END A 素世补完计划](https://www.bilibili.com/video/BV1y5rsB5EXg)》（WebGal）
 - **杂谈**：椰狼の鸣菓《[【灯素杂谈】封面上是日本最甜的姛性恋](https://www.bilibili.com/video/BV14fpT6xEJg)》（tag 里写着「长崎素和高松灯一定谈了吧」）
 - **AI 小动画**：椰狼の鸣菓的《[ai跑的灯素小动画（灯素互亲）](https://www.bilibili.com/video/BV18R8e6bE1o)》《[ai跑的灯素小动画2](https://www.bilibili.com/video/BV1cHY26nEta)》，AI 生成的短动画，简介说「我其实就是想水视频」。
 - **AI 翻唱**：鸾速的《[【ai长崎素世/高松灯】“这首歌能成为你的伞就好了”](https://www.bilibili.com/video/BV1EqZAYtENx)》（《BABY》，简介写「素灯素无差」，约 270 播放）、《[【ai长崎素世/高松灯】《絆》](https://www.bilibili.com/video/BV16HZJYkEhN)》（约 160 播放，简介说想看素灯独处：灯在素世为自己伤心时握住她的手，感觉到她手凉了就抱住她）
 - **图 / 绘画过程**：Atak荏柯《[【灯素】从黄昏私奔到黎明](https://www.bilibili.com/video/BV1NKvPzbEUc)》《[高松灯生日贺图](https://www.bilibili.com/video/BV16zyHB3EUq)》，椰狼の鸣菓《[【灯素灯】小灯的影子，是小兔子呢……](https://www.bilibili.com/video/BV11B8Q6AEpf)》
 - **Cosplay**：《[【世事不可强求，顺其自然吧/灯素/cos】](https://www.bilibili.com/video/BV1HQ4qz4EWb)》（_溫暖的火_），标题和上面那篇同人文《世事不可强求，顺其自然吧。》同名
-- **pixiv「ともそよ」**：Novi《人混み》《お泊まり会》（https://www.pixiv.net/artworks/113275551 ）《行星 🌠》、zzzzoka《灯そよ》（https://www.pixiv.net/artworks/112815500 ）、冷房病《まいご》；「そよとも」：WTSN👓《【MyGO】一生、離さないでね》。
+
+**pixiv「ともそよ」**
+
+- Novi《人混み》《お泊まり会》（https://www.pixiv.net/artworks/113275551 ）《行星 🌠》
+- zzzzoka《灯そよ》（https://www.pixiv.net/artworks/112815500 ）
+- 冷房病《まいご》
+- 「そよとも」：WTSN👓《【MyGO】一生、離さないでね》
 - **B 站**：《[mygo/素灯]ハッピーエンドじゃ愛せない》（也有上火，BV1KS2oYfEg3，反向写法，见《素世x灯.md》）。
 - **NGA**：「高松灯 真爱楼」（[tid=43963127](https://bbs.nga.cn/read.php?page=21&tid=43963127)）和「真爱楼 2.0」（[tid=46998010](https://nga.178.com/read.php?tid=46998010)）里有「燈素」「素燈」「灯素灯」三类小标题，LOFTER、微博、X 上的灯素图文大多从这里找得到。
 - **贴吧**：《【素灯】致我们青涩的爱恋》（2025 年 2 月，楼主写的是「素世和灯的故事。没有血腥，也不会有色情。只是记录青春懵懂、善良的女孩，细腻又敏感的内心」）；2025 年 11 月 22 日灯生日的素灯素接力「素愿灯明」的宣群帖（2025 年 9 月）。
 
 更多见《素世x灯.md》。
 
-- **更多 B 站视频（按播放排）**：素世的硬刀《[JG宝宝之⚡️钕铜大饭店⚡️1（灯素）](https://www.bilibili.com/video/BV1USrSB4EHD)》（7340 播放，2026-01）；安东卫曙星《[【灯素】长崎素世变成石被高松灯剑石](https://www.bilibili.com/video/BV1i7G2z6EnD)》（4902 播放，2025-04）；椰狼の鸣菓《[【灯素】来看我们家贝斯手……小小一只……](https://www.bilibili.com/video/BV1McMH6hE8V)》（2933 播放，2026-07）；椰狼の鸣菓《[【mygo同人漫画】素世在排练室睡着了（含微量灯素）](https://www.bilibili.com/video/BV1UZNR6SEgg)》（2918 播放，2026-07）；梓不语-《[【灯素】"愿意用一支黑色的铅笔，画一出沉默舞台剧"](https://www.bilibili.com/video/BV1Uh4y1h7z8)》（2769 播放，2023-10）；椰狼の鸣菓《[【素灯素】素世内心:“这简直就是音乐……”](https://www.bilibili.com/video/BV1E6TZ62EBE)》（2363 播放，2026-07）；Atak荏柯《[灯素灯](https://www.bilibili.com/video/BV1B9s3zGEgL)》（2334 播放，2025-10）；白石仞《[【羊柑/灯素/素灯】好了是闺蜜，不好了是敌蜜](https://www.bilibili.com/video/BV1WceZzqEZM)》（2280 播放，2025-08）；赤月陌七《[【MyGo/中字】一起逛杂货店的灯素](https://www.bilibili.com/video/BV17rw8e5EpK)》（2153 播放，2025-01）；椰狼の鸣菓《[【灯素】想听你说月色真美……](https://www.bilibili.com/video/BV1RsNc6kEVm)》（1916 播放，2026-07）；椰狼の鸣菓《[【灯素】长崎素世高调向高松灯求婚！？](https://www.bilibili.com/video/BV1ugbW6REpy)》（1686 播放，2026-09）；白石仞《[久违的灯素](https://www.bilibili.com/video/BV1cygj6CEUs)》（1472 播放，2026-08）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 15 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [JG宝宝之⚡️钕铜大饭店⚡️1（灯素）](https://www.bilibili.com/video/BV1USrSB4EHD) | 素世的硬刀 | 7340 | 2026-01 |
+| [【灯素】长崎素世变成石被高松灯剑石](https://www.bilibili.com/video/BV1i7G2z6EnD) | 安东卫曙星 | 4902 | 2025-04 |
+| [【灯素】来看我们家贝斯手……小小一只……](https://www.bilibili.com/video/BV1McMH6hE8V) | 椰狼の鸣菓 | 2933 | 2026-07 |
+| [【mygo同人漫画】素世在排练室睡着了（含微量灯素）](https://www.bilibili.com/video/BV1UZNR6SEgg) | 椰狼の鸣菓 | 2918 | 2026-07 |
+| [【灯素】"愿意用一支黑色的铅笔，画一出沉默舞台剧"](https://www.bilibili.com/video/BV1Uh4y1h7z8) | 梓不语- | 2769 | 2023-10 |
+| [【素灯素】素世内心:“这简直就是音乐……”](https://www.bilibili.com/video/BV1E6TZ62EBE) | 椰狼の鸣菓 | 2363 | 2026-07 |
+| [灯素灯](https://www.bilibili.com/video/BV1B9s3zGEgL) | Atak荏柯 | 2334 | 2025-10 |
+| [【羊柑/灯素/素灯】好了是闺蜜，不好了是敌蜜](https://www.bilibili.com/video/BV1WceZzqEZM) | 白石仞 | 2280 | 2025-08 |
+| [【MyGo/中字】一起逛杂货店的灯素](https://www.bilibili.com/video/BV17rw8e5EpK) | 赤月陌七 | 2153 | 2025-01 |
+| [【灯素】想听你说月色真美……](https://www.bilibili.com/video/BV1RsNc6kEVm) | 椰狼の鸣菓 | 1916 | 2026-07 |
+| [【灯素】长崎素世高调向高松灯求婚！？](https://www.bilibili.com/video/BV1ugbW6REpy) | 椰狼の鸣菓 | 1686 | 2026-09 |
+| [久违的灯素](https://www.bilibili.com/video/BV1cygj6CEUs) | 白石仞 | 1472 | 2026-08 |
 
-- 椰狼の鸣菓《[【灯素】如果我变成石头，你还会爱我吗](https://www.bilibili.com/video/BV1bXHy6wERe)》（1332 播放，2026-10）
-- 椰狼の鸣菓《[【灯素】想要“亲吻”你的眼睫](https://www.bilibili.com/video/BV1HtpE6jEVR)》（1233 播放，2026-10）
-- 春日殘息將影《[灯素](https://www.bilibili.com/video/BV1Hmjq69Emu)》（1215 播放，2026-06）
-- 换脑手术成功《[【素灯素】你的歌词里会有我吗](https://www.bilibili.com/video/BV1zFHE6rEqs)》（1212 播放，2026-10）
-- 椰狼の鸣菓《[【灯素】“喜欢”是视线总在寻找你的轨迹](https://www.bilibili.com/video/BV1Rxpg6yEx6)》（1100 播放，2026-10）
-- 椰狼の鸣菓《[【灯素短文】夏夜一曲，微风不燥](https://www.bilibili.com/video/BV1rDNg62Eyy)》（977 播放，2026-07）
-- 白石仞《[【素灯\灯素】第一次剪辑，会很怪](https://www.bilibili.com/video/BV1bM2qBvEUi)》（833 播放，2025-12）
-- 椰狼の鸣菓《[【灯素】巧克力棒的味道……](https://www.bilibili.com/video/BV15iHh6vEke)》（772 播放，2026-10）
-- 椰狼の鸣菓《[【灯素】……素世✖️灯，(づ￣ ³￣)づ](https://www.bilibili.com/video/BV1wdx96RE7t)》（735 播放，2026-11）
-- 不想下雨哈《[【灯素】yipyip](https://www.bilibili.com/video/BV1hHWPemEra)》（638 播放，2024-08）
-- 白石仞《[素灯/灯素人自用](https://www.bilibili.com/video/BV113NDz1EaW)》（593 播放，2025-06）
-- Scheinliebe《[【灯素灯】你不要那样看着我的眼睛](https://www.bilibili.com/video/BV1yS4q6mE6A)》（473 播放，2026-11）
-- 六本木之声《[【灯素/mad】《大概》](https://www.bilibili.com/video/BV1BrDVB8EGv)》（214 播放，2026-04）
-- 春日殘息將影《[灯素](https://www.bilibili.com/video/BV1ZHcGzSEB9)》（178 播放，2026-02）
-- -クロウ-《[我必须立刻向灯素厨分享这个充满希望的视频](https://www.bilibili.com/video/BV1XCu4zgEow)》（139 播放，2025-07）
+@[details](另有 15 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【灯素】如果我变成石头，你还会爱我吗](https://www.bilibili.com/video/BV1bXHy6wERe) | 椰狼の鸣菓 | 1332 | 2026-10 |
+| [【灯素】想要“亲吻”你的眼睫](https://www.bilibili.com/video/BV1HtpE6jEVR) | 椰狼の鸣菓 | 1233 | 2026-10 |
+| [灯素](https://www.bilibili.com/video/BV1Hmjq69Emu) | 春日殘息將影 | 1215 | 2026-06 |
+| [【素灯素】你的歌词里会有我吗](https://www.bilibili.com/video/BV1zFHE6rEqs) | 换脑手术成功 | 1212 | 2026-10 |
+| [【灯素】“喜欢”是视线总在寻找你的轨迹](https://www.bilibili.com/video/BV1Rxpg6yEx6) | 椰狼の鸣菓 | 1100 | 2026-10 |
+| [【灯素短文】夏夜一曲，微风不燥](https://www.bilibili.com/video/BV1rDNg62Eyy) | 椰狼の鸣菓 | 977 | 2026-07 |
+| [【素灯\灯素】第一次剪辑，会很怪](https://www.bilibili.com/video/BV1bM2qBvEUi) | 白石仞 | 833 | 2025-12 |
+| [【灯素】巧克力棒的味道……](https://www.bilibili.com/video/BV15iHh6vEke) | 椰狼の鸣菓 | 772 | 2026-10 |
+| [【灯素】……素世✖️灯，(づ￣ ³￣)づ](https://www.bilibili.com/video/BV1wdx96RE7t) | 椰狼の鸣菓 | 735 | 2026-11 |
+| [【灯素】yipyip](https://www.bilibili.com/video/BV1hHWPemEra) | 不想下雨哈 | 638 | 2024-08 |
+| [素灯/灯素人自用](https://www.bilibili.com/video/BV113NDz1EaW) | 白石仞 | 593 | 2025-06 |
+| [【灯素灯】你不要那样看着我的眼睛](https://www.bilibili.com/video/BV1yS4q6mE6A) | Scheinliebe | 473 | 2026-11 |
+| [【灯素/mad】《大概》](https://www.bilibili.com/video/BV1BrDVB8EGv) | 六本木之声 | 214 | 2026-04 |
+| [灯素](https://www.bilibili.com/video/BV1ZHcGzSEB9) | 春日殘息將影 | 178 | 2026-02 |
+| [我必须立刻向灯素厨分享这个充满希望的视频](https://www.bilibili.com/video/BV1XCu4zgEow) | -クロウ- | 139 | 2025-07 |
 
 @[/details]
 
 - **更多专栏（按阅读排）**：南红枫SRMaple《[【MyGO!!!!!】【探偵の助手】(灯素)同人短漫(重投)](https://www.bilibili.com/read/cv27912593)》（阅读 4379）；南红枫SRMaple《[【MyGO!!!!!】【探偵の助手】(灯素)同人短漫](https://www.bilibili.com/read/cv27705627)》（阅读 3951）。
 
-- **更多贴吧帖子（按发布时间排）**：一天只充三次电《[素世其实也有点发现灯的端倪了，只是还在回避内心](https://tieba.baidu.com/p/10029031522)》（讨论帖，2025-09）；转生鱼缸《[找一篇灯素文](https://tieba.baidu.com/p/9682203123)》（讨论帖，2025-05）；《[经常看到有人说“灯素对祥的滤镜已经碎了”](https://tieba.baidu.com/p/9610947287)》（讨论帖，2025-03）；我缺的贝斯手谁给我补《[灯素就是奶茶呀](https://tieba.baidu.com/p/10414311872)》（讨论帖）；䌷部日春《[247已经自卑到要对灯素哈气的程度了吗？](https://tieba.baidu.com/p/10554413334)》（讨论帖）；爱音长骑素《[灯素是一对什么样的cp？](https://tieba.baidu.com/p/10601480820)》（讨论帖）；阿白fugf《[灯素CP向同人图分享](https://tieba.baidu.com/p/10628644632)》（图）；不玩了行吧😢《[Mygo里，素世的小腹黑，唯独没有给灯](https://tieba.baidu.com/p/10800695987)》（讨论帖）；贴吧用户_5ADP4KQ《[你能不能先回答我，灯回忆ccc和灯代表ccc拉素世回来有啥关系](https://tieba.baidu.com/p/11015601942)》（讨论帖）；秋干《[on的mygo剧情里主CP似乎定为灯素，漫画大概会沿用这个设定](https://tieba.baidu.com/p/11059767250)》（解析）；冬日暮《[浅析灯素的“爱情长跑”，告诉你灯素为什么是神。](https://tieba.baidu.com/p/8975421922)》（解析）；莫里亚蒂教授Ω《[笑点解析：基鸟曾经大行其道，灯素从来只有假药](https://tieba.baidu.com/p/9059481797)》（讨论帖）。
+**更多贴吧帖子**（按发布时间排）
+
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [素世其实也有点发现灯的端倪了，只是还在回避内心](https://tieba.baidu.com/p/10029031522)　讨论帖 | 一天只充三次电 | 2025-09 |
+| [找一篇灯素文](https://tieba.baidu.com/p/9682203123)　讨论帖 | 转生鱼缸 | 2025-05 |
+| [经常看到有人说“灯素对祥的滤镜已经碎了”](https://tieba.baidu.com/p/9610947287)　讨论帖 |  | 2025-03 |
+| [灯素就是奶茶呀](https://tieba.baidu.com/p/10414311872)　讨论帖 | 我缺的贝斯手谁给我补 |  |
+| [247已经自卑到要对灯素哈气的程度了吗？](https://tieba.baidu.com/p/10554413334)　讨论帖 | 䌷部日春 |  |
+| [灯素是一对什么样的cp？](https://tieba.baidu.com/p/10601480820)　讨论帖 | 爱音长骑素 |  |
+| [灯素CP向同人图分享](https://tieba.baidu.com/p/10628644632)　图 | 阿白fugf |  |
+| [Mygo里，素世的小腹黑，唯独没有给灯](https://tieba.baidu.com/p/10800695987)　讨论帖 | 不玩了行吧😢 |  |
+| [你能不能先回答我，灯回忆ccc和灯代表ccc拉素世回来有啥关系](https://tieba.baidu.com/p/11015601942)　讨论帖 | 贴吧用户_5ADP4KQ |  |
+| [on的mygo剧情里主CP似乎定为灯素，漫画大概会沿用这个设定](https://tieba.baidu.com/p/11059767250)　解析 | 秋干 |  |
+| [浅析灯素的“爱情长跑”，告诉你灯素为什么是神。](https://tieba.baidu.com/p/8975421922)　解析 | 冬日暮 |  |
+| [笑点解析：基鸟曾经大行其道，灯素从来只有假药](https://tieba.baidu.com/p/9059481797)　讨论帖 | 莫里亚蒂教授Ω |  |
 
 ---
 

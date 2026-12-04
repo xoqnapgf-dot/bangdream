@@ -215,22 +215,71 @@ MyGO!!!!! ZEPP TOUR 2025 的东京限定语音也是这个路数。排练后爱�
 
 @[bilibili](BV1xpsd6wEdW "【syansy手书】だんだん犬になる · 作者：蓝色溶解_")
 
-- **pixiv「そよあの」**：里彩 Risai《【バンドリ】あのそよ》（1500 多收藏，https://www.pixiv.net/artworks/112008307 ）、4711《无题》（https://www.pixiv.net/artworks/113341330 ）、仓鼠_Cang《礼物》《水母》（https://www.pixiv.net/artworks/127825914 ）、まあちゃん《🦊🐶》《熱中症☀️》（https://www.pixiv.net/artworks/133009867 ）、PrinzYukikaze《"原来你也会露出这样的表情"》（https://www.pixiv.net/artworks/121330234 ）。
-- **B 站**：《【syansy手书】だんだん犬になる》（蓝色溶解_，BV1xpsd6wEdW）、《【素爱/syan】直播事故》（长崎爽食爱音，BV1tHh66uEi2）、《【素爱/补档】没有安全感的素世想要给爱音带上项圈 我是soyorin的狗！》（川明绝缘体，BV11WZZYREiX，四万多播放）、《【MyGO/爱素/周次】被同乐队贝斯手买下这件事》（某科学的对苯二酚，BV1DdLC6mErK）、《【爱素/素爱】长崎素世又在做梦！？》（带带倒带，BV1e4t3zrEhb）、《【Mygo/ansy/爱素】长崎素世是隐藏爱音推？！》（海绵宝宝小蓝儿，BV1sB5szeExw）；素世视角的长篇 WebGal《长崎素世坠入爱河》见《爱音x素世.md》。
-- **B 站（续）**：《【素爱】爱音家破产，去素世家借住，只好以身相许》（才羽家桃井，BV1x2tmzeE2L，3.7 万播放）、《下头爱音和肉食性素世》（苍蓝色的潜水艇，BV1zmrjBSEqx，1.1 万播放）、《【千早爱音/补档】素世给爱音刺字》（orimmn，BV1CP4NzuErR，1.3 万播放）、《[ansy]长崎素世一直在忍耐》（邪恶_海豹，WebGal，BV1DqGU6sECT）、《{ansy} 消停点！千早爱音！#1》（雾伦ius，BV1Uu5vzPEY8）、《[补档]元素反应的素是我长崎素世的素》（吃药の栗子，配音，BV1gRsg6CETy，2.3 万播放）；2026 年 11 月还流行过一阵「这下爱音可惨了」的整活，如《这下爱音可惨了》（Friend258，BV1zNWH6QEmU）、《[爱素/欢乐向/无牛]爱音出轨被素世当场捉奸？这下爱音可惨了》（嗖嗖悠悠零，BV1Vxs36HE6j）。
+**pixiv「そよあの」**
+
+- 里彩 Risai《【バンドリ】あのそよ》（1500 多收藏，https://www.pixiv.net/artworks/112008307 ）
+- 4711《无题》（https://www.pixiv.net/artworks/113341330 ）
+- 仓鼠_Cang《礼物》《水母》（https://www.pixiv.net/artworks/127825914 ）
+- まあちゃん《🦊🐶》《熱中症☀️》（https://www.pixiv.net/artworks/133009867 ）
+- PrinzYukikaze《"原来你也会露出这样的表情"》（https://www.pixiv.net/artworks/121330234 ）
+
+**B 站**
+
+- 《【syansy手书】だんだん犬になる》（蓝色溶解_，BV1xpsd6wEdW）
+- 《【素爱/syan】直播事故》（长崎爽食爱音，BV1tHh66uEi2）
+- 《【素爱/补档】没有安全感的素世想要给爱音带上项圈 我是soyorin的狗！》（川明绝缘体，BV11WZZYREiX，四万多播放）
+- 《【MyGO/爱素/周次】被同乐队贝斯手买下这件事》（某科学的对苯二酚，BV1DdLC6mErK）
+- 《【爱素/素爱】长崎素世又在做梦！？》（带带倒带，BV1e4t3zrEhb）
+- 《【Mygo/ansy/爱素】长崎素世是隐藏爱音推？！》（海绵宝宝小蓝儿，BV1sB5szeExw）
+- 素世视角的长篇 WebGal《长崎素世坠入爱河》见《爱音x素世.md》
+
+**B 站（续）**
+
+- 《【素爱】爱音家破产，去素世家借住，只好以身相许》（才羽家桃井，BV1x2tmzeE2L，3.7 万播放）
+- 《下头爱音和肉食性素世》（苍蓝色的潜水艇，BV1zmrjBSEqx，1.1 万播放）
+- 《【千早爱音/补档】素世给爱音刺字》（orimmn，BV1CP4NzuErR，1.3 万播放）
+- 《[ansy]长崎素世一直在忍耐》（邪恶_海豹，WebGal，BV1DqGU6sECT）
+- 《{ansy} 消停点！千早爱音！#1》（雾伦ius，BV1Uu5vzPEY8）
+- 《[补档]元素反应的素是我长崎素世的素》（吃药の栗子，配音，BV1gRsg6CETy，2.3 万播放）
+- 2026 年 11 月还流行过一阵「这下爱音可惨了」的整活，如《这下爱音可惨了》（Friend258，BV1zNWH6QEmU）
+- 《[爱素/欢乐向/无牛]爱音出轨被素世当场捉奸？这下爱音可惨了》（嗖嗖悠悠零，BV1Vxs36HE6j）
 - **官方剧情熟肉**：《【MyGO!!!!!/官方卡面剧情/下半】长崎素世想要和千早爱音拍照》（QingMu_，BV14A6LYtEWL）。
 - **B 站 up 主栞之形**：简介写着「做一輩子的愛素二創」，系列有《小情侣》（双素世主线）、《假如被我利用过的粉毛吉他手变成了我老公！》《假如素世想给爱音办生日惊喜，反而被爱音的魅力给迷倒了！》《想弄哭爱音的soyorin》《假如素世都会偷偷在爱音身上留下痕迹》。
 - **B 站 up 主某科学的对苯二酚**：除了《被同乐队贝斯手买下这件事》，还有《饶……》系列和《吵吵嚷嚷的MyGO》系列（第 1 集《不可以和学姐走得太近》）。
-- **素爱和爱素并用的**：揽青啊揽青《[女仆小狗](https://www.bilibili.com/video/BV1zbTh6uEpx)》（标签同时有「素爱」「爱素」）、捅了带鱼窝的K2《[如果的事](https://www.bilibili.com/video/BV1Hjf3B7E6J)》和樱铃Miyuki《[勾指起誓](https://www.bilibili.com/video/BV1djfjBQE9n)》（5.5 万播放，都是 2026 年「素爱素新春会」的单品）、等北春《[英伦风小情侣贴贴](https://www.bilibili.com/video/BV1ZYWo6JEEP)》。
+
+**素爱和爱素并用的**
+
+- 揽青啊揽青《[女仆小狗](https://www.bilibili.com/video/BV1zbTh6uEpx)》（标签同时有「素爱」「爱素」）
+- 捅了带鱼窝的K2《[如果的事](https://www.bilibili.com/video/BV1Hjf3B7E6J)》和樱铃Miyuki《[勾指起誓](https://www.bilibili.com/video/BV1djfjBQE9n)》（5.5 万播放，都是 2026 年「素爱素新春会」的单品）
+- 等北春《[英伦风小情侣贴贴](https://www.bilibili.com/video/BV1ZYWo6JEEP)》
 - **手书**：《I Love You So》（素世视角，十一万播放，原链接已失效）。
 - **素爱标题的旧文**：贴吧《【素爱】烂人之恋》（萌战吧，2023-08）、NGA《素爱盒祥事件》（2024-10，爱音把祥子「盒」了的 if 线）。
-- **文**：《【爱素】爱音一绷住就会想要?！》（赶稿星人赶稿爱，B 站专栏，2026-05，素世发现爱音「绷住」时的反应后故意逗她，最后一句「因为我也一样啊，小爱音」）、云间有枝《长崎素世小姐不需要恋爱》（2026-01，约十二万字的素世视角长篇，「粉毛狐狸和蓝色毒蛇的爱情博弈」）、NGA《长崎大小姐想让我告白》《素世与爱音杀人事件》、英文圈的《she is my favorite drug》（素世视角）。
+
+**文**
+
+- 《【爱素】爱音一绷住就会想要?！》（赶稿星人赶稿爱，B 站专栏，2026-05，素世发现爱音「绷住」时的反应后故意逗她，最后一句「因为我也一样啊，小爱音」）
+- 云间有枝《长崎素世小姐不需要恋爱》（2026-01，约十二万字的素世视角长篇，「粉毛狐狸和蓝色毒蛇的爱情博弈」）
+- NGA《长崎大小姐想让我告白》《素世与爱音杀人事件》
+- 英文圈的《she is my favorite drug》（素世视角）
 
 更多见《爱音x素世.md》。
 
 - **更多 B 站视频（按播放排）**：Serism_official《[【💞MyGO/爱素/素爱】🙏我…我再也不敢装不良了……！](https://www.bilibili.com/video/BV1avgs6QEey)》（1.4 万播放，2026-08）。
 
-- **更多专栏（按阅读排）**：幸运咪啪之谣《[长崎素世教你爆改千早爱音(webgal live2d换头教程)](https://www.bilibili.com/read/cv38728340)》（阅读 10479）；弹簧史蒂夫《[《长崎素世的月之暗面》与《千早爱音的土拨鼠之日》个人解析](https://www.bilibili.com/read/cv42805102)》（阅读 2104）；被乖離光照耀的楊花《[［Mygo/素爱］占有物](https://www.bilibili.com/read/cv26730745)》（阅读 1983）；符文司制《[【MyGo/整活向】武神之刃素世VS时王爱音](https://www.bilibili.com/read/cv31754695)》（阅读 1064）；未世之花LC《[【MyGO/素爱】爱音，这次轮到你依靠我了#5（完）](https://www.bilibili.com/read/cv37922584)》（阅读 686）；binary-reality《[千早爱音的土拨鼠之日与长崎素世月之暗面（无dlc）的小解读](https://www.bilibili.com/read/cv42648033)》（阅读 414）；酩酊的爱《[素世X爱音](https://www.bilibili.com/read/cv40391817)》（阅读 235）；宁哥2022《[素爱手机](https://www.bilibili.com/read/cv24072550)》（阅读 123）；启哈啊爱音《[【素爱】无法诉说的心意](https://www.bilibili.com/read/cv41405939)》（阅读 107）；全自动石取《[【素世生贺|syan|素爱】爱因溯时](https://www.bilibili.com/read/cv49722513)》（阅读 63）。
+**更多专栏**（按阅读排）
+
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [长崎素世教你爆改千早爱音(webgal live2d换头教程)](https://www.bilibili.com/read/cv38728340) | 幸运咪啪之谣 | 10479 |
+| [《长崎素世的月之暗面》与《千早爱音的土拨鼠之日》个人解析](https://www.bilibili.com/read/cv42805102) | 弹簧史蒂夫 | 2104 |
+| [［Mygo/素爱］占有物](https://www.bilibili.com/read/cv26730745) | 被乖離光照耀的楊花 | 1983 |
+| [【MyGo/整活向】武神之刃素世VS时王爱音](https://www.bilibili.com/read/cv31754695) | 符文司制 | 1064 |
+| [【MyGO/素爱】爱音，这次轮到你依靠我了#5（完）](https://www.bilibili.com/read/cv37922584) | 未世之花LC | 686 |
+| [千早爱音的土拨鼠之日与长崎素世月之暗面（无dlc）的小解读](https://www.bilibili.com/read/cv42648033) | binary-reality | 414 |
+| [素世X爱音](https://www.bilibili.com/read/cv40391817) | 酩酊的爱 | 235 |
+| [素爱手机](https://www.bilibili.com/read/cv24072550) | 宁哥2022 | 123 |
+| [【素爱】无法诉说的心意](https://www.bilibili.com/read/cv41405939) | 启哈啊爱音 | 107 |
+| [【素世生贺｜syan｜素爱】爱因溯时](https://www.bilibili.com/read/cv49722513) | 全自动石取 | 63 |
 
 - **更多 NGA 帖子（按发布时间排）**：《[【同人】 【MYGO】 【ansy】 素爱盒祥事件 【堂堂完结】](https://bbs.nga.cn/read.php?tid=42260869)》（同人文，2024-10）；《[不是 mygo 乐队成就了素爱，而是素爱成就了 mygo](https://bbs.nga.cn/read.php?tid=37420121)》（解析，2023-08）。
 

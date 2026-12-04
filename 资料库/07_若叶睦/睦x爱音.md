@@ -52,8 +52,17 @@ Ave Mujica 第 6 话，爱音第一次见到「小睦」，说「天啊，真的
 
 ## 三、作品推荐
 
-- **pixiv**：かえる《あのむつ（モーティス）》（https://www.pixiv.net/artworks/129891357 ）、miyu《むつあの》（https://www.pixiv.net/artworks/128556072 ）、蛞蝓仔仔《2025.1.23-2》。
-- **B 站**：《【MyGO/爱睦】"我和爱音，是不是恋人？"》（【Z某】，BV1B2J9zJEmw）、《[二创/爱睦]若叶睦想要抱抱》（MEKOUQI，BV1iasgzBEzU）、《[剧场版]假如睦第二人格是爱音》（瓦达希化石，BV1vUGbzxEQH，76 万播放）。
+**pixiv**
+
+- かえる《あのむつ（モーティス）》（https://www.pixiv.net/artworks/129891357 ）
+- miyu《むつあの》（https://www.pixiv.net/artworks/128556072 ）
+- 蛞蝓仔仔《2025.1.23-2》
+
+**B 站**
+
+- 《【MyGO/爱睦】"我和爱音，是不是恋人？"》（【Z某】，BV1B2J9zJEmw）
+- 《[二创/爱睦]若叶睦想要抱抱》（MEKOUQI，BV1iasgzBEzU）
+- 《[剧场版]假如睦第二人格是爱音》（瓦达希化石，BV1vUGbzxEQH，76 万播放）
 
 更多见《爱音x睦.md》。
 

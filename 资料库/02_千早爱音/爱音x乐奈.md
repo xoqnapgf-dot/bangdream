@@ -149,8 +149,22 @@ Ave Mujica 第 7 话，CRYCHIC 的几个人要在 RiNG 的舞台上合奏。MyGO
 
 ## 五、作品推荐
 
-- **pixiv**：ぽにた《愛音と楽奈》（https://www.pixiv.net/artworks/141466794 ）、happen-few《爱猫tv🐱》、かるかろどん《MYGOまとめ》、希空《無題》、せんりゅう《猫吸い》《こんにちにゃむにゃむ》、KIRANA《图书馆的一刻》、阿七《猫と天使》系列。
-- **B 站**：《【mygo/爱猫】逃往敦敦的爱音与花咲川的不可思议女孩》（明月圣王，BV11AAGegEKm，六万播放）、《[二创/爱猫]要乐奈想要抱抱》（MEKOUQI，BV1aBbWz1EfM）；退队流的代表作有《【mygo二创/爱猫】爱音退团，乐奈黑化！》系列（魔法帕小朵，BV1uuRWY4EZw）、《[mygo/爱猫]《爱音的成人之路》》（LEANTANst_棱塔，BV134CbB6EjZ）。
+**pixiv**
+
+- ぽにた《愛音と楽奈》（https://www.pixiv.net/artworks/141466794 ）
+- happen-few《爱猫tv🐱》
+- かるかろどん《MYGOまとめ》
+- 希空《無題》
+- せんりゅう《猫吸い》《こんにちにゃむにゃむ》
+- KIRANA《图书馆的一刻》
+- 阿七《猫と天使》系列
+
+**B 站**
+
+- 《【mygo/爱猫】逃往敦敦的爱音与花咲川的不可思议女孩》（明月圣王，BV11AAGegEKm，六万播放）
+- 《[二创/爱猫]要乐奈想要抱抱》（MEKOUQI，BV1aBbWz1EfM）
+- 退队流的代表作有《【mygo二创/爱猫】爱音退团，乐奈黑化！》系列（魔法帕小朵，BV1uuRWY4EZw）
+- 《[mygo/爱猫]《爱音的成人之路》》（LEANTANst_棱塔，BV134CbB6EjZ）
 - **官方剧情熟肉**：《【our notes/爱猫】爱音和乐奈的羁绊剧情》（一）（二）（星穹下的蚂蚁，BV1wdaP6PEoX、BV1s5hR6gEnm）
 - **文**：《【爱x猫】千早爱音说她想养猫》（千早爱音吧 / bangdream 吧，2026-10，爱猫无差，约八千字）
 
@@ -166,29 +180,80 @@ Ave Mujica 第 7 话，CRYCHIC 的几个人要在 RiNG 的舞台上合奏。MyGO
 
   - 水濑77 的两条短视频：[《唐爱音不听猫猫劝阻，执意拯救姐姐丸山彩》](https://www.bilibili.com/video/BV1QzQcYdEEG)（43 万播放）、[《爱猫最深情告白！》](https://www.bilibili.com/video/BV1bBT4zoE1t)（3.6 万），简介都是空的，只能按标题和标签归类。
 - **退队流和 if 线**：
-  - [《[mygo 爱猫]爱音的成人之路》](https://www.bilibili.com/video/BV1JQAgefELU)：LEANTANst_棱塔，Ave Mujica 第 7 话 if 线，WebGAL。#1 近 6.9 万播放，后面的[#2](https://www.bilibili.com/video/BV1SvAve2ErZ)、[#3](https://www.bilibili.com/video/BV1d9AQeBEbF)、[#4](https://www.bilibili.com/video/BV1579tYCEon)、[#7](https://www.bilibili.com/video/BV1DafMYFEiT)、[#9](https://www.bilibili.com/video/BV15KLFzVEGx)都有。
+  - [《［mygo 爱猫］爱音的成人之路》](https://www.bilibili.com/video/BV1JQAgefELU)：LEANTANst_棱塔，Ave Mujica 第 7 话 if 线，WebGAL。#1 近 6.9 万播放，后面的[#2](https://www.bilibili.com/video/BV1SvAve2ErZ)、[#3](https://www.bilibili.com/video/BV1d9AQeBEbF)、[#4](https://www.bilibili.com/video/BV1579tYCEon)、[#7](https://www.bilibili.com/video/BV1DafMYFEiT)、[#9](https://www.bilibili.com/video/BV15KLFzVEGx)都有。
   - [《爱音退团，乐奈黑化！》#3](https://www.bilibili.com/video/BV1y5Q2Y6Eay)：魔法帕小朵的系列，[#7](https://www.bilibili.com/video/BV1aHRRYUEw8)、[#9](https://www.bilibili.com/video/BV1XA5vzMEQV)都在两万播放以上，#9 带「病娇」标签；另有[后日谈](https://www.bilibili.com/video/BV1vQPCz3Ey9)。
   - [《成人歌后C团开趴，爱音果断带猫退队开新团》](https://www.bilibili.com/video/BV1aYA5etEoP)：青雲不由美，13 万播放。简介自称「本人不黑不车角色」，系列里会有黑爱音客串。
   - [《退队，然后捡到流浪猫》](https://www.bilibili.com/video/BV1etcFemE3A)（#1，UP 账号已注销）、[《你们组Crychic，我组Anon Tokyo。对大家都好》](https://www.bilibili.com/video/BV1TUEvzGEFG)（天颓如我，3.6 万播放，用了 AI 配音和 AI 作曲）、[《以爱之名#2》](https://www.bilibili.com/video/BV1qn9RYxEt9)（明明想静静的归去）。
-- **长篇和改编**：[《离开MYGO，爱音和乐奈的一辈子》](https://www.bilibili.com/video/BV1JY9gYzEZc)（千早炫音258，3 万播放，改编自老福特同名同人文，原作者 @咸鱼游水戏）、[《雾都的迷途少女和流浪猫》](https://www.bilibili.com/video/BV1QyAueyEZs)（Gentle无眠，简介说是看完 Ave Mujica 第 7 话临时起意，想给爱猫一个属于她们自己的归宿）、[《假如爱音想要猫猫乐奈了？！》](https://www.bilibili.com/video/BV1zu3LzQE11)（饥之恶-EvilofHunger）、[《经典灵魂互换，但是爱猫》](https://www.bilibili.com/video/BV1xd5y6CEDz)和[《乐队中有两只猫》](https://www.bilibili.com/video/BV1MJktBaETs)（要家乐奈酱，转载自老福特同名文）、[《爱音要夺走乐奈身为女孩子最重要的东西？》](https://www.bilibili.com/video/BV116YM6XEUc)（绿草如茵的丰茵）。
-- **此心亦有远方**：这位 UP 自己是原作者，把 LOFTER 上的爱猫小说做成视频，有[《少女与猫：假如爱音和乐奈在袋森就已经相遇》](https://www.bilibili.com/video/BV1JhLz6JEy2)、[《小乐奈和我可以是恋人关系吗》](https://www.bilibili.com/video/BV1vTXUB4ELR)、[《假如爱音是因为乐奈才当的学生会长》](https://www.bilibili.com/video/BV1vBVf6bEUe)、[《失落的太阳会被猫猫拯救吗》](https://www.bilibili.com/video/BV1GaXPBaEQf)、[《喜欢你是件安静的事》](https://www.bilibili.com/video/BV1LJKU6jEkQ)等，每条播放在两三千到五千之间。
-- **官方内容的中字和剪辑**：[《286 活动〈流浪猫 序章〉剧情》](https://www.bilibili.com/video/BV1BQAheJEY9)（我又觉得我行了，10 万播放，2.7 的出处）、[乐奈卡面剧情《归途、雪花飞舞》](https://www.bilibili.com/video/BV12yzpYUEQL)（Morfonica的Ru1本人）、[《Our Notes MYGO 全员羁绊剧情合集》](https://www.bilibili.com/video/BV1N8Hj6VE5w)（per碎铅秋）、[《Our Notes 沉浸主页爱猫语音》](https://www.bilibili.com/video/BV14Ga66uExz)、[《猫猫 爱音 游戏对话9》](https://www.bilibili.com/video/BV1Lu411M71e)、[《乐奈巧得口粮 爱音三喂猫猫》](https://www.bilibili.com/video/BV1nj411q7F6)（第 11 话的 AMV）、声优那边的[《立石凛观察日记#7 嘉宾：青木阳菜》](https://www.bilibili.com/video/BV1GQVyzYE7C)（5 万播放，中字）和[《MyGO 爱音乐奈的北京限定对话》](https://www.bilibili.com/video/BV1KC4y1K715)（线下活动补档）。
-- **更多挂爱猫标签的**：[《［mygo/爱猫］假如要乐奈不再需要归宿》](https://www.bilibili.com/video/BV1PnGR6hE6d)（奥夫阔尔斯代发，2.3 万播放，原文作者周阳羽-牢山道士）、[《爱猫是真的，爱音猫猫靠着爽弹，素世在旁边看不下去了》](https://www.bilibili.com/video/BV1ymZVYhEVK)（咖啡厅研酱，4.2 万播放）、[《我从伦敦来~😃 带着要楽奈~😍》](https://www.bilibili.com/video/BV192J4zeEMN)（AnonDream，3 万播放）、[《C团开派对，爱猫退队第三集》](https://www.bilibili.com/video/BV168Ane9ELt)（青雲不由美，5.8 万播放）、[《【MyGo/安科】从梦中告白被拒开始的百合，但是爱猫——清纯小野猫&海王小粉毛》](https://www.bilibili.com/video/BV1jvWzedECS)（眠叶绀Channel，1.5 万播放）、二十九号鸭的《【爱音乐奈】和猫住》系列（[光荣的带英速通者将莅临花咲川](https://www.bilibili.com/video/BV19yLr67EYE)）、[《爱猫对弹！！——「聿日笺秋」》](https://www.bilibili.com/video/BV1cgZVYoEv2)（御坂ことみ）、[《千早爱音&要乐奈✖️奔驰C260L🩷爱猫痛车来啦》](https://www.bilibili.com/video/BV1edEe6BEKg)（头文字喵痛车，1.1 万播放）。《离开MYGO，爱音和乐奈的一辈子》视频版从 #1 一直做到「完」，之后又出了一条 be 线（[be 线完结](https://www.bilibili.com/video/BV1mDs9z5EwV)）。
-- **画**：[《＞＜爱猫》](https://www.bilibili.com/video/BV18iA5exEvA)（干脆就叫盐水鸭吧）、[《[绘画过程]爱猫》](https://www.bilibili.com/video/BV1Lid6BjEmq)（Pulvinus）。
+
+**长篇和改编**
+
+- [《离开MYGO，爱音和乐奈的一辈子》](https://www.bilibili.com/video/BV1JY9gYzEZc)（千早炫音258，3 万播放，改编自老福特同名同人文，原作者 @咸鱼游水戏）
+- [《雾都的迷途少女和流浪猫》](https://www.bilibili.com/video/BV1QyAueyEZs)（Gentle无眠，简介说是看完 Ave Mujica 第 7 话临时起意，想给爱猫一个属于她们自己的归宿）
+- [《假如爱音想要猫猫乐奈了？！》](https://www.bilibili.com/video/BV1zu3LzQE11)（饥之恶-EvilofHunger）
+- [《经典灵魂互换，但是爱猫》](https://www.bilibili.com/video/BV1xd5y6CEDz)和[《乐队中有两只猫》](https://www.bilibili.com/video/BV1MJktBaETs)（要家乐奈酱，转载自老福特同名文）
+- [《爱音要夺走乐奈身为女孩子最重要的东西？》](https://www.bilibili.com/video/BV116YM6XEUc)（绿草如茵的丰茵）
+
+**此心亦有远方**
+
+- 这位 UP 自己是原作者，把 LOFTER 上的爱猫小说做成视频，有[《少女与猫：假如爱音和乐奈在袋森就已经相遇》](https://www.bilibili.com/video/BV1JhLz6JEy2)
+- [《小乐奈和我可以是恋人关系吗》](https://www.bilibili.com/video/BV1vTXUB4ELR)
+- [《假如爱音是因为乐奈才当的学生会长》](https://www.bilibili.com/video/BV1vBVf6bEUe)
+- [《失落的太阳会被猫猫拯救吗》](https://www.bilibili.com/video/BV1GaXPBaEQf)
+- [《喜欢你是件安静的事》](https://www.bilibili.com/video/BV1LJKU6jEkQ)等，每条播放在两三千到五千之间
+
+**官方内容的中字和剪辑**
+
+- [《286 活动〈流浪猫 序章〉剧情》](https://www.bilibili.com/video/BV1BQAheJEY9)（我又觉得我行了，10 万播放，2.7 的出处）
+- [乐奈卡面剧情《归途、雪花飞舞》](https://www.bilibili.com/video/BV12yzpYUEQL)（Morfonica的Ru1本人）
+- [《Our Notes MYGO 全员羁绊剧情合集》](https://www.bilibili.com/video/BV1N8Hj6VE5w)（per碎铅秋）
+- [《Our Notes 沉浸主页爱猫语音》](https://www.bilibili.com/video/BV14Ga66uExz)
+- [《猫猫 爱音 游戏对话9》](https://www.bilibili.com/video/BV1Lu411M71e)
+- [《乐奈巧得口粮 爱音三喂猫猫》](https://www.bilibili.com/video/BV1nj411q7F6)（第 11 话的 AMV）
+- 声优那边的[《立石凛观察日记#7 嘉宾：青木阳菜》](https://www.bilibili.com/video/BV1GQVyzYE7C)（5 万播放，中字）和[《MyGO 爱音乐奈的北京限定对话》](https://www.bilibili.com/video/BV1KC4y1K715)（线下活动补档）
+
+**更多挂爱猫标签的**
+
+- [《［mygo/爱猫］假如要乐奈不再需要归宿》](https://www.bilibili.com/video/BV1PnGR6hE6d)（奥夫阔尔斯代发，2.3 万播放，原文作者周阳羽-牢山道士）
+- [《爱猫是真的，爱音猫猫靠着爽弹，素世在旁边看不下去了》](https://www.bilibili.com/video/BV1ymZVYhEVK)（咖啡厅研酱，4.2 万播放）
+- [《我从伦敦来~😃 带着要楽奈~😍》](https://www.bilibili.com/video/BV192J4zeEMN)（AnonDream，3 万播放）
+- [《C团开派对，爱猫退队第三集》](https://www.bilibili.com/video/BV168Ane9ELt)（青雲不由美，5.8 万播放）
+- [《【MyGo/安科】从梦中告白被拒开始的百合，但是爱猫——清纯小野猫&海王小粉毛》](https://www.bilibili.com/video/BV1jvWzedECS)（眠叶绀Channel，1.5 万播放）
+- 二十九号鸭的《【爱音乐奈】和猫住》系列（[光荣的带英速通者将莅临花咲川](https://www.bilibili.com/video/BV19yLr67EYE)）
+- [《爱猫对弹！！——「聿日笺秋」》](https://www.bilibili.com/video/BV1cgZVYoEv2)（御坂ことみ）
+- [《千早爱音&要乐奈✖️奔驰C260L🩷爱猫痛车来啦》](https://www.bilibili.com/video/BV1edEe6BEKg)（头文字喵痛车，1.1 万播放）。《离开MYGO，爱音和乐奈的一辈子》视频版从 #1 一直做到「完」，之后又出了一条 be 线（[be 线完结](https://www.bilibili.com/video/BV1mDs9z5EwV)）
+- **画**：[《＞＜爱猫》](https://www.bilibili.com/video/BV18iA5exEvA)（干脆就叫盐水鸭吧）、[《［绘画过程］爱猫》](https://www.bilibili.com/video/BV1Lid6BjEmq)（Pulvinus）。
 - **NGA 安科**：《千早爱音与要乐奈的品酒大会(爱猫)》（https://ngabbs.com/read.php?tid=44206853 ，2025-05 起，5 页）。设定是 MyGO 五人上了大学，爱音和乐奈读同一所学校的设计专业、合租，每天中午晚上为了找设计灵感一起喝酒吃东西；楼主在开篇说是看了《立石凛观察日记#7》有感而写。已有[视频版（上）](https://www.bilibili.com/video/BV15vaHzDEQq)。
 
-- **更多 B 站视频（按播放排）**：Space的乐奈《[【补档】【MyGO!!!!!】【爱all/all爱】完蛋，我被二周目重女包围了#-3：爱猫篇](https://www.bilibili.com/video/BV1ajGkzREU8)》（2.2 万播放，2025-04）；千早上飞《[（爱猫）不兴奋吗？](https://www.bilibili.com/video/BV19WgozbEUB)》（7074 播放，2025-06）；東佰anon《[【mygo/爱猫】一个人，静一静](https://www.bilibili.com/video/BV13LALefExE)》（5985 播放，2025-02）；魔法帕小朵《[【mygo/爱猫】爱音退团，乐奈黑化！#27   血雨腥风！！！](https://www.bilibili.com/video/BV1ZFxRzwEQi)》（5786 播放，2025-10）；此心亦有远方《[【爱猫】猫咪的午后时光](https://www.bilibili.com/video/BV1uzdpBnEAH)》（3955 播放，2026-04）；要乐奈吐槽吧_Offical《[爱猫](https://www.bilibili.com/video/BV1nz3n64EZJ)》（3616 播放，2026-07）；此心亦有远方《[【爱猫】少女与猫：假如爱音是被乐奈从深渊里拉出来的（下）](https://www.bilibili.com/video/BV1pU7a6rEHj)》（2838 播放，2026-06）；晴仙雪球《[【爱猫/日常向】爱音猫猫一日约会大作战！](https://www.bilibili.com/video/BV1DqH764EDP)》（2816 播放，2026-10）；和秳咲栌叶《[【ai/爱猫】睡觉](https://www.bilibili.com/video/BV1wfAmzFEME)》（2780 播放，2026-02）；YRFLY《[【MYGO二创/爱猫】清汤寡水的养猫日常（六上）](https://www.bilibili.com/video/BV1xr54zgEJf)》（2202 播放，2025-04）；要家乐奈酱《[【MyGO/爱猫】经典灵魂互换，但是爱猫 #2 落空的希冀](https://www.bilibili.com/video/BV1Na5r6YEEc)》（1708 播放，2026-05）；刀客塔Who《[【MYGO二创/爱猫】假如乐奈是时间领主 第一集（"普通"的一天）](https://www.bilibili.com/video/BV19rACeyERe)》（1576 播放，2025-02）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 9 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【补档】【MyGO!!!!!】【爱all/all爱】完蛋，我被二周目重女包围了#-3：爱猫篇](https://www.bilibili.com/video/BV1ajGkzREU8) | Space的乐奈 | 2.2 万 | 2025-04 |
+| [（爱猫）不兴奋吗？](https://www.bilibili.com/video/BV19WgozbEUB) | 千早上飞 | 7074 | 2025-06 |
+| [【mygo/爱猫】一个人，静一静](https://www.bilibili.com/video/BV13LALefExE) | 東佰anon | 5985 | 2025-02 |
+| [【mygo/爱猫】爱音退团，乐奈黑化！#27   血雨腥风！！！](https://www.bilibili.com/video/BV1ZFxRzwEQi) | 魔法帕小朵 | 5786 | 2025-10 |
+| [【爱猫】猫咪的午后时光](https://www.bilibili.com/video/BV1uzdpBnEAH) | 此心亦有远方 | 3955 | 2026-04 |
+| [爱猫](https://www.bilibili.com/video/BV1nz3n64EZJ) | 要乐奈吐槽吧_Offical | 3616 | 2026-07 |
+| [【爱猫】少女与猫：假如爱音是被乐奈从深渊里拉出来的（下）](https://www.bilibili.com/video/BV1pU7a6rEHj) | 此心亦有远方 | 2838 | 2026-06 |
+| [【爱猫/日常向】爱音猫猫一日约会大作战！](https://www.bilibili.com/video/BV1DqH764EDP) | 晴仙雪球 | 2816 | 2026-10 |
+| [【ai/爱猫】睡觉](https://www.bilibili.com/video/BV1wfAmzFEME) | 和秳咲栌叶 | 2780 | 2026-02 |
+| [【MYGO二创/爱猫】清汤寡水的养猫日常（六上）](https://www.bilibili.com/video/BV1xr54zgEJf) | YRFLY | 2202 | 2025-04 |
+| [【MyGO/爱猫】经典灵魂互换，但是爱猫 #2 落空的希冀](https://www.bilibili.com/video/BV1Na5r6YEEc) | 要家乐奈酱 | 1708 | 2026-05 |
+| [【MYGO二创/爱猫】假如乐奈是时间领主 第一集（"普通"的一天）](https://www.bilibili.com/video/BV19rACeyERe) | 刀客塔Who | 1576 | 2025-02 |
 
-- 要家乐奈酱《[【MyGO/爱猫】经典灵魂互换，但是爱猫 #4(完）要乐奈想要被抱抱](https://www.bilibili.com/video/BV187VH67Efx)》（1448 播放，2026-05）
-- 要家乐奈酱《[【MyGO/爱猫】一天和一辈子](https://www.bilibili.com/video/BV1H27X6YEgW)》（1446 播放，2026-06）
-- SAO老汉《[【MYGO 母鸡卡二创/爱猫】战雷 #1](https://www.bilibili.com/video/BV12tKY69E8y)》（1294 播放，2026-07）
-- 要家乐奈酱《[【MyGO/爱猫】乐队中有两只猫（下）](https://www.bilibili.com/video/BV1ptD1BbE2a)》（1094 播放，2026-04）
-- 虚妄の月轮《[Mygo二创短篇《为了没有泪水的明天》（爱猫向）](https://www.bilibili.com/video/BV13dFNznE1Y)》（1029 播放，2026-02）
-- bili_56634834210《[【Mygo】甜到极致，爱猫TV](https://www.bilibili.com/video/BV19PPbeqEMT)》（984 播放，2025-02）
-- YRFLY《[【MYGO二创/爱猫】破碎人生（六下）](https://www.bilibili.com/video/BV1g95DzJEXv)》（756 播放，2025-04）
-- 要家乐奈酱《[【爱猫】不被他人需要的她 5](https://www.bilibili.com/video/BV13wSvBkEdQ)》（457 播放，2025-11）
+@[details](另有 9 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【MyGO/爱猫】经典灵魂互换，但是爱猫 #4(完）要乐奈想要被抱抱](https://www.bilibili.com/video/BV187VH67Efx) | 要家乐奈酱 | 1448 | 2026-05 |
+| [【MyGO/爱猫】一天和一辈子](https://www.bilibili.com/video/BV1H27X6YEgW) | 要家乐奈酱 | 1446 | 2026-06 |
+| [【MYGO 母鸡卡二创/爱猫】战雷 #1](https://www.bilibili.com/video/BV12tKY69E8y) | SAO老汉 | 1294 | 2026-07 |
+| [【MyGO/爱猫】乐队中有两只猫（下）](https://www.bilibili.com/video/BV1ptD1BbE2a) | 要家乐奈酱 | 1094 | 2026-04 |
+| [Mygo二创短篇《为了没有泪水的明天》（爱猫向）](https://www.bilibili.com/video/BV13dFNznE1Y) | 虚妄の月轮 | 1029 | 2026-02 |
+| [【Mygo】甜到极致，爱猫TV](https://www.bilibili.com/video/BV19PPbeqEMT) | bili_56634834210 | 984 | 2025-02 |
+| [【MYGO二创/爱猫】破碎人生（六下）](https://www.bilibili.com/video/BV1g95DzJEXv) | YRFLY | 756 | 2025-04 |
+| [【爱猫】不被他人需要的她 5](https://www.bilibili.com/video/BV13wSvBkEdQ) | 要家乐奈酱 | 457 | 2025-11 |
+
 - 千早炫音258《[【MYGO/爱猫同人】离开MYGO，爱音和乐奈的一辈子](https://www.bilibili.com/video/BV1CxXfYyEGi)》系列，共 31 集（累计 17.8 万播放，2025-03 至 2025-10；链接是播放最高的一集，各集见下方折叠）
 
 @[/details]

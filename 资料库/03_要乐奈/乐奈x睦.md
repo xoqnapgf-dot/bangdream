@@ -166,14 +166,62 @@ B 站专栏《乐奈的“有趣”与喵梦的“恶心”——两只旁观的
 
 @[bilibili](BV1BMF9eTEJY "【猫睦】世界上的另一个我 · 作者：若叶淋淋")
 
-- **卡面剧情熟肉**：《【BanG Dream!日服中字】要乐奈合同live限定卡面剧情《吉他的意义》》（我又觉得我行了，BV1zfLdz5EJj，12.6 万播放）、《【MyGO/猫睦】GOJI合同限定卡面「此刻的前方」小故事(拥有吉他的意义)》（轰擂金刚希，BV1CGWez1ESt）、《【邦邦简中】要乐奈×若叶睦卡面故事“拥有吉他的意义”》（一块糖饼_，BV1D64uzcEnR）
-- **剪辑**：《Mortis：叫什么名字 乐奈：猫》（-抹茶芭菲，BV1jYNyeoE4w，14.9 万播放）、《真正的豪猫出现了，通灵猫猫看穿睦头人在沉睡》（梦分Quagmire，BV1EiNWeNEnm，10 万播放）、《Ave Mujica 小莫追乐奈追了一天，真是体力惊人！》（月夜-涙，BV1M9NWeXEjb，3.4 万播放）、《猫莫/睦 所有互动镜头cut》（暗黑型soyo，BV15jpJzXEKf）、《乐奈的超绝第六感 一眼看出睦头有双重人格》（干饭乌米铃，BV1JeNWeiE49）
-- **整活**：《猫睦互踢一分钟》（异世界人小安，BV1tkZLYkEwW，31 万播放）、《【猫睦】猫猫神医》（养菇工厂，BV1dsNSeqEfx，5.5 万播放）、《【猫墨】Mortis也要《学猫叫》》（若叶淋淋，BV15GPWeoEve）
-- **手书和画**：《小睦：捕获乐奈酱如睡觉一般简单》（干饭乌米铃，BV1qBpRzsEiT，6 万播放，画师 Lyy与眼罩）、《『猫莫』超甜画风》（独啜susseA，BV1XKGizMEB3）、《【乐奈×睦】抵不过天公不作美》（乐天奈，BV1TSCUBxEE8，1.7 万播放）、《【猫睦/猫莫】“第一次见我的你”》（异瞳小猫控，BV1ffHL6eEFc）
-- **WebGal 和动画**：《如果睦的台词是，抹茶巴菲…… #1》（Younger22，BV1hbwBesEcd，6.3 万播放）、《【Mygo/猫睦】废弃车站的墙两边》（许我再相依，BV1aL4RevEXH，2024 年 9 月）、《【mygo/mujica/猫睦】芭菲》（四石Fst，BV13RnZzWEo7）、《【猫莫二创】如果莫提斯是号称万能的帝王~！》系列（闪闪的吉鲁，序曲 BV1C7gKzhEe2）、《〖猫莫〗名字是莫提斯 移动公寓#10》（帝王萨卡斯，BV18qT7ziEwb）、《[MyGO二创]黄瓜与猫的相遇》（CommonMediocrity，BV1PSuD65EqY）
-- **填词**：Iseri-Nina 的《【猫睦/填词/播放器】追猫者》（BV11QoeYsEEs）、《【猫睦/填词】“吉他后 囚鸟野猫不也都一样”——《雅俗共赏》》（BV1ya8L6hEg9）；若叶淋淋《【猫睦】世界上的另一个我》（BV1BMF9eTEJY，2 万播放）
-- **B 站专栏同人**：潜行者M《【MyGO/同人/猫睦】抹茶，吉他，与满月下的路》（2024-05-25，私设乐奈的外婆当过睦的吉他老师，两人是童年玩伴）；睦叶若曦《迷途之猫与无言之人》（2026-06）；艾丽娜格蕾《若叶睦的独语 # 15 End 2 猫与人偶》（2024-08）。
-- **pixiv「らなむつ」**：poki《若葉睦 & 要楽奈》（2025-04，https://www.pixiv.net/artworks/129518857 ）、明月の沧海《猫睦》（2025-05，https://www.pixiv.net/artworks/130700921 ）、まっちゃぱふぇ《あったかもしれない未来》（2025-05，https://www.pixiv.net/artworks/130595315 ）、Flubber《라나 따라가는 모르티스》（跟着乐奈走的墨缇丝，2025-03，https://www.pixiv.net/artworks/127793485 ）、南闺北将《猫の视野》（2025-02，https://www.pixiv.net/artworks/127529313 ）、相声皇后老骚猫《要楽奈 & 若葉睦》（2026-05，https://www.pixiv.net/artworks/145401730 ）。
+**卡面剧情熟肉**
+
+- 《【BanG Dream!日服中字】要乐奈合同live限定卡面剧情《吉他的意义》》（我又觉得我行了，BV1zfLdz5EJj，12.6 万播放）
+- 《【MyGO/猫睦】GOJI合同限定卡面「此刻的前方」小故事(拥有吉他的意义)》（轰擂金刚希，BV1CGWez1ESt）
+- 《【邦邦简中】要乐奈×若叶睦卡面故事“拥有吉他的意义”》（一块糖饼_，BV1D64uzcEnR）
+
+**剪辑**
+
+- 《Mortis：叫什么名字 乐奈：猫》（-抹茶芭菲，BV1jYNyeoE4w，14.9 万播放）
+- 《真正的豪猫出现了，通灵猫猫看穿睦头人在沉睡》（梦分Quagmire，BV1EiNWeNEnm，10 万播放）
+- 《Ave Mujica 小莫追乐奈追了一天，真是体力惊人！》（月夜-涙，BV1M9NWeXEjb，3.4 万播放）
+- 《猫莫/睦 所有互动镜头cut》（暗黑型soyo，BV15jpJzXEKf）
+- 《乐奈的超绝第六感 一眼看出睦头有双重人格》（干饭乌米铃，BV1JeNWeiE49）
+
+**整活**
+
+- 《猫睦互踢一分钟》（异世界人小安，BV1tkZLYkEwW，31 万播放）
+- 《【猫睦】猫猫神医》（养菇工厂，BV1dsNSeqEfx，5.5 万播放）
+- 《【猫墨】Mortis也要《学猫叫》》（若叶淋淋，BV15GPWeoEve）
+
+**手书和画**
+
+- 《小睦：捕获乐奈酱如睡觉一般简单》（干饭乌米铃，BV1qBpRzsEiT，6 万播放，画师 Lyy与眼罩）
+- 《『猫莫』超甜画风》（独啜susseA，BV1XKGizMEB3）
+- 《【乐奈×睦】抵不过天公不作美》（乐天奈，BV1TSCUBxEE8，1.7 万播放）
+- 《【猫睦/猫莫】“第一次见我的你”》（异瞳小猫控，BV1ffHL6eEFc）
+
+**WebGal 和动画**
+
+- 《如果睦的台词是，抹茶巴菲…… #1》（Younger22，BV1hbwBesEcd，6.3 万播放）
+- 《【Mygo/猫睦】废弃车站的墙两边》（许我再相依，BV1aL4RevEXH，2024 年 9 月）
+- 《【mygo/mujica/猫睦】芭菲》（四石Fst，BV13RnZzWEo7）
+- 《【猫莫二创】如果莫提斯是号称万能的帝王~！》系列（闪闪的吉鲁，序曲 BV1C7gKzhEe2）
+- 《〖猫莫〗名字是莫提斯 移动公寓#10》（帝王萨卡斯，BV18qT7ziEwb）
+- 《[MyGO二创]黄瓜与猫的相遇》（CommonMediocrity，BV1PSuD65EqY）
+
+**填词**
+
+- Iseri-Nina 的《【猫睦/填词/播放器】追猫者》（BV11QoeYsEEs）
+- 《【猫睦/填词】“吉他后 囚鸟野猫不也都一样”——《雅俗共赏》》（BV1ya8L6hEg9）
+- 若叶淋淋《【猫睦】世界上的另一个我》（BV1BMF9eTEJY，2 万播放）
+
+**B 站专栏同人**
+
+- 潜行者M《【MyGO/同人/猫睦】抹茶，吉他，与满月下的路》（2024-05-25，私设乐奈的外婆当过睦的吉他老师，两人是童年玩伴）
+- 睦叶若曦《迷途之猫与无言之人》（2026-06）
+- 艾丽娜格蕾《若叶睦的独语 # 15 End 2 猫与人偶》（2024-08）
+
+**pixiv「らなむつ」**
+
+- poki《若葉睦 & 要楽奈》（2025-04，https://www.pixiv.net/artworks/129518857 ）
+- 明月の沧海《猫睦》（2025-05，https://www.pixiv.net/artworks/130700921 ）
+- まっちゃぱふぇ《あったかもしれない未来》（2025-05，https://www.pixiv.net/artworks/130595315 ）
+- Flubber《라나 따라가는 모르티스》（跟着乐奈走的墨缇丝，2025-03，https://www.pixiv.net/artworks/127793485 ）
+- 南闺北将《猫の视野》（2025-02，https://www.pixiv.net/artworks/127529313 ）
+- 相声皇后老骚猫《要楽奈 & 若葉睦》（2026-05，https://www.pixiv.net/artworks/145401730 ）
 
 ![乐奈与睦 · poki《若葉睦 & 要楽奈》（pixiv）](https://embed.pixiv.net/artwork.php?illust_id=129518857 "pixiv · poki《若葉睦 & 要楽奈》")
 
@@ -429,33 +477,56 @@ mortis在通过拙劣的计谋、表演欺骗其他人；
 
 @[/原文]
 
-- **更多 B 站视频（按播放排）**：RegressionMonkey《[【猫睦】阴阳先生](https://www.bilibili.com/video/BV1f2N8eDEwf)》（3.7 万播放，2025-02）；那只Tub1《[（自用）内存不足的猫睦自我介绍 一分钟循环](https://www.bilibili.com/video/BV199NteMEqV)》（3.5 万播放，2025-02）；木偶的时间toki《[睦头人飞踢循环加变速加猫睦对踢](https://www.bilibili.com/video/BV1U9ZGYqEVJ)》（2.7 万播放，2025-03）；哈基米南北律哆《[猫睦一起踢海铃皮鼓](https://www.bilibili.com/video/BV1vPYCzLEjY)》（9311 播放，2025-08）；乐奈超可爱《[猫睦弹吉他，让你飞起来](https://www.bilibili.com/video/BV1eweBzNEx3)》（2753 播放，2025-08）；小祥葬花吟《[猫睦哭哭](https://www.bilibili.com/video/BV1R8JXz3EUd)》（2064 播放，2025-09）；小祥葬花吟《[来点猫睦](https://www.bilibili.com/video/BV1CNWEzNEJi)》（1969 播放，2025-10）；小祥葬花吟《[猫睦亲](https://www.bilibili.com/video/BV1UTUSBrEEd)》（1622 播放，2025-11）；混的入野睦《[猫睦](https://www.bilibili.com/video/BV1Na3F6rEkd)》（1545 播放，2026-07）；此心亦有远方《[【微猫睦】献给日与月的花束#5](https://www.bilibili.com/video/BV1po9GB3EQB)》（1348 播放，2026-04）；乐创派《[【邦邦二创/猫睦】户山香澄把若叶睦当抹茶芭菲送给了要乐奈](https://www.bilibili.com/video/BV1SU8RzAEqX)》（934 播放，2025-07）；O甜妹本甜O《[看完猫睦剧情还有活着的睦厨吗【MYGO】](https://www.bilibili.com/video/BV1hHGkzHEPK)》（700 播放，2025-04）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 17 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【猫睦】阴阳先生](https://www.bilibili.com/video/BV1f2N8eDEwf) | RegressionMonkey | 3.7 万 | 2025-02 |
+| [（自用）内存不足的猫睦自我介绍 一分钟循环](https://www.bilibili.com/video/BV199NteMEqV) | 那只Tub1 | 3.5 万 | 2025-02 |
+| [睦头人飞踢循环加变速加猫睦对踢](https://www.bilibili.com/video/BV1U9ZGYqEVJ) | 木偶的时间toki | 2.7 万 | 2025-03 |
+| [猫睦一起踢海铃皮鼓](https://www.bilibili.com/video/BV1vPYCzLEjY) | 哈基米南北律哆 | 9311 | 2025-08 |
+| [猫睦弹吉他，让你飞起来](https://www.bilibili.com/video/BV1eweBzNEx3) | 乐奈超可爱 | 2753 | 2025-08 |
+| [猫睦哭哭](https://www.bilibili.com/video/BV1R8JXz3EUd) | 小祥葬花吟 | 2064 | 2025-09 |
+| [来点猫睦](https://www.bilibili.com/video/BV1CNWEzNEJi) | 小祥葬花吟 | 1969 | 2025-10 |
+| [猫睦亲](https://www.bilibili.com/video/BV1UTUSBrEEd) | 小祥葬花吟 | 1622 | 2025-11 |
+| [猫睦](https://www.bilibili.com/video/BV1Na3F6rEkd) | 混的入野睦 | 1545 | 2026-07 |
+| [【微猫睦】献给日与月的花束#5](https://www.bilibili.com/video/BV1po9GB3EQB) | 此心亦有远方 | 1348 | 2026-04 |
+| [【邦邦二创/猫睦】户山香澄把若叶睦当抹茶芭菲送给了要乐奈](https://www.bilibili.com/video/BV1SU8RzAEqX) | 乐创派 | 934 | 2025-07 |
+| [看完猫睦剧情还有活着的睦厨吗【MYGO】](https://www.bilibili.com/video/BV1hHGkzHEPK) | O甜妹本甜O | 700 | 2025-04 |
 
-- --死鱼-《[【猫墨/猫睦】抹茶猫猫和黄瓜小狗初次相遇](https://www.bilibili.com/video/BV1txN8eKEnU)》（589 播放，2025-02）
-- H3C-周正《[【补档】【MyGO/千恋万花/安科】 猫莫的穗织之旅 #0.5 序:睦叶丸](https://www.bilibili.com/video/BV1CQeDzJE3Z)》（565 播放，2025-08）
-- 困栀栀《[猫睦TV：女巫的毒药大挑战！！！](https://www.bilibili.com/video/BV1dX4J6QEey)》（505 播放，2026-11）
-- Iseri-Nina《[【仅填词/猫睦/Mujica/MyGO】《追光者》（画面招租/看简介）](https://www.bilibili.com/video/BV18wNMeGELo)》（500 播放，2025-02）
-- O甜妹本甜O《[看猫睦剧情那睦的设定合着真的就一直是这样的？【MYGO】](https://www.bilibili.com/video/BV1KXjwzCEuv)》（498 播放，2025-04）
-- 账号已注销《[猫睦关系性探讨，及若叶睦设定今后的何去何从（乐奈篇（上））](https://www.bilibili.com/video/BV1Y8KuzLEgw)》（371 播放，2025-06）
-- 超大号芭菲《[猫睦](https://www.bilibili.com/video/BV19WytB1EoT)》（332 播放，2025-10）
-- 小祥葬花吟《[是猫睦](https://www.bilibili.com/video/BV1uy16ByEPN)》（322 播放，2025-11）
-- rxpvovkcyfd《[猫睦](https://www.bilibili.com/video/BV1qALF6NEA7)》（280 播放，2026-05）
-- 雏羽_《[猫睦这一块，不可能不磕](https://www.bilibili.com/video/BV1n2NpeBEQa)》（254 播放，2025-02）
-- O甜妹本甜O《[猫睦这个配对才是最奇怪的吧【MYGO】](https://www.bilibili.com/video/BV13rdDYVEt8)》（251 播放，2025-04）
-- Navivican《[猫睦卡面剧情个人翻译【MYGO】](https://www.bilibili.com/video/BV1RajFzEE9q)》（191 播放，2025-04）
-- rxpvovkcyfd《[猫睦](https://www.bilibili.com/video/BV1RUL36AE74)》（166 播放，2026-05）
-- 雨托托《[猫睦](https://www.bilibili.com/video/BV1LpVr61E82)》（163 播放，2026-06）
-- 韵戈蓝《[【猫睦/误解向】一杯抹茶巴菲的逍遥一客](https://www.bilibili.com/video/BV1ykAYePEh2)》（154 播放，2025-02）
-- 小木曾北上《[人森与少女乐队之猫睦吉他论](https://www.bilibili.com/video/BV1QFdPBNE8e)》（123 播放，2026-05）
-- 我是坨金块《[猫睦好啊猫睦好](https://www.bilibili.com/video/BV1HC7Cz9Ebs)》（66 播放，2025-06）
+@[details](另有 17 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【猫墨/猫睦】抹茶猫猫和黄瓜小狗初次相遇](https://www.bilibili.com/video/BV1txN8eKEnU) | --死鱼- | 589 | 2025-02 |
+| [【补档】【MyGO/千恋万花/安科】 猫莫的穗织之旅 #0.5 序:睦叶丸](https://www.bilibili.com/video/BV1CQeDzJE3Z) | H3C-周正 | 565 | 2025-08 |
+| [猫睦TV：女巫的毒药大挑战！！！](https://www.bilibili.com/video/BV1dX4J6QEey) | 困栀栀 | 505 | 2026-11 |
+| [【仅填词/猫睦/Mujica/MyGO】《追光者》（画面招租/看简介）](https://www.bilibili.com/video/BV18wNMeGELo) | Iseri-Nina | 500 | 2025-02 |
+| [看猫睦剧情那睦的设定合着真的就一直是这样的？【MYGO】](https://www.bilibili.com/video/BV1KXjwzCEuv) | O甜妹本甜O | 498 | 2025-04 |
+| [猫睦关系性探讨，及若叶睦设定今后的何去何从（乐奈篇（上））](https://www.bilibili.com/video/BV1Y8KuzLEgw) | 账号已注销 | 371 | 2025-06 |
+| [猫睦](https://www.bilibili.com/video/BV19WytB1EoT) | 超大号芭菲 | 332 | 2025-10 |
+| [是猫睦](https://www.bilibili.com/video/BV1uy16ByEPN) | 小祥葬花吟 | 322 | 2025-11 |
+| [猫睦](https://www.bilibili.com/video/BV1qALF6NEA7) | rxpvovkcyfd | 280 | 2026-05 |
+| [猫睦这一块，不可能不磕](https://www.bilibili.com/video/BV1n2NpeBEQa) | 雏羽_ | 254 | 2025-02 |
+| [猫睦这个配对才是最奇怪的吧【MYGO】](https://www.bilibili.com/video/BV13rdDYVEt8) | O甜妹本甜O | 251 | 2025-04 |
+| [猫睦卡面剧情个人翻译【MYGO】](https://www.bilibili.com/video/BV1RajFzEE9q) | Navivican | 191 | 2025-04 |
+| [猫睦](https://www.bilibili.com/video/BV1RUL36AE74) | rxpvovkcyfd | 166 | 2026-05 |
+| [猫睦](https://www.bilibili.com/video/BV1LpVr61E82) | 雨托托 | 163 | 2026-06 |
+| [【猫睦/误解向】一杯抹茶巴菲的逍遥一客](https://www.bilibili.com/video/BV1ykAYePEh2) | 韵戈蓝 | 154 | 2025-02 |
+| [人森与少女乐队之猫睦吉他论](https://www.bilibili.com/video/BV1QFdPBNE8e) | 小木曾北上 | 123 | 2026-05 |
+| [猫睦好啊猫睦好](https://www.bilibili.com/video/BV1HC7Cz9Ebs) | 我是坨金块 | 66 | 2025-06 |
 
 @[/details]
 
 - **更多 pixiv 作品（按收藏排）**：蛞蝓仔仔《[2025.3.27-2](https://www.pixiv.net/artworks/128676403)》（收藏 1330）。
 
-- **更多 NGA 帖子（按发布时间排）**：《[【讨论】 睦的青梅竹马是乐奈会发生什么啊](https://bbs.nga.cn/read.php?tid=43369753)》（讨论帖，2025-02）；《[谁能解读一下猫睦对视？](https://bbs.nga.cn/read.php?tid=43277257)》（讨论帖，2025-02）；《[【Mujica】 【剧透讨论】 猫睦CP有无可行性](https://bbs.nga.cn/read.php?tid=42947369)》（讨论帖，2025-01）。
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [【讨论】 睦的青梅竹马是乐奈会发生什么啊](https://bbs.nga.cn/read.php?tid=43369753)　讨论帖 | 2025-02 |
+| [谁能解读一下猫睦对视？](https://bbs.nga.cn/read.php?tid=43277257)　讨论帖 | 2025-02 |
+| [【Mujica】 【剧透讨论】 猫睦CP有无可行性](https://bbs.nga.cn/read.php?tid=42947369)　讨论帖 | 2025-01 |
 
 - **更多 B 站动态（按发布时间排）**：そよりん_Love《[【理性分析】猫睦股](https://www.bilibili.com/opus/1024365316627496999)》（讨论帖，2025-01）。
 

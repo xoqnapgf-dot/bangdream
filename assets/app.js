@@ -408,14 +408,16 @@
         }
         /* 五列及以上的宽表：窄屏改成「栏目名：内容」的卡片行，不用在表内横向拖动。 */
         var wide = head.length >= 5;
-        var t = '<table' + (wide ? ' class="stack-sm"' : '') + '><thead><tr>';
+        /* 「作品 | 作者 | 播放 | 日期」这类作品表：窄屏每行改成「标题 / 作者 · 播放 · 日期」两行 */
+        var works = !wide && /^作品$/.test(head[0].trim());
+        var t = '<table' + (wide ? ' class="stack-sm"' : works ? ' class="tbl-works"' : '') + '><thead><tr>';
         head.forEach(function (c, k) { t += '<th' + (align[k] || '') + '>' + inline(c) + '</th>'; });
         t += '</tr></thead><tbody>';
         body.forEach(function (r) {
           t += '<tr>';
           for (var k = 0; k < head.length; k++) {
             t += '<td' + (align[k] || '') +
-              (wide ? ' data-label="' + esc(head[k].replace(/[*`_]/g, '')) + '"' : '') +
+              (wide || works ? ' data-label="' + esc(head[k].replace(/[*`_]/g, '')) + '"' : '') +
               '>' + inline(r[k] || '') + '</td>';
           }
           t += '</tr>';
