@@ -232,7 +232,14 @@ Ave Mujica 第 9 话，爱音在 MyGO!!!!! 的群里发了「祥子说为了小�
 
 **插画**
 
-- **pixiv「ういあの」**：情理叶《【request】ういあの》（3200 多收藏，https://www.pixiv.net/artworks/126632489 ）、Chaaarity《愛音×初華》两张、zura《爱爱的初》、ヴァン《愛音と初華》、Fs3508《三角初華※千早愛音》、下雪天我們一起跑吧《你好像很喜欢我。》。
+**pixiv「ういあの」**
+
+- 情理叶《【request】ういあの》（3200 多收藏，https://www.pixiv.net/artworks/126632489 ）
+- Chaaarity《愛音×初華》两张
+- zura《爱爱的初》
+- ヴァン《愛音と初華》
+- Fs3508《三角初華※千早愛音》
+- 下雪天我們一起跑吧《你好像很喜欢我。》
 - **safebooru**：「chihaya_anon」和「misumi_uika」两个标签同时出现的有 219 帖，里面有不少是双人同框的作品。booru 的标签不记攻受。
 - **画稿过程**：Chaaarity_ 的 B 站投稿《[迄今为止画的最好的一张稿 爱音×初华](https://www.bilibili.com/video/BV1gS4R6kERd)》。
 
@@ -242,7 +249,7 @@ Ave Mujica 第 9 话，爱音在 MyGO!!!!! 的群里发了「祥子说为了小�
 
 - [《【爱音/初华】不要相信T氏的话》](https://www.bilibili.com/video/BV1xwiyB4EmN)：颂乐虹夏，12 万播放。用初音ミク和重音テト唱的歌，绘 @焦糖色卡农、视 @北向葵暖。简介里的话：「求别刷为啥不是素世/祥子谢谢喵，游戏卡面就这么出的」。
 - [《来点爱初怎么样？》](https://www.bilibili.com/video/BV1KsnGz7EMC)：小祥葬花吟，12 秒的短片，6.5 万播放。
-- [《[二创/爱初]三角初华想要抱抱》](https://www.bilibili.com/video/BV1bDpuzSE42)：MEKOUQI，WebGAL，1.9 万播放，简介先打了 OOC 警告。
+- [《［二创/爱初］三角初华想要抱抱》](https://www.bilibili.com/video/BV1bDpuzSE42)：MEKOUQI，WebGAL，1.9 万播放，简介先打了 OOC 警告。
 
 **WebGAL 和长篇剧情**
 
@@ -256,7 +263,7 @@ Ave Mujica 第 9 话，爱音在 MyGO!!!!! 的群里发了「祥子说为了小�
 - [《假如爱音和初音是幼驯染》](https://www.bilibili.com/video/BV19JXYYXEYe)：千早灰爱音，#1 近 5.7 万播放。
 - [《假如初音小时候见到的是丰川爱音》](https://www.bilibili.com/video/BV19SBvBJEq6)：花花花花寻，改编自 LOFTER 与羽衣共眠的同名系列；原作者自己在 B 站发了[《假如爱音是祥子的姐姐 初音线》](https://www.bilibili.com/video/BV1CTuTzPEpu)的回忆篇。
 - [《【皆杀的爱初】cychic的丧钟由谁敲响？？》](https://www.bilibili.com/video/BV1AsXoYBE7d)：青雲不由美，惊悚向，4.5 万播放，有[第二集](https://www.bilibili.com/video/BV1y3QHYiEFU)。
-- [《[爱初]什么叫我和我的情敌成为了恋人！？》](https://www.bilibili.com/video/BV1j5bLzcEU7)：AICoria，3.6 万播放，2026 年 1 月换源重置。
+- [《［爱初］什么叫我和我的情敌成为了恋人！？》](https://www.bilibili.com/video/BV1j5bLzcEU7)：AICoria，3.6 万播放，2026 年 1 月换源重置。
 - [《【爱初】捡回家的偶像有些不对劲？》](https://www.bilibili.com/video/BV1sB8h6kEBa)：秋月夜澪，#1 到 [#3](https://www.bilibili.com/video/BV1w9eN63Eok)、[#4](https://www.bilibili.com/video/BV1HN4H6YEXE)。
 - [《【爱初】少女炸梦之旅》](https://www.bilibili.com/video/BV1zZpy6DEL2)：绿草如茵的丰茵，改编自 LOFTER 千早家的林的同名文章，#1 到 #5 都有。
 - [《【MYGO/爱初】爱栖于星畔》](https://www.bilibili.com/video/BV1kZ7L68Enm)：很草的灯草，#9、#10 在 2026 年发布，#10 是为初华生日写的，单章 1.28 万字，作者自称新人。
@@ -277,17 +284,34 @@ Ave Mujica 第 9 话，爱音在 MyGO!!!!! 的群里发了「祥子说为了小�
 - 贴吧文：《【爱初】被偶像诱拐的千早爱音？！》（爱初吧，2026-01）
 - NGA 星露谷物语题材的安科（2026-05）里有初华和爱音的桥段。
 
-- **更多 B 站视频（按播放排）**：风待八舞的监护人《[【mujica/爱初】初见爱 #2 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1RcApeHERd)》（2.9 万播放，2025-02）；风待八舞的监护人《[【mujica/爱初】初见爱 #3 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1U9ACeiEfx)》（2.1 万播放，2025-02）；风待八舞的监护人《[【mujica/爱初】初见爱 #5 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1ak94YqEVS)》（1.9 万播放，2025-03）；风待八舞的监护人《[【mujica/爱初】初见爱 #6 爱初好上了，但某人想拆散她们](https://www.bilibili.com/video/BV1kHQ5Y1EbT)》（1.8 万播放，2025-03）；风待八舞的监护人《[【mujica/爱初】初见爱 #8 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1aBdNYmEQG)》（1.6 万播放，2025-04）；千早家爱音《[【爱初】爱音收购丰川集团#8](https://www.bilibili.com/video/BV12MQGY2E4E)》（1.2 万播放，2025-03）；吉利蛋真的很萌萌哒《[【爱初】趁着睡觉准备对爱音动手动脚的初华…](https://www.bilibili.com/video/BV1ifW26QEn6)》（1.2 万播放，2026-11）；千早家爱音《[【爱初】三角初华论剑聚会](https://www.bilibili.com/video/BV1L7RpYAEpy)》（1.1 万播放，2025-03）；花花花花寻《[【MyGO/爱初】假如初音小时候见到的是丰川爱音？#1——a](https://www.bilibili.com/video/BV1SSvyB8Ers)》（5960 播放，2025-12）；长崎食素素《[【爱初】三角初华和千早爱音的甜蜜日常](https://www.bilibili.com/video/BV1MoGwzKE9n)》（4689 播放，2025-07）；绿草如茵的丰茵《[千早爱音目睹街角公园里拿自己当刺身切着玩的三角初华女士。【爱初】少女炸梦之旅＃2](https://www.bilibili.com/video/BV1nAn56FEBq)》（2730 播放，2026-10）；很草的灯草《[【MYGO/爱初】爱栖于星畔 #9](https://www.bilibili.com/video/BV13ZXDBcEib)》（2705 播放，2026-03）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 7 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【mujica/爱初】初见爱 #2 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1RcApeHERd) | 风待八舞的监护人 | 2.9 万 | 2025-02 |
+| [【mujica/爱初】初见爱 #3 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1U9ACeiEfx) | 风待八舞的监护人 | 2.1 万 | 2025-02 |
+| [【mujica/爱初】初见爱 #5 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1ak94YqEVS) | 风待八舞的监护人 | 1.9 万 | 2025-03 |
+| [【mujica/爱初】初见爱 #6 爱初好上了，但某人想拆散她们](https://www.bilibili.com/video/BV1kHQ5Y1EbT) | 风待八舞的监护人 | 1.8 万 | 2025-03 |
+| [【mujica/爱初】初见爱 #8 如果爱音捡到“失恋”的初华](https://www.bilibili.com/video/BV1aBdNYmEQG) | 风待八舞的监护人 | 1.6 万 | 2025-04 |
+| [【爱初】爱音收购丰川集团#8](https://www.bilibili.com/video/BV12MQGY2E4E) | 千早家爱音 | 1.2 万 | 2025-03 |
+| [【爱初】趁着睡觉准备对爱音动手动脚的初华…](https://www.bilibili.com/video/BV1ifW26QEn6) | 吉利蛋真的很萌萌哒 | 1.2 万 | 2026-11 |
+| [【爱初】三角初华论剑聚会](https://www.bilibili.com/video/BV1L7RpYAEpy) | 千早家爱音 | 1.1 万 | 2025-03 |
+| [【MyGO/爱初】假如初音小时候见到的是丰川爱音？#1——a](https://www.bilibili.com/video/BV1SSvyB8Ers) | 花花花花寻 | 5960 | 2025-12 |
+| [【爱初】三角初华和千早爱音的甜蜜日常](https://www.bilibili.com/video/BV1MoGwzKE9n) | 长崎食素素 | 4689 | 2025-07 |
+| [千早爱音目睹街角公园里拿自己当刺身切着玩的三角初华女士。【爱初】少女炸梦之旅＃2](https://www.bilibili.com/video/BV1nAn56FEBq) | 绿草如茵的丰茵 | 2730 | 2026-10 |
+| [【MYGO/爱初】爱栖于星畔 #9](https://www.bilibili.com/video/BV13ZXDBcEib) | 很草的灯草 | 2705 | 2026-03 |
 
-- 绿草如茵的丰茵《[这是千早爱音第一次目睹著名偶像三角初华的半壁江山。幸甚至哉，歌不足以咏其志。【爱初】少女炸梦之旅＃3](https://www.bilibili.com/video/BV1Cznx6PEtg)》（2649 播放，2026-10）
-- 绿草如茵的丰茵《[金毛的初华好可爱，紫瞳的初华好可爱，纯纯的初华好可爱，发起疯来割自己的初华好可爱，每次害羞总喜欢捏自己脸的初华好可爱……【爱初】少女炸梦之旅＃4](https://www.bilibili.com/video/BV1HTx76QEHY)》（2594 播放，2026-10）
-- 绿草如茵的丰茵《[会白费努力的事情就不值得努力去做。不值得付出的人，随便装个样子就行。【爱初】少女炸梦之旅＃7](https://www.bilibili.com/video/BV1aL476gEzZ)》（2559 播放，2026-11）
-- 汇声慧色《[【爱初】小祥被抢走了](https://www.bilibili.com/video/BV1LjNM6AE23)》（2522 播放，2026-07）
-- 绿草如茵的丰茵《[我的爱只是被已读不回，初华你的爱，才是真的被浪费掉了。【爱初】少女炸梦之旅＃5](https://www.bilibili.com/video/BV1nPx461Edd)》（2257 播放，2026-11）
-- 绿草如茵的丰茵《[听泉涌、闻潮骚，却不能观沧海、阅群峦，斯人已去！ 知花信、盼蒂落，竟无由入蓬门、音一会，此恨何如！【爱初】少女炸梦之旅＃6](https://www.bilibili.com/video/BV1rVx96WEvb)》（1200 播放，2026-11）
-- 小祥葬花吟《[很甜的爱初小漫画](https://www.bilibili.com/video/BV1wpHAzDELP)》（968 播放，2025-10）
+@[details](另有 7 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [这是千早爱音第一次目睹著名偶像三角初华的半壁江山。幸甚至哉，歌不足以咏其志。【爱初】少女炸梦之旅＃3](https://www.bilibili.com/video/BV1Cznx6PEtg) | 绿草如茵的丰茵 | 2649 | 2026-10 |
+| [金毛的初华好可爱，紫瞳的初华好可爱，纯纯的初华好可爱，发起疯来割自己的初华好可爱，每次害羞总喜欢捏自己脸的初华好可爱……【爱初】少女炸梦之旅＃4](https://www.bilibili.com/video/BV1HTx76QEHY) | 绿草如茵的丰茵 | 2594 | 2026-10 |
+| [会白费努力的事情就不值得努力去做。不值得付出的人，随便装个样子就行。【爱初】少女炸梦之旅＃7](https://www.bilibili.com/video/BV1aL476gEzZ) | 绿草如茵的丰茵 | 2559 | 2026-11 |
+| [【爱初】小祥被抢走了](https://www.bilibili.com/video/BV1LjNM6AE23) | 汇声慧色 | 2522 | 2026-07 |
+| [我的爱只是被已读不回，初华你的爱，才是真的被浪费掉了。【爱初】少女炸梦之旅＃5](https://www.bilibili.com/video/BV1nPx461Edd) | 绿草如茵的丰茵 | 2257 | 2026-11 |
+| [听泉涌、闻潮骚，却不能观沧海、阅群峦，斯人已去！ 知花信、盼蒂落，竟无由入蓬门、音一会，此恨何如！【爱初】少女炸梦之旅＃6](https://www.bilibili.com/video/BV1rVx96WEvb) | 绿草如茵的丰茵 | 1200 | 2026-11 |
+| [很甜的爱初小漫画](https://www.bilibili.com/video/BV1wpHAzDELP) | 小祥葬花吟 | 968 | 2025-10 |
 
 @[/details]
 

@@ -344,90 +344,126 @@ soyo 是唯二看出来睦就是喜欢嘲讽，报复的人。所以她才带着
 
 @[bilibili](BV1mm4y1T7XR "【MyGO/素睦】暗恋是一个人的事情 · 作者：纪祈集")
 
-- **MAD**：《【MyGO/素睦】暗恋是一个人的事情》（纪祈集，BV1mm4y1T7XR，343 万播放）；《【素睦/MAD】恋人从牵手到放手，是否足够》（少喝醋多睡觉，BV1Y5FQesEUh，8.2 万播放）；《【素睦/HE/误解向MAD】最好的朋友，有些梦不能说出口...「以后别做朋友」》（别炫了龟龟，BV19vXrYyEtD，8 万播放，泛式还做过反应视频）
-- **手书**：猫又猫又猫又猫《【素睦/手书】熱愛発覚中》（BV1tQ4y177rm，23 万播放）、《【素睦/手书】海と花束》（BV1yF411S7HU，12 万播放）；《【素睦/手书】⚡我想要占据你⚡》（巫兔菌，BV1dC6mBfERD，17 万播放）；《【素睦/手书】怪电话》（RozenTS，BV1xmKceHEAR，5.4 万播放）；《【素睦】ハレハレヤ- 手书》（BV14N4y1s7cG，5.2 万播放）；Memzzz《【MyGO&AveMujica手书/素睦】さようなら、花泥棒さん》（BV1U3thzWE5U）、《【MyGO描改手书/素睦】カトラリー》（BV1Jx4y1p76s）；《【素睦/手书】プラリネ》（BV1EG37ztEsn）
+**MAD**
+
+- 《【MyGO/素睦】暗恋是一个人的事情》（纪祈集，BV1mm4y1T7XR，343 万播放）
+- 《【素睦/MAD】恋人从牵手到放手，是否足够》（少喝醋多睡觉，BV1Y5FQesEUh，8.2 万播放）
+- 《【素睦/HE/误解向MAD】最好的朋友，有些梦不能说出口...「以后别做朋友」》（别炫了龟龟，BV19vXrYyEtD，8 万播放，泛式还做过反应视频）
+
+**手书**
+
+- 猫又猫又猫又猫《【素睦/手书】熱愛発覚中》（BV1tQ4y177rm，23 万播放）
+- 《【素睦/手书】海と花束》（BV1yF411S7HU，12 万播放）
+- 《【素睦/手书】⚡我想要占据你⚡》（巫兔菌，BV1dC6mBfERD，17 万播放）
+- 《【素睦/手书】怪电话》（RozenTS，BV1xmKceHEAR，5.4 万播放）
+- 《【素睦】ハレハレヤ- 手书》（BV14N4y1s7cG，5.2 万播放）
+- Memzzz《【MyGO&AveMujica手书/素睦】さようなら、花泥棒さん》（BV1U3thzWE5U）
+- 《【MyGO描改手书/素睦】カトラリー》（BV1Jx4y1p76s）
+- 《【素睦/手书】プラリネ》（BV1EG37ztEsn）
 
 @[bilibili](BV1tQ4y177rm "【素睦/手书】熱愛発覚中 · 作者：猫又猫又猫又猫")
 
-- **整活和杂谈**：《若叶睦都干了哪些坏事？【feat. 长崎素世】》（千早爱音的紧身衣，BV1zT4y1n7Wd，39 万播放）；《【MyGO/若叶睦】“soyo回忆对着我进攻”》（碎月枕头，BV1U64y1E7fw，23 万播放）；《【泛式】素睦决战喜剧之巅 一集笑了20次 回顾看MyGO的初心》（波奇と惑星，BV1ZSFYemEGc，22 万播放）
+**整活和杂谈**
+
+- 《若叶睦都干了哪些坏事？【feat. 长崎素世】》（千早爱音的紧身衣，BV1zT4y1n7Wd，39 万播放）
+- 《【MyGO/若叶睦】“soyo回忆对着我进攻”》（碎月枕头，BV1U64y1E7fw，23 万播放）
+- 《【泛式】素睦决战喜剧之巅 一集笑了20次 回顾看MyGO的初心》（波奇と惑星，BV1ZSFYemEGc，22 万播放）
 - **文**：B 站专栏《长崎素世的世界》（opus/896855004668755974，2024-02-12）；B 站专栏《三万字解析带你看不懂若叶睦》（read/mobile?id=32008154），对黄瓜事件逐帧拆解。
 
-- **更多 B 站视频（按播放排）**：螢石的时空残影《[【MyGO/素睦】原来你是我最想留住的幸运 【挺好萌应援】](https://www.bilibili.com/video/BV1nV411P7XP)》（34.3 万播放，2023-09）；风化的磷《[【填词/素睦】暖暖](https://www.bilibili.com/video/BV17kNUeTEiR)》（21.7 万播放，2025-02）；一只俩fish《[泛式看顶级素睦MAD「以后别做朋友」直呼牛逼！做的太好了！限制这个mad发挥了反而是原片！【泛式】](https://www.bilibili.com/video/BV1jJXxY6EZ9)》（7.6 万播放，2025-03）；南部天邪《[【四补/Mygo/素睦】假如若叶睦真的长出了XX？！](https://www.bilibili.com/video/BV1a5Vh63EbZ)》（5.2 万播放，2026-05）；墨叶盏《[【AI素睦】"我可以把头发染成祥子那种蓝色的"](https://www.bilibili.com/video/BV1W7xQeCEmW)》（4.5 万播放，2024-10）；orimmn《[【万字解析】现在磕素睦还来得及么？小睦性格解析（第六集）](https://www.bilibili.com/video/BV1phNjesEhy)》（3.2 万播放，2025-02）；可憐可愛元氣君《[【MYGO Mujica/素睦】🦊🦊の驯服方法！](https://www.bilibili.com/video/BV1qS78zGEsi)》（2.3 万播放，2025-06）；波奇と惑星《[【泛式】我从来没有觉得杂谈回聊Mujica很开心 速速入股“素睦”股](https://www.bilibili.com/video/BV1PMwMetEqH)》（2.3 万播放，2025-01）；しゅうゆう《[【素睦】26集全勤奖 MVP回顾！](https://www.bilibili.com/video/BV1cxoBYfEHz)》（2.2 万播放，2025-03）；花开富贵爱《[【mygo素睦】素世和睦子米平日里是如何相处的？](https://www.bilibili.com/video/BV1Ky7PzDE1G)》（2.1 万播放，2025-06）；Memzzz《[【MyGO描改手书/素睦】三秒炸虾](https://www.bilibili.com/video/BV1Xj421R7P4)》（2 万播放，2024-03）；素睦磕生磕死中《[【MYGO二创/素睦】IF被退黄瓜睦穿越到了素睦热恋的同人世界](https://www.bilibili.com/video/BV1GrJ3zXEaW)》（1.7 万播放，2025-05）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 74 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【MyGO/素睦】原来你是我最想留住的幸运 【挺好萌应援】](https://www.bilibili.com/video/BV1nV411P7XP) | 螢石的时空残影 | 34.3 万 | 2023-09 |
+| [【填词/素睦】暖暖](https://www.bilibili.com/video/BV17kNUeTEiR) | 风化的磷 | 21.7 万 | 2025-02 |
+| [泛式看顶级素睦MAD「以后别做朋友」直呼牛逼！做的太好了！限制这个mad发挥了反而是原片！【泛式】](https://www.bilibili.com/video/BV1jJXxY6EZ9) | 一只俩fish | 7.6 万 | 2025-03 |
+| [【四补/Mygo/素睦】假如若叶睦真的长出了XX？！](https://www.bilibili.com/video/BV1a5Vh63EbZ) | 南部天邪 | 5.2 万 | 2026-05 |
+| [【AI素睦】"我可以把头发染成祥子那种蓝色的"](https://www.bilibili.com/video/BV1W7xQeCEmW) | 墨叶盏 | 4.5 万 | 2024-10 |
+| [【万字解析】现在磕素睦还来得及么？小睦性格解析（第六集）](https://www.bilibili.com/video/BV1phNjesEhy) | orimmn | 3.2 万 | 2025-02 |
+| [【MYGO Mujica/素睦】🦊🦊の驯服方法！](https://www.bilibili.com/video/BV1qS78zGEsi) | 可憐可愛元氣君 | 2.3 万 | 2025-06 |
+| [【泛式】我从来没有觉得杂谈回聊Mujica很开心 速速入股“素睦”股](https://www.bilibili.com/video/BV1PMwMetEqH) | 波奇と惑星 | 2.3 万 | 2025-01 |
+| [【素睦】26集全勤奖 MVP回顾！](https://www.bilibili.com/video/BV1cxoBYfEHz) | しゅうゆう | 2.2 万 | 2025-03 |
+| [【mygo素睦】素世和睦子米平日里是如何相处的？](https://www.bilibili.com/video/BV1Ky7PzDE1G) | 花开富贵爱 | 2.1 万 | 2025-06 |
+| [【MyGO描改手书/素睦】三秒炸虾](https://www.bilibili.com/video/BV1Xj421R7P4) | Memzzz | 2 万 | 2024-03 |
+| [【MYGO二创/素睦】IF被退黄瓜睦穿越到了素睦热恋的同人世界](https://www.bilibili.com/video/BV1GrJ3zXEaW) | 素睦磕生磕死中 | 1.7 万 | 2025-05 |
 
-- 南部天邪《[【二补/Mygo/素睦】假如若叶睦真的长出了XX？！【2】](https://www.bilibili.com/video/BV1wcV26KESG)》（1.6 万播放，2026-06）
-- 星辰之沙《[素睦人抠糖合集](https://www.bilibili.com/video/BV1Wx5DzBEUJ)》（1.6 万播放，2025-04）
-- vertinno录播《[【Mygo二创/素睦扭曲向】距离我越来越远的素世#1](https://www.bilibili.com/video/BV165411q7hE)》（1.4 万播放，2024-01）
-- 可憐可愛元氣君《[【🦊素睦🥒】偷瞧妈妈の坏小孩！！！](https://www.bilibili.com/video/BV1DuGsziE5D)》（1.4 万播放，2025-07）
-- 十六夜猫咪QWQ《[【MyGO/素睦/绘画】交往后的道歉](https://www.bilibili.com/video/BV15H4y1o7Xu)》（1.3 万播放，2023-10）
-- 南部天邪《[【Mygo/素睦/日配】假如若叶睦真的长出了XX？！【8】](https://www.bilibili.com/video/BV1aetR61EF8)》（1.2 万播放，2026-09）
-- 同班同学三日三晚一緒《[【素睦素】26集互动cut](https://www.bilibili.com/video/BV1o9JgzREEi)》（1.2 万播放，2025-05）
-- 南部天邪《[【二补/Mygo/素睦】假如若叶睦真的长出了XX？！【3】](https://www.bilibili.com/video/BV1ohEH6KENe)》（1.1 万播放，2026-06）
-- 南部天邪《[【二补/Mygo/素睦】假如若叶睦真的长出了XX？！【6】](https://www.bilibili.com/video/BV1Xtjq6iEeq)》（1.1 万播放，2026-06）
-- 时雨时英《[皆草的若叶睦#2 若叶睦草飞素世（下）素睦 这个大小不是莫提斯 mygo/ave mujica](https://www.bilibili.com/video/BV1waLwzPEqi)》（1.1 万播放，2025-04）
-- 南部天邪《[【补档/Mygo/素睦】假如若叶睦真的长出了XX？！【4】](https://www.bilibili.com/video/BV1XbES63EL4)》（1 万播放，2026-06）
-- 漆晴弦卷心《[素睦同居睡觉](https://www.bilibili.com/video/BV1b6gwzFEt9)》（9654 播放，2025-07）
-- orimmn《[【填词/素睦/Mygo】我会等黄瓜开出花，让你忘记回忆的她](https://www.bilibili.com/video/BV1xKN6efERU)》（9214 播放，2025-02）
-- DengF灯《[【素睦】你总问在一起会不会感到厌倦](https://www.bilibili.com/video/BV1sV4FzZEJW)》（8966 播放，2025-10）
-- 可憐可愛元氣君《[（补档）【MYGO Mujica/素睦】❤爱吃白面馍馍的若叶睦❤](https://www.bilibili.com/video/BV1n1JWzBEyp)》（8571 播放，2025-05）
-- holyela《[【Mygo/素睦】长崎素世失忆了](https://www.bilibili.com/video/BV1NEu4eGErW)》（8492 播放，2024-05）
-- 可憐可愛元氣君《[【MYGO/素睦】长欺小睦05（月之森）](https://www.bilibili.com/video/BV1ZSmpY9EcQ)》（8108 播放，2024-11）
-- 北屿语北《[【MYGO/素睦】这个，不需要了](https://www.bilibili.com/video/BV1W2dcYdEZX)》（7235 播放，2025-04）
-- 素睦磕生磕死中《[【MYGO二创/素睦】IF素睦热恋中的睦穿越到被退黄瓜一周的世界](https://www.bilibili.com/video/BV1YJvCBwEAD)》（7145 播放，2025-12）
-- 长崎食素素《[【素睦】素世因祥子退团而公然霸凌睦子米？？](https://www.bilibili.com/video/BV1QzNzzoELx)》（6885 播放，2025-06）
-- 漆晴弦卷心《[【素睦】假如soyo自C团开始就喜欢上小睦并且表白……](https://www.bilibili.com/video/BV165NvztEKe)》（6839 播放，2025-06）
-- 拭去她的眼泪《[素睦情感线五千字剖析！愧疚？怨恨？亦或是爱？退还黄瓜并非结束！](https://www.bilibili.com/video/BV1haq7YvEoL)》（6610 播放，2024-12）
-- 筱子《[【素睦】请和这样的我恋爱吧](https://www.bilibili.com/video/BV1eFbd6QEjL)》（6421 播放，2026-08）
-- 芋圆晓山糖《[【素睦/MAD】想念是会呼吸的痛，它活在我身上所有角落](https://www.bilibili.com/video/BV17HoXYZEc9)》（6412 播放，2025-03）
-- 长崎食素素《[【素睦】长崎素世竟然让睦子米管她叫妈妈？?](https://www.bilibili.com/video/BV1eSMezxEt2)》（5997 播放，2025-06）
-- 尾崎流夏《[乙女解剖 / 素睦](https://www.bilibili.com/video/BV1fHc4eiEQX)》（5662 播放，2025-01）
-- 可憐可愛元氣君《[【MYGO/素睦】长欺小睦04（初中篇完结）](https://www.bilibili.com/video/BV1rcxteTEfR)》（5434 播放，2024-09）
-- 月森真昼《[【素睦/MAD】倘若那天，把该说的话好好说。](https://www.bilibili.com/video/BV1DwhmzLEx5)》（5427 播放，2025-08）
-- 养菇工厂《[一口气看完素睦线但无双重人格版（自用）](https://www.bilibili.com/video/BV13xZnYfEJE)》（5166 播放，2025-03）
-- holyela《[【Mygo/素睦】沉默专一的爱#后日谈](https://www.bilibili.com/video/BV1CkTxeREgY)》（4607 播放，2024-06）
-- 可憐可愛元氣君《[【MYGO Mujica/素睦】若小睦🥒👈😡你怎么这么自私！！！](https://www.bilibili.com/video/BV1BR3bztE1J)》（4438 播放，2025-07）
-- 莫子kuku《[【kigurumi】还有“素睦”的故事！看完不笑算我输！](https://www.bilibili.com/video/BV1SxHa6cEGp)》（3986 播放，2026-10）
-- 可憐可愛元氣君《[【MYGO Mujica/素睦】哭包小睦的表白计划...?](https://www.bilibili.com/video/BV1X4goz4Epa)》（3889 播放，2025-06）
-- H3C-周正《[【素睦/全配音】我素世怎么能成为手控？不行不行！（上）](https://www.bilibili.com/video/BV16wtA62EUi)》（3674 播放，2026-08）
-- 梦世琉璃《[【MyGO/素睦】一辈子不够爱你【若叶睦生贺】](https://www.bilibili.com/video/BV1CZcbeSEya)》（3642 播放，2025-01）
-- 一得个拉米星人《[【MYGO Ave Mujica/素睦】自制剧情（絮乱心情）](https://www.bilibili.com/video/BV1YzosYkE9m)》（3597 播放，2025-03）
-- 素睦磕生磕死中《[【MYGO二创/素睦】不是友情，是本命！](https://www.bilibili.com/video/BV1bkAjeFEgw)》（3515 播放，2025-02）
-- K丶岚希《[【MyGO/素睦/AMV】其实我俩看起来蛮像一对](https://www.bilibili.com/video/BV1QUnRenEKr)》（3423 播放，2024-08）
-- 素睦磕生磕死中《[【MYGO二创/素睦】Ouroboros](https://www.bilibili.com/video/BV188Q6YKEBk)》（3334 播放，2025-03）
-- Nagasaki-Mutsumi《[【素睦】我死去的前女友突然复活攻击我](https://www.bilibili.com/video/BV1Wn8RzpEYG)》（2531 播放，2025-07）
-- 葡萄汁达人《[【MYGO手书/素睦】ウェルテル](https://www.bilibili.com/video/BV1zDfUBUErq)》（2508 播放，2026-02）
-- 世1鼠《[【素睦/手书】根本不明白吧](https://www.bilibili.com/video/BV1Qtpk6YEsG)》（2361 播放，2026-10）
-- 素睦磕生磕死中《[【MYGO二创/素睦】最后一次拥抱](https://www.bilibili.com/video/BV1duXMYWEod)》（2331 播放，2025-03）
-- 试试昵称可以几个字呀《[【MYGO/素睦】真相是假](https://www.bilibili.com/video/BV1yj2SYMExA)》（2171 播放，2024-10）
-- 小日向彩羽01《[【Mygo/素睦】🥒清空/“是我爱的太蠢太过天真，才会把你的寂寞当作契合的灵魂”🥒](https://www.bilibili.com/video/BV1LbCPYQE4J)》（2077 播放，2024-12）
-- 希罗加纳《[【素睦/MAD】我怀念的](https://www.bilibili.com/video/BV1NkFvewEWM)》（2017 播放，2025-02）
-- 希罗加纳《[【素睦/MAD】我们好像在哪见过](https://www.bilibili.com/video/BV1y1NmeLEBk)》（1999 播放，2025-02）
-- 白露糖浆《[『素睦向』“刀剑如梦”](https://www.bilibili.com/video/BV13jsA6xEKw)》（1930 播放，2026-11）
-- 丰川祥子OffciaI《[素睦原片Cut（自用）](https://www.bilibili.com/video/BV1MzdyYnEAw)》（1919 播放，2025-04）
-- 月光海雾售卖机《[【素睦素手书】浴槽とネオンテトラ/浴槽与霓虹灯鱼](https://www.bilibili.com/video/BV1vCXsYNEK6)》（1849 播放，2025-03）
-- palpapition《[【MyGO/素睦AMV】“你怎么蠢到我喜欢你都不知道”](https://www.bilibili.com/video/BV127t1eKEdE)》（1809 播放，2024-09）
-- Nagasaki-Mutsumi《[【素睦】假如crychic没有解散](https://www.bilibili.com/video/BV1PrhTz4EQ5)》（1773 播放，2025-08）
-- 南部天邪《[【补档/Mygo/素睦】假如若叶睦真的长出了XX？！【5】](https://www.bilibili.com/video/BV1rLtR6ZEHx)》（1674 播放，2026-09）
-- notUNYwm《[【MyGO/素睦AMV】雨一直下](https://www.bilibili.com/video/BV1CK421C7Lt)》（1633 播放，2024-02）
-- 巴念之才良《[【素睦】托物](https://www.bilibili.com/video/BV1tAzyBqEae)》（1572 播放，2026-01）
-- 罐装龙眼树《[【素睦/MAD】年少有为](https://www.bilibili.com/video/BV1GLxizuE7o)》（962 播放，2025-10）
-- 月狼_萌《[【MyGO/素睦/MAD】《爱情买卖》全部 都是睦的错啊](https://www.bilibili.com/video/BV1kN411E7ts)》（948 播放，2023-10）
-- 虾_饺-_-《[【MyGO/素睦/MAD】男二号](https://www.bilibili.com/video/BV1Zi421X7UE)》（692 播放，2024-03）
-- 我独自引领时尚潮流《[「素睦/MAD」But I love you so](https://www.bilibili.com/video/BV1Jk3n6sE46)》（689 播放，2026-07）
-- 秋庭樱《[【素睦AMV·MyGO】睦黑化向·“你怎能辜负我的好意？”（《无人区玫瑰》）庆祝MyGO登陆邦邦！](https://www.bilibili.com/video/BV1fE421M7wa)》（665 播放，2024-04）
-- GD_望潮《[【素睦/Mad】“我还愿享受你的荒唐。”](https://www.bilibili.com/video/BV137JbzAERh)》（513 播放，2025-05）
-- 妳淚水的面積《[【自用】素睦片段·一秒不多剪](https://www.bilibili.com/video/BV1egogYKEJX)》（510 播放，2025-04）
-- 乐希是正确的《[“像没天赋的【演员】”素睦MAD](https://www.bilibili.com/video/BV16LrFBqERk)》（459 播放，2026-01）
-- Ciaofish《[【MyGO/素睦】我们的失败](https://www.bilibili.com/video/BV1nhHA6NE7W)》（450 播放，2026-10）
-- 子沐ァ《[【MyGO/素睦/误解向】下沙](https://www.bilibili.com/video/BV1LG411o7vJ)》（377 播放，2023-09）
-- 可爱的蠢团子QWQ《[【Mygo素睦MAD】《太多》为了爱情我也放弃了soyo](https://www.bilibili.com/video/BV1JisUzJELP)》（375 播放，2025-10）
-- 小兢Kyou《[素睦AMV｜只有紧紧抱住，好让你不会就此破碎](https://www.bilibili.com/video/BV1fMsr6LE4r)》（366 播放，2026-11）
-- 距离感压抑《[【MyGO|素睦AMV】《一 无 SOYO》<一无所有>](https://www.bilibili.com/video/BV1Fm4y1K7EA)》（308 播放，2023-09）
-- 冬樹真奈《[【若叶睦中心向剪辑 | 素睦】幻影。](https://www.bilibili.com/video/BV1RxwbevEfx)》（197 播放，2025-01）
-- 对不起T《[to wreck 素睦同人游戏手机端游玩教程](https://www.bilibili.com/video/BV1EWf3BkE19)》（176 播放，2026-02）
-- 每天都在喜欢soyo《[坏女孩-素睦](https://www.bilibili.com/video/BV1e5466uECu)》（161 播放，2026-11）
-- 都说了不想注册《[【素睦/MAD】紫陽花の夜](https://www.bilibili.com/video/BV1jEPTeUEgr)》（156 播放，2025-02）
+@[details](另有 74 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【二补/Mygo/素睦】假如若叶睦真的长出了XX？！【2】](https://www.bilibili.com/video/BV1wcV26KESG) | 南部天邪 | 1.6 万 | 2026-06 |
+| [素睦人抠糖合集](https://www.bilibili.com/video/BV1Wx5DzBEUJ) | 星辰之沙 | 1.6 万 | 2025-04 |
+| [【Mygo二创/素睦扭曲向】距离我越来越远的素世#1](https://www.bilibili.com/video/BV165411q7hE) | vertinno录播 | 1.4 万 | 2024-01 |
+| [【🦊素睦🥒】偷瞧妈妈の坏小孩！！！](https://www.bilibili.com/video/BV1DuGsziE5D) | 可憐可愛元氣君 | 1.4 万 | 2025-07 |
+| [【MyGO/素睦/绘画】交往后的道歉](https://www.bilibili.com/video/BV15H4y1o7Xu) | 十六夜猫咪QWQ | 1.3 万 | 2023-10 |
+| [【Mygo/素睦/日配】假如若叶睦真的长出了XX？！【8】](https://www.bilibili.com/video/BV1aetR61EF8) | 南部天邪 | 1.2 万 | 2026-09 |
+| [【素睦素】26集互动cut](https://www.bilibili.com/video/BV1o9JgzREEi) | 同班同学三日三晚一緒 | 1.2 万 | 2025-05 |
+| [【二补/Mygo/素睦】假如若叶睦真的长出了XX？！【3】](https://www.bilibili.com/video/BV1ohEH6KENe) | 南部天邪 | 1.1 万 | 2026-06 |
+| [【二补/Mygo/素睦】假如若叶睦真的长出了XX？！【6】](https://www.bilibili.com/video/BV1Xtjq6iEeq) | 南部天邪 | 1.1 万 | 2026-06 |
+| [皆草的若叶睦#2 若叶睦草飞素世（下）素睦 这个大小不是莫提斯 mygo/ave mujica](https://www.bilibili.com/video/BV1waLwzPEqi) | 时雨时英 | 1.1 万 | 2025-04 |
+| [【补档/Mygo/素睦】假如若叶睦真的长出了XX？！【4】](https://www.bilibili.com/video/BV1XbES63EL4) | 南部天邪 | 1 万 | 2026-06 |
+| [素睦同居睡觉](https://www.bilibili.com/video/BV1b6gwzFEt9) | 漆晴弦卷心 | 9654 | 2025-07 |
+| [【填词/素睦/Mygo】我会等黄瓜开出花，让你忘记回忆的她](https://www.bilibili.com/video/BV1xKN6efERU) | orimmn | 9214 | 2025-02 |
+| [【素睦】你总问在一起会不会感到厌倦](https://www.bilibili.com/video/BV1sV4FzZEJW) | DengF灯 | 8966 | 2025-10 |
+| [（补档）【MYGO Mujica/素睦】❤爱吃白面馍馍的若叶睦❤](https://www.bilibili.com/video/BV1n1JWzBEyp) | 可憐可愛元氣君 | 8571 | 2025-05 |
+| [【Mygo/素睦】长崎素世失忆了](https://www.bilibili.com/video/BV1NEu4eGErW) | holyela | 8492 | 2024-05 |
+| [【MYGO/素睦】长欺小睦05（月之森）](https://www.bilibili.com/video/BV1ZSmpY9EcQ) | 可憐可愛元氣君 | 8108 | 2024-11 |
+| [【MYGO/素睦】这个，不需要了](https://www.bilibili.com/video/BV1W2dcYdEZX) | 北屿语北 | 7235 | 2025-04 |
+| [【MYGO二创/素睦】IF素睦热恋中的睦穿越到被退黄瓜一周的世界](https://www.bilibili.com/video/BV1YJvCBwEAD) | 素睦磕生磕死中 | 7145 | 2025-12 |
+| [【素睦】素世因祥子退团而公然霸凌睦子米？？](https://www.bilibili.com/video/BV1QzNzzoELx) | 长崎食素素 | 6885 | 2025-06 |
+| [【素睦】假如soyo自C团开始就喜欢上小睦并且表白……](https://www.bilibili.com/video/BV165NvztEKe) | 漆晴弦卷心 | 6839 | 2025-06 |
+| [素睦情感线五千字剖析！愧疚？怨恨？亦或是爱？退还黄瓜并非结束！](https://www.bilibili.com/video/BV1haq7YvEoL) | 拭去她的眼泪 | 6610 | 2024-12 |
+| [【素睦】请和这样的我恋爱吧](https://www.bilibili.com/video/BV1eFbd6QEjL) | 筱子 | 6421 | 2026-08 |
+| [【素睦/MAD】想念是会呼吸的痛，它活在我身上所有角落](https://www.bilibili.com/video/BV17HoXYZEc9) | 芋圆晓山糖 | 6412 | 2025-03 |
+| [【素睦】长崎素世竟然让睦子米管她叫妈妈？?](https://www.bilibili.com/video/BV1eSMezxEt2) | 长崎食素素 | 5997 | 2025-06 |
+| [乙女解剖 / 素睦](https://www.bilibili.com/video/BV1fHc4eiEQX) | 尾崎流夏 | 5662 | 2025-01 |
+| [【MYGO/素睦】长欺小睦04（初中篇完结）](https://www.bilibili.com/video/BV1rcxteTEfR) | 可憐可愛元氣君 | 5434 | 2024-09 |
+| [【素睦/MAD】倘若那天，把该说的话好好说。](https://www.bilibili.com/video/BV1DwhmzLEx5) | 月森真昼 | 5427 | 2025-08 |
+| [一口气看完素睦线但无双重人格版（自用）](https://www.bilibili.com/video/BV13xZnYfEJE) | 养菇工厂 | 5166 | 2025-03 |
+| [【Mygo/素睦】沉默专一的爱#后日谈](https://www.bilibili.com/video/BV1CkTxeREgY) | holyela | 4607 | 2024-06 |
+| [【MYGO Mujica/素睦】若小睦🥒👈😡你怎么这么自私！！！](https://www.bilibili.com/video/BV1BR3bztE1J) | 可憐可愛元氣君 | 4438 | 2025-07 |
+| [【kigurumi】还有“素睦”的故事！看完不笑算我输！](https://www.bilibili.com/video/BV1SxHa6cEGp) | 莫子kuku | 3986 | 2026-10 |
+| [【MYGO Mujica/素睦】哭包小睦的表白计划...?](https://www.bilibili.com/video/BV1X4goz4Epa) | 可憐可愛元氣君 | 3889 | 2025-06 |
+| [【素睦/全配音】我素世怎么能成为手控？不行不行！（上）](https://www.bilibili.com/video/BV16wtA62EUi) | H3C-周正 | 3674 | 2026-08 |
+| [【MyGO/素睦】一辈子不够爱你【若叶睦生贺】](https://www.bilibili.com/video/BV1CZcbeSEya) | 梦世琉璃 | 3642 | 2025-01 |
+| [【MYGO Ave Mujica/素睦】自制剧情（絮乱心情）](https://www.bilibili.com/video/BV1YzosYkE9m) | 一得个拉米星人 | 3597 | 2025-03 |
+| [【MYGO二创/素睦】不是友情，是本命！](https://www.bilibili.com/video/BV1bkAjeFEgw) | 素睦磕生磕死中 | 3515 | 2025-02 |
+| [【MyGO/素睦/AMV】其实我俩看起来蛮像一对](https://www.bilibili.com/video/BV1QUnRenEKr) | K丶岚希 | 3423 | 2024-08 |
+| [【MYGO二创/素睦】Ouroboros](https://www.bilibili.com/video/BV188Q6YKEBk) | 素睦磕生磕死中 | 3334 | 2025-03 |
+| [【素睦】我死去的前女友突然复活攻击我](https://www.bilibili.com/video/BV1Wn8RzpEYG) | Nagasaki-Mutsumi | 2531 | 2025-07 |
+| [【MYGO手书/素睦】ウェルテル](https://www.bilibili.com/video/BV1zDfUBUErq) | 葡萄汁达人 | 2508 | 2026-02 |
+| [【素睦/手书】根本不明白吧](https://www.bilibili.com/video/BV1Qtpk6YEsG) | 世1鼠 | 2361 | 2026-10 |
+| [【MYGO二创/素睦】最后一次拥抱](https://www.bilibili.com/video/BV1duXMYWEod) | 素睦磕生磕死中 | 2331 | 2025-03 |
+| [【MYGO/素睦】真相是假](https://www.bilibili.com/video/BV1yj2SYMExA) | 试试昵称可以几个字呀 | 2171 | 2024-10 |
+| [【Mygo/素睦】🥒清空/“是我爱的太蠢太过天真，才会把你的寂寞当作契合的灵魂”🥒](https://www.bilibili.com/video/BV1LbCPYQE4J) | 小日向彩羽01 | 2077 | 2024-12 |
+| [【素睦/MAD】我怀念的](https://www.bilibili.com/video/BV1NkFvewEWM) | 希罗加纳 | 2017 | 2025-02 |
+| [【素睦/MAD】我们好像在哪见过](https://www.bilibili.com/video/BV1y1NmeLEBk) | 希罗加纳 | 1999 | 2025-02 |
+| [『素睦向』“刀剑如梦”](https://www.bilibili.com/video/BV13jsA6xEKw) | 白露糖浆 | 1930 | 2026-11 |
+| [素睦原片Cut（自用）](https://www.bilibili.com/video/BV1MzdyYnEAw) | 丰川祥子OffciaI | 1919 | 2025-04 |
+| [【素睦素手书】浴槽とネオンテトラ/浴槽与霓虹灯鱼](https://www.bilibili.com/video/BV1vCXsYNEK6) | 月光海雾售卖机 | 1849 | 2025-03 |
+| [【MyGO/素睦AMV】“你怎么蠢到我喜欢你都不知道”](https://www.bilibili.com/video/BV127t1eKEdE) | palpapition | 1809 | 2024-09 |
+| [【素睦】假如crychic没有解散](https://www.bilibili.com/video/BV1PrhTz4EQ5) | Nagasaki-Mutsumi | 1773 | 2025-08 |
+| [【补档/Mygo/素睦】假如若叶睦真的长出了XX？！【5】](https://www.bilibili.com/video/BV1rLtR6ZEHx) | 南部天邪 | 1674 | 2026-09 |
+| [【MyGO/素睦AMV】雨一直下](https://www.bilibili.com/video/BV1CK421C7Lt) | notUNYwm | 1633 | 2024-02 |
+| [【素睦】托物](https://www.bilibili.com/video/BV1tAzyBqEae) | 巴念之才良 | 1572 | 2026-01 |
+| [【素睦/MAD】年少有为](https://www.bilibili.com/video/BV1GLxizuE7o) | 罐装龙眼树 | 962 | 2025-10 |
+| [【MyGO/素睦/MAD】《爱情买卖》全部 都是睦的错啊](https://www.bilibili.com/video/BV1kN411E7ts) | 月狼_萌 | 948 | 2023-10 |
+| [【MyGO/素睦/MAD】男二号](https://www.bilibili.com/video/BV1Zi421X7UE) | 虾_饺-_- | 692 | 2024-03 |
+| [「素睦/MAD」But I love you so](https://www.bilibili.com/video/BV1Jk3n6sE46) | 我独自引领时尚潮流 | 689 | 2026-07 |
+| [【素睦AMV·MyGO】睦黑化向·“你怎能辜负我的好意？”（《无人区玫瑰》）庆祝MyGO登陆邦邦！](https://www.bilibili.com/video/BV1fE421M7wa) | 秋庭樱 | 665 | 2024-04 |
+| [【素睦/Mad】“我还愿享受你的荒唐。”](https://www.bilibili.com/video/BV137JbzAERh) | GD_望潮 | 513 | 2025-05 |
+| [【自用】素睦片段·一秒不多剪](https://www.bilibili.com/video/BV1egogYKEJX) | 妳淚水的面積 | 510 | 2025-04 |
+| [“像没天赋的【演员】”素睦MAD](https://www.bilibili.com/video/BV16LrFBqERk) | 乐希是正确的 | 459 | 2026-01 |
+| [【MyGO/素睦】我们的失败](https://www.bilibili.com/video/BV1nhHA6NE7W) | Ciaofish | 450 | 2026-10 |
+| [【MyGO/素睦/误解向】下沙](https://www.bilibili.com/video/BV1LG411o7vJ) | 子沐ァ | 377 | 2023-09 |
+| [【Mygo素睦MAD】《太多》为了爱情我也放弃了soyo](https://www.bilibili.com/video/BV1JisUzJELP) | 可爱的蠢团子QWQ | 375 | 2025-10 |
+| [素睦AMV｜只有紧紧抱住，好让你不会就此破碎](https://www.bilibili.com/video/BV1fMsr6LE4r) | 小兢Kyou | 366 | 2026-11 |
+| [【MyGO｜素睦AMV】《一 无 SOYO》<一无所有>](https://www.bilibili.com/video/BV1Fm4y1K7EA) | 距离感压抑 | 308 | 2023-09 |
+| [【若叶睦中心向剪辑 ｜ 素睦】幻影。](https://www.bilibili.com/video/BV1RxwbevEfx) | 冬樹真奈 | 197 | 2025-01 |
+| [to wreck 素睦同人游戏手机端游玩教程](https://www.bilibili.com/video/BV1EWf3BkE19) | 对不起T | 176 | 2026-02 |
+| [坏女孩-素睦](https://www.bilibili.com/video/BV1e5466uECu) | 每天都在喜欢soyo | 161 | 2026-11 |
+| [【素睦/MAD】紫陽花の夜](https://www.bilibili.com/video/BV1jEPTeUEgr) | 都说了不想注册 | 156 | 2025-02 |
+
 - holyela《[【Mygo/素睦】沉默专一的爱](https://www.bilibili.com/video/BV1eZ421n7mj)》系列，共 3 集（累计 1.6 万播放，2024-04 至 2024-06；链接是播放最高的一集，各集见下方折叠）
 - UNK__《[【MyGO素睦/MAD】Bye Bye Baby Blue 再见，我蓝色的爱人 (MyGO×the other side of paradise)](https://www.bilibili.com/video/BV14Z421u7sg)》（2024-06）
 
@@ -441,49 +477,101 @@ soyo 是唯二看出来睦就是喜欢嘲讽，报复的人。所以她才带着
 
 @[/details]
 
-- **更多专栏（按阅读排）**：楚原狼_Official《[【MyGO!!!!!同人/爽世×睦/无糖养生】为何，你心中只有别人](https://www.bilibili.com/read/cv27409981)》（阅读 9930）；内田不会鸽《[【MyGo同人】【橘子】【素睦】遥不可及的她](https://www.bilibili.com/read/cv35591967)》（阅读 6206）；安晓乔小朋友《[【素睦】曾经我也想要一了百了](https://www.bilibili.com/read/cv28628563)》（阅读 3815）；零-死前的百物语《[【素睦】若叶睦的世界](https://www.bilibili.com/read/cv30693478)》（阅读 2443）；零-死前的百物语《[【素睦】长崎素世的世界](https://www.bilibili.com/read/cv31145812)》（阅读 2033）；sekaikaKumei尾声《[【mygo/素睦】永不凋谢的黄瓜花](https://www.bilibili.com/read/cv41487732)》（阅读 1676）；--绫地宁宁--《[【MyGO同人】素睦 Part 1.漫长的雨季](https://www.bilibili.com/read/cv27149673)》（阅读 1520）；岩崎_泉《[【mygo/素睦/汉化】短篇漫画三则](https://www.bilibili.com/read/cv31828017)》（阅读 1493）；沃罗涅日火炬《[【素睦】有你在的雪天。](https://www.bilibili.com/read/cv40756075)》（阅读 1480）；Uclancey《[［素睦］被爱妄想症（下）](https://www.bilibili.com/read/cv40096147)》（阅读 1396）；零-死前的百物语《[【素睦】世界的终结](https://www.bilibili.com/read/cv31957207)》（阅读 1333）；仙台葉月酱《[【素睦同人文】:与你一同堕入深渊，只为能留在你的身边](https://www.bilibili.com/read/cv26441236)》（阅读 1281）。
+**更多专栏**（按阅读排）
 
-@[details](另有 18 条，同样按阅读排)
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【MyGO!!!!!同人/爽世×睦/无糖养生】为何，你心中只有别人](https://www.bilibili.com/read/cv27409981) | 楚原狼_Official | 9930 |
+| [【MyGo同人】【橘子】【素睦】遥不可及的她](https://www.bilibili.com/read/cv35591967) | 内田不会鸽 | 6206 |
+| [【素睦】曾经我也想要一了百了](https://www.bilibili.com/read/cv28628563) | 安晓乔小朋友 | 3815 |
+| [【素睦】若叶睦的世界](https://www.bilibili.com/read/cv30693478) | 零-死前的百物语 | 2443 |
+| [【素睦】长崎素世的世界](https://www.bilibili.com/read/cv31145812) | 零-死前的百物语 | 2033 |
+| [【mygo/素睦】永不凋谢的黄瓜花](https://www.bilibili.com/read/cv41487732) | sekaikaKumei尾声 | 1676 |
+| [【MyGO同人】素睦 Part 1.漫长的雨季](https://www.bilibili.com/read/cv27149673) | --绫地宁宁-- | 1520 |
+| [【mygo/素睦/汉化】短篇漫画三则](https://www.bilibili.com/read/cv31828017) | 岩崎_泉 | 1493 |
+| [【素睦】有你在的雪天。](https://www.bilibili.com/read/cv40756075) | 沃罗涅日火炬 | 1480 |
+| [［素睦］被爱妄想症（下）](https://www.bilibili.com/read/cv40096147) | Uclancey | 1396 |
+| [【素睦】世界的终结](https://www.bilibili.com/read/cv31957207) | 零-死前的百物语 | 1333 |
+| [【素睦同人文】:与你一同堕入深渊，只为能留在你的身边](https://www.bilibili.com/read/cv26441236) | 仙台葉月酱 | 1281 |
 
-- 月森真昼《[关于「素睦/可惜没如果」你并不想知道的一切](https://www.bilibili.com/read/cv42855578)》（阅读 1261）
-- 岩崎_泉《[【素睦/同人/汉化】傲娇soyo（确信）短篇三则4](https://www.bilibili.com/read/cv32849917)》（阅读 1051）
-- La_Mizera_Mondo《[【素睦】微风初起时【短篇】](https://www.bilibili.com/read/cv41352601)》（阅读 951）
-- 散級天災《[【素睦】捆着我，绑着我](https://www.bilibili.com/read/cv39683091)》（阅读 832）
-- 拭去她的眼泪《[「素睦」「同人」「ooc致歉」爱与愧与厮守](https://www.bilibili.com/read/cv40195321)》（阅读 670）
-- 微明bot_《[【素睦】错电话（ooc致歉](https://www.bilibili.com/read/cv42590627)》（阅读 631）
-- Nagasaki-Mutsumi《[素睦在访谈里的扣糖](https://www.bilibili.com/read/cv43404084)》（阅读 461）
-- 无聊的人ccc《[【素睦】木偶小姐无法抗拒](https://www.bilibili.com/read/cv26253278)》（阅读 447）
-- AveMujica-若叶睦《[【素睦】睦：如果被发现和素世在贴身暧昧的话，月之森的学习生涯恐怕就要结束了罢](https://www.bilibili.com/read/cv43406822)》（阅读 432）
-- 沉墨染纸_《[【MYGO/素睦】无形的囚笼](https://www.bilibili.com/read/cv41827549)》（阅读 406）
-- 谁在耳边叫我的名《[一篇拧巴的关于素睦之间微妙情感的短文。](https://www.bilibili.com/read/cv53219480)》（阅读 396）
-- 漵冷《[【素睦】吻血](https://www.bilibili.com/read/cv33615016)》（阅读 392）
-- 夜粉豆儿《[（素睦）Mujica解散的一个月里，素世照顾小睦的黄瓜](https://www.bilibili.com/read/cv40982975)》（阅读 379）
-- 变成光守护suzuka桑《[【Mygo/素睦】残弹为零](https://www.bilibili.com/read/cv26243361)》（阅读 365）
-- 墨語_ひとりしゃべり《[【素睦】花庭之友（下）](https://www.bilibili.com/read/cv26570263)》（阅读 267）
-- 村头菌《[素睦/ 那日，鲜花依旧](https://www.bilibili.com/read/cv42765504)》（阅读 233）
-- 墨語_ひとりしゃべり《[【素睦】花庭之友（上）](https://www.bilibili.com/read/cv26570041)》（阅读 190）
-- 墨語_ひとりしゃべり《[【素睦】花庭之友（中）](https://www.bilibili.com/read/cv26570184)》（阅读 166）
+@[details](另有 18 条)
+
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [关于「素睦/可惜没如果」你并不想知道的一切](https://www.bilibili.com/read/cv42855578) | 月森真昼 | 1261 |
+| [【素睦/同人/汉化】傲娇soyo（确信）短篇三则4](https://www.bilibili.com/read/cv32849917) | 岩崎_泉 | 1051 |
+| [【素睦】微风初起时【短篇】](https://www.bilibili.com/read/cv41352601) | La_Mizera_Mondo | 951 |
+| [【素睦】捆着我，绑着我](https://www.bilibili.com/read/cv39683091) | 散級天災 | 832 |
+| [「素睦」「同人」「ooc致歉」爱与愧与厮守](https://www.bilibili.com/read/cv40195321) | 拭去她的眼泪 | 670 |
+| [【素睦】错电话（ooc致歉](https://www.bilibili.com/read/cv42590627) | 微明bot_ | 631 |
+| [素睦在访谈里的扣糖](https://www.bilibili.com/read/cv43404084) | Nagasaki-Mutsumi | 461 |
+| [【素睦】木偶小姐无法抗拒](https://www.bilibili.com/read/cv26253278) | 无聊的人ccc | 447 |
+| [【素睦】睦：如果被发现和素世在贴身暧昧的话，月之森的学习生涯恐怕就要结束了罢](https://www.bilibili.com/read/cv43406822) | AveMujica-若叶睦 | 432 |
+| [【MYGO/素睦】无形的囚笼](https://www.bilibili.com/read/cv41827549) | 沉墨染纸_ | 406 |
+| [一篇拧巴的关于素睦之间微妙情感的短文。](https://www.bilibili.com/read/cv53219480) | 谁在耳边叫我的名 | 396 |
+| [【素睦】吻血](https://www.bilibili.com/read/cv33615016) | 漵冷 | 392 |
+| [（素睦）Mujica解散的一个月里，素世照顾小睦的黄瓜](https://www.bilibili.com/read/cv40982975) | 夜粉豆儿 | 379 |
+| [【Mygo/素睦】残弹为零](https://www.bilibili.com/read/cv26243361) | 变成光守护suzuka桑 | 365 |
+| [【素睦】花庭之友（下）](https://www.bilibili.com/read/cv26570263) | 墨語_ひとりしゃべり | 267 |
+| [素睦/ 那日，鲜花依旧](https://www.bilibili.com/read/cv42765504) | 村头菌 | 233 |
+| [【素睦】花庭之友（上）](https://www.bilibili.com/read/cv26570041) | 墨語_ひとりしゃべり | 190 |
+| [【素睦】花庭之友（中）](https://www.bilibili.com/read/cv26570184) | 墨語_ひとりしゃべり | 166 |
 
 @[/details]
 
-- **更多 NGA 帖子（按发布时间排）**：《[【闲聊】幼年素睦](https://bbs.nga.cn/read.php?tid=44136759)》（图，2025-05）；《[【闲聊】怎么还有人急着帮素睦厨破防的](https://bbs.nga.cn/read.php?tid=43636771)》（讨论帖，2025-03）；《[【讨论】【感想】有一说一趁着大战问问大伙对mujica里面的素睦的看法](https://bbs.nga.cn/read.php?tid=43627225)》（讨论帖，2025-03）；《[素世对睦到底是怎么个情感](https://bbs.nga.cn/read.php?tid=43193240)》（讨论帖，2025-02）；《[【讨论】这个素睦断头饭怎么越吃越有](https://bbs.nga.cn/read.php?tid=43376401)》（讨论帖，2025-02）；《[【讨论】太奇怪了，按照前几集素世对睦的态度，感觉这里她没有理由拒绝重组ccc](https://bbs.nga.cn/read.php?tid=43397400)》（讨论帖，2025-02）；《[【Mujica】【Mygo】到现在也没搞懂睦和soyo之间的关系](https://bbs.nga.cn/read.php?tid=42948674)》（讨论帖，2025-01）；《[【mygo氵】素睦这cp人气为什么这么高](https://bbs.nga.cn/read.php?tid=39972107)》（讨论帖，2024-04）；《[【同人】 素世买谷 #素睦](https://bbs.nga.cn/read.php?tid=39593111)》（同人文，2024-03）；《[【同人】 【MyGO】【素睦？】大寒波](https://bbs.nga.cn/read.php?tid=38919218)》（同人文，2024-01）；《[(素睦)长崎素世摇曳的心](https://bbs.nga.cn/read.php?tid=38425866)》（同人文，约 7000 字，2023-11）；《[【素睦】【同人】【已完结】大危机！若叶睦买了安眠药？！](https://bbs.nga.cn/read.php?tid=38018527)》（同人文，约 3000 字，2023-10）。
+**更多 NGA 帖子**（按发布时间排）
 
-@[details](另有 8 条，同样按发布时间排)
+| 作品 | 日期 |
+|---|---|
+| [【闲聊】幼年素睦](https://bbs.nga.cn/read.php?tid=44136759)　图 | 2025-05 |
+| [【闲聊】怎么还有人急着帮素睦厨破防的](https://bbs.nga.cn/read.php?tid=43636771)　讨论帖 | 2025-03 |
+| [【讨论】【感想】有一说一趁着大战问问大伙对mujica里面的素睦的看法](https://bbs.nga.cn/read.php?tid=43627225)　讨论帖 | 2025-03 |
+| [素世对睦到底是怎么个情感](https://bbs.nga.cn/read.php?tid=43193240)　讨论帖 | 2025-02 |
+| [【讨论】这个素睦断头饭怎么越吃越有](https://bbs.nga.cn/read.php?tid=43376401)　讨论帖 | 2025-02 |
+| [【讨论】太奇怪了，按照前几集素世对睦的态度，感觉这里她没有理由拒绝重组ccc](https://bbs.nga.cn/read.php?tid=43397400)　讨论帖 | 2025-02 |
+| [【Mujica】【Mygo】到现在也没搞懂睦和soyo之间的关系](https://bbs.nga.cn/read.php?tid=42948674)　讨论帖 | 2025-01 |
+| [【mygo氵】素睦这cp人气为什么这么高](https://bbs.nga.cn/read.php?tid=39972107)　讨论帖 | 2024-04 |
+| [【同人】 素世买谷 #素睦](https://bbs.nga.cn/read.php?tid=39593111)　同人文 | 2024-03 |
+| [【同人】 【MyGO】【素睦？】大寒波](https://bbs.nga.cn/read.php?tid=38919218)　同人文 | 2024-01 |
+| [(素睦)长崎素世摇曳的心](https://bbs.nga.cn/read.php?tid=38425866)　同人文，约 7000 字 | 2023-11 |
+| [【素睦】【同人】【已完结】大危机！若叶睦买了安眠药？！](https://bbs.nga.cn/read.php?tid=38018527)　同人文，约 3000 字 | 2023-10 |
 
-- 《[素睦到底有几分真实？](https://bbs.nga.cn/read.php?tid=38038685)》（讨论帖，2023-10）
-- 《[【mygo】素睦山重水复总会柳暗花明](https://bbs.nga.cn/read.php?tid=37586918)》（解析，2023-09）
-- 《[【MyGO】哇吔，素睦的后劲好大](https://bbs.nga.cn/read.php?tid=37797266)》（讨论帖，2023-09）
-- 《[【mygo】从“信鸽困境”看素睦关系](https://bbs.nga.cn/read.php?tid=37839755)》（解析，2023-09）
-- 《[【My go】一口气看完了，素世和睦那段没咋看懂](https://bbs.nga.cn/read.php?tid=37847080)》（讨论帖，2023-09）
-- 《[【mygo】 结合新访谈重新看素睦的“决裂”](https://bbs.nga.cn/read.php?tid=37876970)》（解析，2023-09）
-- 《[【mygo】高举睦xsoyo大旗(战吧转载，原楼主同意)](https://bbs.nga.cn/read.php?tid=37359298)》（解析，2023-08）
-- 《[MyGO!!!!!12话的素睦党有一言不知当讲不当讲](https://bbs.nga.cn/read.php?tid=37572618)》（讨论帖，2023-08）
+@[details](另有 8 条)
+
+| 作品 | 日期 |
+|---|---|
+| [素睦到底有几分真实？](https://bbs.nga.cn/read.php?tid=38038685)　讨论帖 | 2023-10 |
+| [【mygo】素睦山重水复总会柳暗花明](https://bbs.nga.cn/read.php?tid=37586918)　解析 | 2023-09 |
+| [【MyGO】哇吔，素睦的后劲好大](https://bbs.nga.cn/read.php?tid=37797266)　讨论帖 | 2023-09 |
+| [【mygo】从“信鸽困境”看素睦关系](https://bbs.nga.cn/read.php?tid=37839755)　解析 | 2023-09 |
+| [【My go】一口气看完了，素世和睦那段没咋看懂](https://bbs.nga.cn/read.php?tid=37847080)　讨论帖 | 2023-09 |
+| [【mygo】 结合新访谈重新看素睦的“决裂”](https://bbs.nga.cn/read.php?tid=37876970)　解析 | 2023-09 |
+| [【mygo】高举睦xsoyo大旗(战吧转载，原楼主同意)](https://bbs.nga.cn/read.php?tid=37359298)　解析 | 2023-08 |
+| [MyGO!!!!!12话的素睦党有一言不知当讲不当讲](https://bbs.nga.cn/read.php?tid=37572618)　讨论帖 | 2023-08 |
 
 @[/details]
 
-- **更多贴吧帖子（按发布时间排）**：我好烦啊º-《[【素睦】七夕](https://tieba.baidu.com/p/9992024556)》（同人文，约 4000 字，2025-08）；慢慢来的深海之星《[【科幻】素睦十亿年🪐·初版](https://tieba.baidu.com/p/9615468664)》（同人文，约 4000 字，2025-04）；素睦不健全《[不健全的素睦日常](https://tieba.baidu.com/p/9648784711)》（同人文，约 3000 字，2025-04）；南淮十二刀《[聊聊素睦的关系性](https://tieba.baidu.com/p/9567539922)》（解析，2025-03）；第七十四点已知《[长崎素世暴揍若叶睦](https://tieba.baidu.com/p/9174458449)》（同人文，约 2500 字，2024-09）；约瑟夫_末影子《[【素睦】冬日的整蛊](https://tieba.baidu.com/p/8987436424)》（同人文，约 3000 字，2024-04）；特别铃鹿✨《[世睦以待（素睦同人）](https://tieba.baidu.com/p/8592694645)》（同人文，约 8000 字，2023-09）；白羽橦《[素睦，略见复活端倪](https://tieba.baidu.com/p/9456317965)》（解析）。
+**更多贴吧帖子**（按发布时间排）
 
-- **更多 B 站动态（按发布时间排）**：timactone《[【素睦】弦上神明](https://www.bilibili.com/opus/1073852239033925634)》（同人文，约 1.4 万 字，2025-06）；花烟的里梦《[一些关于素睦的片段](https://www.bilibili.com/opus/1031953067844567049)》（同人文，约 1670 字，2025-02）；羽藤まい《[关于素睦](https://www.bilibili.com/opus/865839061562032133)》（解析，2023-11）；moon3779《[转载素睦同人文](https://www.bilibili.com/opus/845975576538775577)》（同人文，约 5881 字，2023-09）。
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [【素睦】七夕](https://tieba.baidu.com/p/9992024556)　同人文，约 4000 字 | 我好烦啊º- | 2025-08 |
+| [【科幻】素睦十亿年🪐·初版](https://tieba.baidu.com/p/9615468664)　同人文，约 4000 字 | 慢慢来的深海之星 | 2025-04 |
+| [不健全的素睦日常](https://tieba.baidu.com/p/9648784711)　同人文，约 3000 字 | 素睦不健全 | 2025-04 |
+| [聊聊素睦的关系性](https://tieba.baidu.com/p/9567539922)　解析 | 南淮十二刀 | 2025-03 |
+| [长崎素世暴揍若叶睦](https://tieba.baidu.com/p/9174458449)　同人文，约 2500 字 | 第七十四点已知 | 2024-09 |
+| [【素睦】冬日的整蛊](https://tieba.baidu.com/p/8987436424)　同人文，约 3000 字 | 约瑟夫_末影子 | 2024-04 |
+| [世睦以待（素睦同人）](https://tieba.baidu.com/p/8592694645)　同人文，约 8000 字 | 特别铃鹿✨ | 2023-09 |
+| [素睦，略见复活端倪](https://tieba.baidu.com/p/9456317965)　解析 | 白羽橦 |  |
+
+**更多 B 站动态**（按发布时间排）
+
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [【素睦】弦上神明](https://www.bilibili.com/opus/1073852239033925634)　同人文，约 1.4 万 字 | timactone | 2025-06 |
+| [一些关于素睦的片段](https://www.bilibili.com/opus/1031953067844567049)　同人文，约 1670 字 | 花烟的里梦 | 2025-02 |
+| [关于素睦](https://www.bilibili.com/opus/865839061562032133)　解析 | 羽藤まい | 2023-11 |
+| [转载素睦同人文](https://www.bilibili.com/opus/845975576538775577)　同人文，约 5881 字 | moon3779 | 2023-09 |
 
 ---
 

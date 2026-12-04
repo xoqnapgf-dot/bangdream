@@ -93,7 +93,11 @@ NGA 上也有人不买账。2024 年 12 月企划综合讨论楼里有人说「�
 
 ## 五、作品推荐
 
-- **绘画**：《[网不红型高松灯](https://www.bilibili.com/video/BV1Hvu46iE3n)》（无敌仓库大王，8782 播放）、《[喵灯](https://www.bilibili.com/video/BV15NsZzaEBc)》（大爱苍蓝AC）、《[安能辨我是灯喵](https://www.bilibili.com/video/BV1gZYR6ZEjm)》（忆夢desu）
+**绘画**
+
+- 《[网不红型高松灯](https://www.bilibili.com/video/BV1Hvu46iE3n)》（无敌仓库大王，8782 播放）
+- 《[喵灯](https://www.bilibili.com/video/BV15NsZzaEBc)》（大爱苍蓝AC）
+- 《[安能辨我是灯喵](https://www.bilibili.com/video/BV1gZYR6ZEjm)》（忆夢desu）
 - **pixiv**：fayraメロンパン《にゃむとも》（https://www.pixiv.net/artworks/125541452 ，图上写着「哦呀～是 sakiko 在意的孩子呢」）
 - 若麦在前的写法见《若麦x灯.md》。
 

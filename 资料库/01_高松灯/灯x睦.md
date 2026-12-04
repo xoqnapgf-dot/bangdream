@@ -160,12 +160,27 @@ mikanayuip 的 CP 论给这一段的标题是「口下手ブラザーズ」（�
 - NGA《[同人][mygo] 灯睦相声》：灯和睦站在 livehouse 的台上说相声，灯说「说起来，睦同学的父亲好像是搞笑艺人来着」，睦说「没办法搞笑艺人的命运就是这样」，一路说到睦想去 MyGO!!!!! 迷路迷一辈子（tid=38788938，2023 年 12 月，六段，贴出了四段）。
 - NGA 安科《[安科][同人][MYGO][已完结] 如果说 CRYCHIC 和平解散的话…………》（tid=39582158）第 1310 页有一段灯和睦：睦躺在灯的膝盖上，问「灯，你为什么要主动地跟我打招呼还有照顾我」，灯说「只是这样的原因，我就决定好好照顾你了，完全没有什么高尚的理由」，又说「愿意去逼迫自己做出改变的睦你……很了不起啊」；睦说「只是想这么做而已，能让我稍微抱一下嘛」，灯说「当然可以的」。这是长篇群像安科里的一段，灯是照顾人的一边。
 - 贴吧《【MyGO!!!!!三周年二创（灯睦灯）（文字）】》（mygo 吧，2025 年 5 月，搬运自 LOFTER《人偶也配拥有爱情吗？》，约 1.3 万字），见《睦x灯.md》。
-- pixiv：eucalyptus《Untitled》（https://www.pixiv.net/artworks/147763320 ）、《mutsutomo》（https://www.pixiv.net/artworks/141287461 ）；広肉ル《病んでますわ初華》（https://www.pixiv.net/artworks/127893022 ）。
+
+**pixiv**
+
+- eucalyptus《Untitled》（https://www.pixiv.net/artworks/147763320 ）
+- 《mutsutomo》（https://www.pixiv.net/artworks/141287461 ）
+- 広肉ル《病んでますわ初華》（https://www.pixiv.net/artworks/127893022 ）
 - 文：《【灯睦纯爱】一场普通的约会》（邦多利怀孕吧，2024-02）。
 
 - **更多专栏（按阅读排）**：不碎的艾露猫《[若叶睦和高松灯关系的考察](https://www.bilibili.com/read/cv40162196)》（阅读 1356）；青灯green《[蓝色太阳——高松灯、若叶睦六一研读](https://www.bilibili.com/read/cv41869681)》（阅读 407）。
 
-- **更多 B 站视频（按播放排）**：声望1《[谁来分析一下灯睦对话](https://www.bilibili.com/video/BV1pgTBz1Eza)》（1888 播放，2025-06）；春日殘息將影《[灯睦](https://www.bilibili.com/video/BV1oCE86FEAy)》系列，共 3 集（累计 1441 播放，2026-05 至 2026-06；链接是播放最高的一集，各集见下方折叠）；喷子战士《[灯睦游玩半条命模组](https://www.bilibili.com/video/BV1fFN46REfp)》（445 播放，2026-07）；破碎若叶睦《[灯睦牵手](https://www.bilibili.com/video/BV1BLE46QEkH)》（181 播放，2026-06）；绯澜天井下《[若叶睦塔#单品 3-5 这也有灯睦看的啊，灯睦对吗，对的对的](https://www.bilibili.com/video/BV1A34zzYECM)》（111 播放，2025-10）；薄yu《[灯灯睦睦](https://www.bilibili.com/video/BV1fd8H6uENW)》（63 播放，2026-08）。
+**更多 B 站视频**（按播放排）
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [谁来分析一下灯睦对话](https://www.bilibili.com/video/BV1pgTBz1Eza) | 声望1 | 1888 | 2025-06 |
+| [灯睦游玩半条命模组](https://www.bilibili.com/video/BV1fFN46REfp) | 喷子战士 | 445 | 2026-07 |
+| [灯睦牵手](https://www.bilibili.com/video/BV1BLE46QEkH) | 破碎若叶睦 | 181 | 2026-06 |
+| [若叶睦塔#单品 3-5 这也有灯睦看的啊，灯睦对吗，对的对的](https://www.bilibili.com/video/BV1A34zzYECM) | 绯澜天井下 | 111 | 2025-10 |
+| [灯灯睦睦](https://www.bilibili.com/video/BV1fd8H6uENW) | 薄yu | 63 | 2026-08 |
+
+- 春日殘息將影《[灯睦](https://www.bilibili.com/video/BV1oCE86FEAy)》系列，共 3 集（累计 1441 播放，2026-05 至 2026-06；链接是播放最高的一集，各集见下方折叠）
 
 @[details](《灯睦》各集链接，共 3 集)
 

@@ -53,8 +53,19 @@ Ave Mujica 第 9 话，主动的又是初华。她用 uika_winwing 的账号给�
 
 ## 三、作品推荐
 
-- **pixiv「ういあの」**：Chaaarity《愛音×初華》（https://www.pixiv.net/artworks/129054536 ）、情理叶《【request】ういあの》、zura《爱爱的初》、ヴァン《愛音と初華》。
-- **B 站**：《我这样的画风真的有人看吗 初华×爱音》（Chaaarity_，BV13S416DEk1）、《【mujica/爱初】初见爱 如果爱音捡到"失恋"的初华》系列（风待八舞的监护人，BV1Q6ATezEfc）、《【爱音/初华】不要相信T氏的话》（颂乐虹夏，BV1xwiyB4EmN，12 万播放）、《【Mygo/爱初】初华的爱堕路程》（许我再相依，BV1b2WUeuEd1，6 万播放）。
+**pixiv「ういあの」**
+
+- Chaaarity《愛音×初華》（https://www.pixiv.net/artworks/129054536 ）
+- 情理叶《【request】ういあの》
+- zura《爱爱的初》
+- ヴァン《愛音と初華》
+
+**B 站**
+
+- 《我这样的画风真的有人看吗 初华×爱音》（Chaaarity_，BV13S416DEk1）
+- 《【mujica/爱初】初见爱 如果爱音捡到"失恋"的初华》系列（风待八舞的监护人，BV1Q6ATezEfc）
+- 《【爱音/初华】不要相信T氏的话》（颂乐虹夏，BV1xwiyB4EmN，12 万播放）
+- 《【Mygo/爱初】初华的爱堕路程》（许我再相依，BV1b2WUeuEd1，6 万播放）
 
 - **初华主动**：《拜托了，爱音 让我忘记一切吧......》（Geez-寄子，BV1kWZ9YuExq，23 万播放），评论区「近期有谣言说初华大人炒粉，我申明一下，这不是谣言」；《【爱初】少女炸梦之旅＃1 初华把睦扔下楼梯后，回溯了？》（绿草如茵的丰茵，BV1zZpy6DEL2）。
 - **梗**：《【MEME】爱音届到了偶像姐姐！》（_C_P_R_，BV17FR8YoEJH）；《来点爱初怎么样？》（小祥葬花吟，BV1KsnGz7EMC）。

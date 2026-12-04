@@ -124,7 +124,14 @@ NGA 有一帖专门搬了贴吧的统计（tid 43222039，2025-02-07）：「爱
 
 @[bilibili](BV1cWd6BsEem "[爱希]哈基希假扮凑粉毛粉丝，只为让她多练吉他 · 作者：i5-12400F")
 
-- **pixiv「たきあの」**：coldcat.《mygo》（https://www.pixiv.net/artworks/116896171 ）、patch《anontaki , anon》、TannyV《Taki and Anon》（https://www.pixiv.net/artworks/110371569 ）、みどり《ｱﾉﾝ》、ユリナメクジ《そのつもりでいて🎸🥁》、Pesirxy《たきあの》。
+**pixiv「たきあの」**
+
+- coldcat.《mygo》（https://www.pixiv.net/artworks/116896171 ）
+- patch《anontaki , anon》
+- TannyV《Taki and Anon》（https://www.pixiv.net/artworks/110371569 ）
+- みどり《ｱﾉﾝ》
+- ユリナメクジ《そのつもりでいて🎸🥁》
+- Pesirxy《たきあの》
 - **B 站**：《[爱希]哈基希假扮凑粉毛粉丝，只为让她多练吉他》（i5-12400F，BV1cWd6BsEem）、《【爱希】傲娇攻略指南》（此心亦有远方，BV1g99XBvE6h）。
 
 更多见《爱音x立希.md》。

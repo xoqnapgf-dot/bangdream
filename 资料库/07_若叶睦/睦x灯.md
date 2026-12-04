@@ -135,8 +135,17 @@ NGA《访谈和睦有关的部分的合集》（tid 43674163）整理翻译了�
 
 @[bilibili](BV1Ar3jegEEE "【MyGO误解向/灯睦】我好想你 · 作者：罐装雪梨汁")
 
-- **MAD / 手书**：《【MyGO/睦灯】领先一切版本的cp，睦灯系DISCO【描改手书】》（四十瓶盖_深空旷野，BV1JC4y1V7GE，评论区「青梅竹马和天降跑了，大祥老师输麻了」）、《【MyGO误解向/灯睦】我好想你》（罐装雪梨汁，BV1Ar3jegEEE，简介「原作 0 交流，非常难剪……暂且称为电波小动物组吧！希望 Avemujica 两位可以大卖」，评论区「小蝴蝶落在一朵黄瓜花上，好的我吃！」）、《【睦灯/误解向】一样的月光》（腻木木木木木，BV1fCUqBtEUX）
-- **WebGal**：《【灯睦】我们一起弄糟吧》（绿草如茵的丰茵，BV1KQHh6sEwc，评论区「感觉 up 笔下的两个不会说话但用行动温暖他人的宝宝活过来了一样」）、《【mygo同人/灯睦】静默的回响》（南羽乗り・八封久川，BV14RB6BHEJ2，原文在 LOFTER，评论区「我滴妈呀，超冷门 cp，不容易啊」）、《【灯睦（莫）/温馨向】小企鹅和她的黄瓜小玩伴》（杀手安和昴，BV1QV3D6dEmS）
+**MAD / 手书**
+
+- 《【MyGO/睦灯】领先一切版本的cp，睦灯系DISCO【描改手书】》（四十瓶盖_深空旷野，BV1JC4y1V7GE，评论区「青梅竹马和天降跑了，大祥老师输麻了」）
+- 《【MyGO误解向/灯睦】我好想你》（罐装雪梨汁，BV1Ar3jegEEE，简介「原作 0 交流，非常难剪……暂且称为电波小动物组吧！希望 Avemujica 两位可以大卖」，评论区「小蝴蝶落在一朵黄瓜花上，好的我吃！」）
+- 《【睦灯/误解向】一样的月光》（腻木木木木木，BV1fCUqBtEUX）
+
+**WebGal**
+
+- 《【灯睦】我们一起弄糟吧》（绿草如茵的丰茵，BV1KQHh6sEwc，评论区「感觉 up 笔下的两个不会说话但用行动温暖他人的宝宝活过来了一样」）
+- 《【mygo同人/灯睦】静默的回响》（南羽乗り・八封久川，BV14RB6BHEJ2，原文在 LOFTER，评论区「我滴妈呀，超冷门 cp，不容易啊」）
+- 《【灯睦（莫）/温馨向】小企鹅和她的黄瓜小玩伴》（杀手安和昴，BV1QV3D6dEmS）
 - **MMD**：《灯与睦的【恋爱循环】MMD》（Kobayakawa秀秋，BV1McUwB3Ekt，评论区「灯睦是好的」）
 - **切片**：《【MyGO!!!!!/剧情切片】睦灯睦相关》（大狗嚼嚼嚼2181，BV1FKpJzhEAq）
 
@@ -148,10 +157,23 @@ pixiv「ともむつ」下收藏最多的是広肉ル《病んでますわ初華
 
 ### 5.3 文
 
-- 贴吧：《【灯睦纯爱】一场普通的约会》（邦多利怀孕吧，2024-02）、《灵魂互换，但是睦灯》（mygo 吧，2024-02）、《【MyGO!!!!!三周年二创（灯睦灯）（文字）】》（mygo 吧，2025-05，搬运自 LOFTER 同名文《人偶也配拥有爱情吗？》，约 1.3 万字）
+**贴吧**
+
+- 《【灯睦纯爱】一场普通的约会》（邦多利怀孕吧，2024-02）
+- 《灵魂互换，但是睦灯》（mygo 吧，2024-02）
+- 《【MyGO!!!!!三周年二创（灯睦灯）（文字）】》（mygo 吧，2025-05，搬运自 LOFTER 同名文《人偶也配拥有爱情吗？》，约 1.3 万字）
 - LOFTER：南羽乗り・八封久川《静默的回响》
 
-- **更多 B 站视频（按播放排）**：木叶若叶木《[睦灯tv之拍拍灯](https://www.bilibili.com/video/BV1Mch3z3EjW)》（2951 播放，2025-08）；混的入野睦《[睦灯在河边捡石头](https://www.bilibili.com/video/BV1oS3R6mEoq)》（1020 播放，2026-08）；还不能够马匹《[【mygo × mujica/睦灯中心】如果表达注定被误解……「mirage voyage」](https://www.bilibili.com/video/BV1pMFAeNEwm)》（609 播放，2025-01）；风云之巅X《[【睦灯/MAD/样young】“我怎么变这样，变得这样倔强”](https://www.bilibili.com/video/BV1EFR8YoEse)》（600 播放，2025-03）；TYYyaiwj《[【睦灯】黄瓜，石头。](https://www.bilibili.com/video/BV19ssp6DEVR)》（497 播放，2026-11）；伤心的圣柏《[睦灯棉花娃娃梦核](https://www.bilibili.com/video/BV1F7VR64ES9)》（90 播放，2026-06）。
+**更多 B 站视频**（按播放排）
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [睦灯tv之拍拍灯](https://www.bilibili.com/video/BV1Mch3z3EjW) | 木叶若叶木 | 2951 | 2025-08 |
+| [睦灯在河边捡石头](https://www.bilibili.com/video/BV1oS3R6mEoq) | 混的入野睦 | 1020 | 2026-08 |
+| [【mygo × mujica/睦灯中心】如果表达注定被误解……「mirage voyage」](https://www.bilibili.com/video/BV1pMFAeNEwm) | 还不能够马匹 | 609 | 2025-01 |
+| [【睦灯/MAD/样young】“我怎么变这样，变得这样倔强”](https://www.bilibili.com/video/BV1EFR8YoEse) | 风云之巅X | 600 | 2025-03 |
+| [【睦灯】黄瓜，石头。](https://www.bilibili.com/video/BV19ssp6DEVR) | TYYyaiwj | 497 | 2026-11 |
+| [睦灯棉花娃娃梦核](https://www.bilibili.com/video/BV1F7VR64ES9) | 伤心的圣柏 | 90 | 2026-06 |
 
 - **更多专栏（按阅读排）**：TYYyaiwj《[【睦灯】黄瓜，石头。](https://www.bilibili.com/read/cv53904464)》（阅读 83）。
 

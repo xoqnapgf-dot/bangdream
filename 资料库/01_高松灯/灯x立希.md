@@ -353,7 +353,12 @@ PTT 在 2025 年 9 月有人把「活动上下篇」五人的卡面剧情整理�
 - 《[【灯希/Mygo】#5 雨过天晴？](https://www.bilibili.com/video/BV1rwZCYCEdP)》（白崎桜，约 2.1 万播放）。
 - 《[【灯希/搞笑向】立希要向灯表白？！](https://www.bilibili.com/video/BV1geRBYiEXH)》（今昔幻想17，约 1.3 万播放）。
 - 《[【灯希/HE】立希讨厌灯？](https://www.bilibili.com/video/BV13MkxBwEQv)》（贝壳雪花，WebGal，约 6400 播放）；《[［Mygo/灯希］高松灯想要变开朗](https://www.bilibili.com/video/BV1Ld6nYtEk9)》（栞那明月，WebGal，恋爱养成形式）。
-- AI 声线翻唱：《[【AI椎名立希&AI高松灯】有点甜](https://www.bilibili.com/video/BV1J7421f7Zw)》（zwq0016，约 2900 播放，为林鼓子（立希的声优）庆生的视频，汪苏泷&BY2 原曲）、《[【ai灯希】《纸短情长》](https://www.bilibili.com/video/BV1YShJ6bEU1)》（CameHia，约 800 播放，烟把儿乐队原曲）、《[AI灯希-陪你度过漫长岁月(R&L)](https://www.bilibili.com/video/BV1ZMAzzcEFm)》（SAKIRUY，陈奕迅原曲，画面取自另一位 UP 的视频）。
+
+**AI 声线翻唱**
+
+- 《[【AI椎名立希&AI高松灯】有点甜](https://www.bilibili.com/video/BV1J7421f7Zw)》（zwq0016，约 2900 播放，为林鼓子（立希的声优）庆生的视频，汪苏泷&BY2 原曲）
+- 《[【ai灯希】《纸短情长》](https://www.bilibili.com/video/BV1YShJ6bEU1)》（CameHia，约 800 播放，烟把儿乐队原曲）
+- 《[AI灯希-陪你度过漫长岁月(R&L)](https://www.bilibili.com/video/BV1ZMAzzcEFm)》（SAKIRUY，陈奕迅原曲，画面取自另一位 UP 的视频）
 - 《[【灯希带你重走陇海-兰新线】铁道唱歌·陆桥通道篇](https://www.bilibili.com/video/BV1CHLt6dEvP)》（这个昵称不可能违规，约 2.8 万播放）：用 Suno 作曲，改编自铁道唱歌，简介里写了自己家乡与求学路上的铁路。
 - 《[MyGO灯希二创/光，永恒，爱](https://www.bilibili.com/video/BV1WDtszYE8D)》（高松灯的读书频道，约 21 分钟，约 9400 播放）：剧情向，简介感谢了帮忙写文案、画图绘、想 AI 分镜和填词的几位朋友。《[灯希的睡前小剧场](https://www.bilibili.com/video/BV1GpYQzNEtx)》（汉斯の日常，54 秒，棉花娃娃，标了 AI）。
 - 《[邦邦2024情人节对话：灯希](https://www.bilibili.com/video/BV14x4y1v7pE)》（北极暖水港，WebGal 复现），简介是「邦多利情人节活动，灯和立希的特殊对话」。
@@ -372,7 +377,13 @@ PTT 在 2025 年 9 月有人把「活动上下篇」五人的卡面剧情整理�
 
 ![灯与立希 · Lemtun《灯希！》（pixiv）](https://embed.pixiv.net/artwork.php?illust_id=130635810 "pixiv · Lemtun《灯希！》")
 
-- **pixiv「ともたき」**：二狗子茶壶BRH《🐧🐧🐧🐧🐧》（2700 多收藏，https://www.pixiv.net/artworks/124528388 ）、AL光《立希生贺》、Raito 的「Taki x Tomori」系列、み〜ここ《ともたき→たきとも》（https://www.pixiv.net/artworks/120866885 ）、Lemtun《灯希！》（https://www.pixiv.net/artworks/130635810 ）、枫悟《灯希》（https://www.pixiv.net/artworks/133402598 ，临摹 Ave Mujica 第 5 话天桥那一幕）。
+**pixiv「ともたき」**
+
+- 二狗子茶壶BRH《🐧🐧🐧🐧🐧》（2700 多收藏，https://www.pixiv.net/artworks/124528388 ）
+- AL光《立希生贺》、Raito 的「Taki x Tomori」系列
+- み〜ここ《ともたき→たきとも》（https://www.pixiv.net/artworks/120866885 ）
+- Lemtun《灯希！》（https://www.pixiv.net/artworks/130635810 ）
+- 枫悟《灯希》（https://www.pixiv.net/artworks/133402598 ，临摹 Ave Mujica 第 5 话天桥那一幕）
 - **贴吧**：《【二创】灯、立希和兼职》（2024-09）。
 - **接力**：2025 年 8 月 9 日立希生日，PTT 那篇生贺集里写了灯希的大型同人接力「希曲灯词酒一杯」：Raito 画封面，总长 84 小时，三天，在推特上搜这个标题可以找到。同一篇里「灯希」分区还收了 otaku__5252 和 lemtun1 两位的推特图。
 
@@ -380,95 +391,135 @@ PTT 在 2025 年 9 月有人把「活动上下篇」五人的卡面剧情整理�
 
 - **八雲遙《音緣限》**：巴哈姆特创作大厅，其一到其七加《尾聲》，标题都带【燈希】，收在作者的《迷子夢》资料夹里，PTT 上也有转载。《尾聲》写二十一岁的立希为了参加姐姐的婚礼回到东京，饭局上从海铃那里得知 RiNG 要歇业了，餐厅隔壁的书店门口摆着「芥川賞得主——高松燈！」的书。
 - **stacy《何が僕にできるか分からないけれど》**（[pixiv 小说](https://www.pixiv.net/novel/show.php?id=20562636)），B 站专栏有優木そら的汉化《[虽然不知道什么是我能做到的](https://www.bilibili.com/read/cv27865108)》（2023 年 11 月，约 1.7 万字），译者注明「因为是比较早的文章，所以有些设定可能和官方的有出入」，第一人称是立希。
-- **B 站专栏**：小良U-Bird-《[紫丁花](https://www.bilibili.com/read/cv44295075)》（2025 年 12 月）、雨旋_Yusen《[心难言](https://www.bilibili.com/read/cv40338412)》（2025 年 1 月）、楹莓_优门《[余爱 #6.5](https://www.bilibili.com/read/cv41904035)》（开头注明剧情以 Ave Mujica 第 7 集为衍生）、三枝提子《[【鼓手余命十日谭】灯希线——蝉和蟋蟀的故事](https://www.bilibili.com/read/cv40000628)》。
+
+**B 站专栏**
+
+- 小良U-Bird-《[紫丁花](https://www.bilibili.com/read/cv44295075)》（2025 年 12 月）
+- 雨旋_Yusen《[心难言](https://www.bilibili.com/read/cv40338412)》（2025 年 1 月）
+- 楹莓_优门《[余爱 #6.5](https://www.bilibili.com/read/cv41904035)》（开头注明剧情以 Ave Mujica 第 7 集为衍生）
+- 三枝提子《[【鼓手余命十日谭】灯希线——蝉和蟋蟀的故事](https://www.bilibili.com/read/cv40000628)》
 - **贴吧**：《【同人文/灯希】微光》（2024 年）。
 
 更多见《立希x灯.md》。
 
-- **更多 B 站视频（按播放排）**：Sennyuki风早千雪《[【崩坏3】灯姐的最后一舞！全流程细节语音讲解！简单好抄！灯希丽轻取官服红莲542扰动火伤梅比乌斯783&814&738分！](https://www.bilibili.com/video/BV1ge8g6REgC)》（2 万播放，2026-08）；千早上飞《[（灯希）灯的ASMR](https://www.bilibili.com/video/BV12uEWzuEdZ)》（1.5 万播放，2025-05）；未亡人余辰《[【灯希】立希怎么变成石头了？！](https://www.bilibili.com/video/BV1Bsjn6eEjL)》（1.2 万播放，2026-06）；魔法少女神川极乐《[【MyGO!!!/灯希？】椎名立希与被霸凌的高松灯](https://www.bilibili.com/video/BV1Y8nFzsE2Y)》（1 万播放，2025-09）；椎名立希的熊猫壁纸《[【MyGO/灯希】你唇边的色彩](https://www.bilibili.com/video/BV1vXSGYfEd7)》（8303 播放，2024-10）；无法访问em《[【灯希翻唱】【进步的小曲】《牡丹亭DJ》“为利禄为功名”](https://www.bilibili.com/video/BV1A1ph6pE38)》（7004 播放，2026-10）；千早家爱音《[【灯希】雪夜望灯——不言的残响](https://www.bilibili.com/video/BV1GzjRzAEPH)》（5964 播放，2025-05）；soyorin不熬夜《[崩铁疑似出现灯希组合](https://www.bilibili.com/video/BV1acyZYeET2)》（5886 播放，2024-10）；高松灯的读书频道《[【MyGO/灯希】灯希恋爱手书](https://www.bilibili.com/video/BV1isEdzEEtr)》（5138 播放，2025-05）；小柴老师丿《[【灯希】【骑士与诗篇】](https://www.bilibili.com/video/BV1BMuWzqEVn)》（4343 播放，2025-07）；疯芝乐麻《[【灯希灯】别用本人真事写同人啊！](https://www.bilibili.com/video/BV1b7Ma68EY1)》（3803 播放，2026-07）；泽子超乖巧《[！？灯希？！](https://www.bilibili.com/video/BV1mv7T6VEPg)》（3791 播放，2026-06）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 65 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【崩坏3】灯姐的最后一舞！全流程细节语音讲解！简单好抄！灯希丽轻取官服红莲542扰动火伤梅比乌斯783&814&738分！](https://www.bilibili.com/video/BV1ge8g6REgC) | Sennyuki风早千雪 | 2 万 | 2026-08 |
+| [（灯希）灯的ASMR](https://www.bilibili.com/video/BV12uEWzuEdZ) | 千早上飞 | 1.5 万 | 2025-05 |
+| [【灯希】立希怎么变成石头了？！](https://www.bilibili.com/video/BV1Bsjn6eEjL) | 未亡人余辰 | 1.2 万 | 2026-06 |
+| [【MyGO!!!/灯希？】椎名立希与被霸凌的高松灯](https://www.bilibili.com/video/BV1Y8nFzsE2Y) | 魔法少女神川极乐 | 1 万 | 2025-09 |
+| [【MyGO/灯希】你唇边的色彩](https://www.bilibili.com/video/BV1vXSGYfEd7) | 椎名立希的熊猫壁纸 | 8303 | 2024-10 |
+| [【灯希翻唱】【进步的小曲】《牡丹亭DJ》“为利禄为功名”](https://www.bilibili.com/video/BV1A1ph6pE38) | 无法访问em | 7004 | 2026-10 |
+| [【灯希】雪夜望灯——不言的残响](https://www.bilibili.com/video/BV1GzjRzAEPH) | 千早家爱音 | 5964 | 2025-05 |
+| [崩铁疑似出现灯希组合](https://www.bilibili.com/video/BV1acyZYeET2) | soyorin不熬夜 | 5886 | 2024-10 |
+| [【MyGO/灯希】灯希恋爱手书](https://www.bilibili.com/video/BV1isEdzEEtr) | 高松灯的读书频道 | 5138 | 2025-05 |
+| [【灯希】【骑士与诗篇】](https://www.bilibili.com/video/BV1BMuWzqEVn) | 小柴老师丿 | 4343 | 2025-07 |
+| [【灯希灯】别用本人真事写同人啊！](https://www.bilibili.com/video/BV1b7Ma68EY1) | 疯芝乐麻 | 3803 | 2026-07 |
+| [！？灯希？！](https://www.bilibili.com/video/BV1mv7T6VEPg) | 泽子超乖巧 | 3791 | 2026-06 |
 
-- MikhailVedder《[【立希生贺/灯希纯糖】八月九日，鼓槌停摆的晴空#1完](https://www.bilibili.com/video/BV1Qi8xzUEJY)》（3535 播放，2025-08）
-- 发癫Nemo《[【灯希/填词】《奔赴星空》“你落在了星空也落在我心中”](https://www.bilibili.com/video/BV1mBHbzvEqZ)》（3371 播放，2025-10）
-- 華蓮社Official《[【MyGO/灯希】是的! 我们恋爱了！](https://www.bilibili.com/video/BV19W6GBdEz7)》（3298 播放，2026-01）
-- 波波不自闭《[【MyGO/灯希】椎名立希万圣节想告白](https://www.bilibili.com/video/BV116SUYCERU)》（3109 播放，2024-11）
-- cosAsinBtanC《[【灯希】灯听说这能让立希放松下来...](https://www.bilibili.com/video/BV13tY9zzEUd)》（2642 播放，2025-08）
-- 铸币大头sensei《[灯希 对话](https://www.bilibili.com/video/BV1yR3vzQEmh)》（2402 播放，2025-07）
-- 千早上飞《[（灯希）熬夜被灯发现的立希](https://www.bilibili.com/video/BV1MsMfzSExs)》（2370 播放，2025-07）
-- W-12490《[MYGO潜兵第六回 上（全配音剧场版）：即便如此【灯希篇】](https://www.bilibili.com/video/BV1D5dYB7Ej9)》（2327 播放，2026-04）
-- 牛奶糖233《[【⚠️灯希cp向】你怎么会觉得我要离开你？](https://www.bilibili.com/video/BV1irJ166EPi)》（2324 播放，2026-10）
-- 千早上飞《[（灯希）情歌](https://www.bilibili.com/video/BV1d3QfYcEzP)》（2315 播放，2025-03）
-- 夜幕初升-Mila《[(灯希手书)恋爱裁判](https://www.bilibili.com/video/BV1NBAnzfE43)》（2190 播放，2026-03）
-- cosAsinBtanC《[【灯希】自溜灯希双人舞](https://www.bilibili.com/video/BV14YYMzBE9a)》（2163 播放，2025-09）
-- 不死の祥云《[【MyGO/MAD/灯希】陪伴是最长情的告白【椎名立希生日会「望明希」单品】](https://www.bilibili.com/video/BV1mktmzTEdp)》（2028 播放，2025-08）
-- 千早上飞《[灯希](https://www.bilibili.com/video/BV1eUrhBLEAz)》（1833 播放，2026-01）
-- 御酒阁《[【mygo/希灯/灯希】冬日邂逅．灯向立希坦白心意了？](https://www.bilibili.com/video/BV1x4qQBjEDT)》（1731 播放，2025-12）
-- 亮闪闪初华《[【MyGO/灯希】星屑，鼓点和你的话语](https://www.bilibili.com/video/BV1tr8ZzvEn2)》（1659 播放，2025-07）
-- 荆门交运迷《[【光敏性癫痫警告⚠️】灯希TV](https://www.bilibili.com/video/BV1uyM26MEEB)》（1571 播放，2026-08）
-- 食盐Salt_《[【Mygo二创/灯希】 再无重逢的永别#6 孪生幻梦（上）](https://www.bilibili.com/video/BV1cGH7zREDu)》（1543 播放，2025-10）
-- 开朗偷摸零《[【MyGo|灯希】青空与蓝色，都走向透明#1](https://www.bilibili.com/video/BV1yPt3z4EQe)》（1429 播放，2025-08）
-- Drummer后藤一里《[【mygo中字/灯希】立希：我现在就感到很幸福😄](https://www.bilibili.com/video/BV1AjP1eeEa2)》（1426 播放，2025-02）
-- 剑锋指天涯《[立将行（mygo灯希）](https://www.bilibili.com/video/BV1V9rPYmE9Y)》（1422 播放，2025-01）
-- 藕树w《[留在我身边做我老婆好不好【MyGo/灯希】](https://www.bilibili.com/video/BV1yKnZe2EZA)》（1335 播放，2024-08）
-- 春日殘息將影《[灯希](https://www.bilibili.com/video/BV12eVU6nEQx)》（1216 播放，2026-05）
-- 千早上飞《[灯希](https://www.bilibili.com/video/BV1AMNY6yEK1)》（1158 播放，2026-07）
-- 楚茗敬酒《[【MyGo!!!!!/自用生肉切】点击就看灯希暖心对话（灯卡面剧情）](https://www.bilibili.com/video/BV12QWVztELH)》（1156 播放，2025-09）
-- 食盐Salt_《[【Mygo二创/灯希】 再无重逢的永别#5 惯性枷锁（下）](https://www.bilibili.com/video/BV1fCG7zFES3)》（1148 播放，2025-07）
-- 我是高松灯《[在调情的灯希](https://www.bilibili.com/video/BV1XZ421s7pv)》（1126 播放，2024-05）
-- 梓倩与威廉卡特《[【MyGO填词/灯希对唱】打上花火](https://www.bilibili.com/video/BV1Y6q1BVEBa)》（1115 播放，2025-12）
-- 小柴老师丿《[【灯希】梦的彼岸](https://www.bilibili.com/video/BV1rsXYBfEbh)》（1107 播放，2026-03）
-- 啃大瓜吧您《[【MYGO!!!!!|灯希MAD】只有你是天蓝色【天外来物】](https://www.bilibili.com/video/BV1eksseUEuP)》（1075 播放，2024-08）
-- 四石Fst《[【mygo/灯希灯】我们终将归于何方 第一话](https://www.bilibili.com/video/BV1ZYnhzXET8)》（1073 播放，2025-09）
-- 黄龍氏《[灯希羁绊剧情](https://www.bilibili.com/video/BV1wtag62EMu)》（1071 播放，2026-09）
-- 偷摸零不偷摸《[🐧灯希“这是缘，亦是命中最美的相见”🐧](https://www.bilibili.com/video/BV1jA7Z6ME9R)》（934 播放，2026-06）
-- しゅうゆう《[【灯希】游戏结算页面对话合集（更新中）](https://www.bilibili.com/video/BV1kbNAeEEjC)》（876 播放，2025-02）
-- WuTvT9《[【It's MyGO!!!!!/灯希】Pretender](https://www.bilibili.com/video/BV1Vu411K7aT)》（854 播放，2023-09）
-- 艾克芝士《[【MYGO/灯希】你给的爱一直很安静](https://www.bilibili.com/video/BV1N3KC6jEAf)》（822 播放，2026-07）
-- 胖头鱼GINGA《[【灯希】直接的告白](https://www.bilibili.com/video/BV12ArnBKEvP)》（819 播放，2026-01）
-- 无法抵达的理想《[TRUELOVE【希灯希】](https://www.bilibili.com/video/BV1H9Nv6QEnA)》（759 播放，2026-07）
-- 泽子超乖巧《[（灯希）鼓手的嘴似乎不怎么干净【re4mod】](https://www.bilibili.com/video/BV1Vkby6sEHi)》（682 播放，2026-08）
-- 四石Fst《[【mygo/灯希灯】我们终将归于何方 序章](https://www.bilibili.com/video/BV1ZvnhzHE7f)》（670 播放，2025-09）
-- SeawardRip《[【灯希/MAD】《promise with you》-“Towards the place I promised to be.”](https://www.bilibili.com/video/BV1o6n9z7E6h)》（663 播放，2025-09）
-- 希亦微《[【MyGo/灯希】《我不是黄蓉》我只要灯哥哥 完美的爱情](https://www.bilibili.com/video/BV1zw411r71b)》（628 播放，2023-10）
-- 情ちゃん《[灯希99](https://www.bilibili.com/video/BV1i4bHzLEWG)》（620 播放，2025-08）
-- cosAsinBtanC《[灯希/竖屏 || WORK](https://www.bilibili.com/video/BV1Z3CJBZEmL)》（606 播放，2025-11）
-- 雪音YukinoKoe《[【MyGO/灯希】爱你我不能说，看你们拥抱甜蜜【冬天的秘密】](https://www.bilibili.com/video/BV1Hc411o7Cv)》（546 播放，2023-10）
-- 爱-永恒不朽《[【灯希】爱，憧憬与友谊00](https://www.bilibili.com/video/BV1TDxjzCEQL)》（488 播放，2025-10）
-- 爱-永恒不朽《[【灯希】爱，憧憬与友谊02](https://www.bilibili.com/video/BV1Mj4BzgEpR)》（482 播放，2025-10）
-- 鹿一十二《[【ai立希cover/灯希】不要对我像块石头](https://www.bilibili.com/video/BV1HsadzxE2S)》（479 播放，2025-09）
-- 邪恶最快乐《[红莲534干扰灯希丽801分](https://www.bilibili.com/video/BV1dgu96qEDV)》（472 播放，2026-08）
-- 陌一千里《[【灯希/MAD】如果有超能力，圈住你](https://www.bilibili.com/video/BV1SoKFexErv)》（462 播放，2025-02）
-- 薄荷有希那《[【MyGO 灯希】  水星记  “至少还可以陪着你”](https://www.bilibili.com/video/BV1tUHweeEKz)》（449 播放，2024-09）
-- 灯祥马希洛《[【灯希】想看立希在灯灯怀里哭哭](https://www.bilibili.com/video/BV1dyg96MEsb)》（390 播放，2026-07）
-- 鱼会梦到鸟在飞吗《[鸡狗二创/灯希/海梦？立希要表白了？那我怎么办](https://www.bilibili.com/video/BV1ejpm6jEwf)》（378 播放，2026-10）
-- 中二の咸鱼sama《[【MAD·Mygo】灯希·连备胎都不是](https://www.bilibili.com/video/BV1SC4y1o7nP)》（334 播放，2023-10）
-- 轰擂金刚希《[【MyGO/灯希】期待大学并约定一辈子的灯希](https://www.bilibili.com/video/BV1CFFWecEuu)》（315 播放，2025-01）
-- 食盐Salt_《[【Mygo二创/灯希】 再无重逢的永别#? 崩颓前夜](https://www.bilibili.com/video/BV1r7PgzxEhC)》（314 播放，2026-03）
-- 食盐Salt_《[【Mygo二创/灯希】 再无重逢的永别#？ 快乐跃迁](https://www.bilibili.com/video/BV1NaNKzWEpw)》（298 播放，2026-03）
-- 食虫物质《[【MyGO/灯希奈/纪念初次视频】至死不休的争论Live!!!(微剧情mad)](https://www.bilibili.com/video/BV18H4y177YY)》（286 播放，2024-02）
-- 迟到惯犯团《[【MAD/灯希】“我不是她的菜，早该把手松开”](https://www.bilibili.com/video/BV1Xt421H7fi)》（249 播放，2024-02）
-- 夙汐z《[同时刷到灯希二人……这辈子有了😨](https://www.bilibili.com/video/BV1M6ehe2E9J)》（248 播放，2024-07）
-- chris-嗜灵《[灯希最欢乐的一集](https://www.bilibili.com/video/BV1M9gpeaEKn)》（236 播放，2024-06）
-- 山后的樱花《[灯希最感人的一集](https://www.bilibili.com/video/BV16ZN26mEH5)》（204 播放，2026-07）
-- 兵分十五路《[【MyGO/灯希】''我现在就很幸福''](https://www.bilibili.com/video/BV19QX7Y1ECf)》（125 播放，2025-03）
-- 無趣太無趣《[灯希结婚 💍](https://www.bilibili.com/video/BV1Ks8w6fEjK)》（122 播放，2026-08）
-- 曦锹《[立希生日剧情上篇，灯希是对的！](https://www.bilibili.com/video/BV1bRtHzAEaD)》（91 播放，2025-08）
+@[details](另有 65 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【立希生贺/灯希纯糖】八月九日，鼓槌停摆的晴空#1完](https://www.bilibili.com/video/BV1Qi8xzUEJY) | MikhailVedder | 3535 | 2025-08 |
+| [【灯希/填词】《奔赴星空》“你落在了星空也落在我心中”](https://www.bilibili.com/video/BV1mBHbzvEqZ) | 发癫Nemo | 3371 | 2025-10 |
+| [【MyGO/灯希】是的! 我们恋爱了！](https://www.bilibili.com/video/BV19W6GBdEz7) | 華蓮社Official | 3298 | 2026-01 |
+| [【MyGO/灯希】椎名立希万圣节想告白](https://www.bilibili.com/video/BV116SUYCERU) | 波波不自闭 | 3109 | 2024-11 |
+| [【灯希】灯听说这能让立希放松下来...](https://www.bilibili.com/video/BV13tY9zzEUd) | cosAsinBtanC | 2642 | 2025-08 |
+| [灯希 对话](https://www.bilibili.com/video/BV1yR3vzQEmh) | 铸币大头sensei | 2402 | 2025-07 |
+| [（灯希）熬夜被灯发现的立希](https://www.bilibili.com/video/BV1MsMfzSExs) | 千早上飞 | 2370 | 2025-07 |
+| [MYGO潜兵第六回 上（全配音剧场版）：即便如此【灯希篇】](https://www.bilibili.com/video/BV1D5dYB7Ej9) | W-12490 | 2327 | 2026-04 |
+| [【⚠️灯希cp向】你怎么会觉得我要离开你？](https://www.bilibili.com/video/BV1irJ166EPi) | 牛奶糖233 | 2324 | 2026-10 |
+| [（灯希）情歌](https://www.bilibili.com/video/BV1d3QfYcEzP) | 千早上飞 | 2315 | 2025-03 |
+| [(灯希手书)恋爱裁判](https://www.bilibili.com/video/BV1NBAnzfE43) | 夜幕初升-Mila | 2190 | 2026-03 |
+| [【灯希】自溜灯希双人舞](https://www.bilibili.com/video/BV14YYMzBE9a) | cosAsinBtanC | 2163 | 2025-09 |
+| [【MyGO/MAD/灯希】陪伴是最长情的告白【椎名立希生日会「望明希」单品】](https://www.bilibili.com/video/BV1mktmzTEdp) | 不死の祥云 | 2028 | 2025-08 |
+| [灯希](https://www.bilibili.com/video/BV1eUrhBLEAz) | 千早上飞 | 1833 | 2026-01 |
+| [【mygo/希灯/灯希】冬日邂逅．灯向立希坦白心意了？](https://www.bilibili.com/video/BV1x4qQBjEDT) | 御酒阁 | 1731 | 2025-12 |
+| [【MyGO/灯希】星屑，鼓点和你的话语](https://www.bilibili.com/video/BV1tr8ZzvEn2) | 亮闪闪初华 | 1659 | 2025-07 |
+| [【光敏性癫痫警告⚠️】灯希TV](https://www.bilibili.com/video/BV1uyM26MEEB) | 荆门交运迷 | 1571 | 2026-08 |
+| [【Mygo二创/灯希】 再无重逢的永别#6 孪生幻梦（上）](https://www.bilibili.com/video/BV1cGH7zREDu) | 食盐Salt_ | 1543 | 2025-10 |
+| [【MyGo｜灯希】青空与蓝色，都走向透明#1](https://www.bilibili.com/video/BV1yPt3z4EQe) | 开朗偷摸零 | 1429 | 2025-08 |
+| [【mygo中字/灯希】立希：我现在就感到很幸福😄](https://www.bilibili.com/video/BV1AjP1eeEa2) | Drummer后藤一里 | 1426 | 2025-02 |
+| [立将行（mygo灯希）](https://www.bilibili.com/video/BV1V9rPYmE9Y) | 剑锋指天涯 | 1422 | 2025-01 |
+| [留在我身边做我老婆好不好【MyGo/灯希】](https://www.bilibili.com/video/BV1yKnZe2EZA) | 藕树w | 1335 | 2024-08 |
+| [灯希](https://www.bilibili.com/video/BV12eVU6nEQx) | 春日殘息將影 | 1216 | 2026-05 |
+| [灯希](https://www.bilibili.com/video/BV1AMNY6yEK1) | 千早上飞 | 1158 | 2026-07 |
+| [【MyGo!!!!!/自用生肉切】点击就看灯希暖心对话（灯卡面剧情）](https://www.bilibili.com/video/BV12QWVztELH) | 楚茗敬酒 | 1156 | 2025-09 |
+| [【Mygo二创/灯希】 再无重逢的永别#5 惯性枷锁（下）](https://www.bilibili.com/video/BV1fCG7zFES3) | 食盐Salt_ | 1148 | 2025-07 |
+| [在调情的灯希](https://www.bilibili.com/video/BV1XZ421s7pv) | 我是高松灯 | 1126 | 2024-05 |
+| [【MyGO填词/灯希对唱】打上花火](https://www.bilibili.com/video/BV1Y6q1BVEBa) | 梓倩与威廉卡特 | 1115 | 2025-12 |
+| [【灯希】梦的彼岸](https://www.bilibili.com/video/BV1rsXYBfEbh) | 小柴老师丿 | 1107 | 2026-03 |
+| [【MYGO!!!!!｜灯希MAD】只有你是天蓝色【天外来物】](https://www.bilibili.com/video/BV1eksseUEuP) | 啃大瓜吧您 | 1075 | 2024-08 |
+| [【mygo/灯希灯】我们终将归于何方 第一话](https://www.bilibili.com/video/BV1ZYnhzXET8) | 四石Fst | 1073 | 2025-09 |
+| [灯希羁绊剧情](https://www.bilibili.com/video/BV1wtag62EMu) | 黄龍氏 | 1071 | 2026-09 |
+| [🐧灯希“这是缘，亦是命中最美的相见”🐧](https://www.bilibili.com/video/BV1jA7Z6ME9R) | 偷摸零不偷摸 | 934 | 2026-06 |
+| [【灯希】游戏结算页面对话合集（更新中）](https://www.bilibili.com/video/BV1kbNAeEEjC) | しゅうゆう | 876 | 2025-02 |
+| [【It's MyGO!!!!!/灯希】Pretender](https://www.bilibili.com/video/BV1Vu411K7aT) | WuTvT9 | 854 | 2023-09 |
+| [【MYGO/灯希】你给的爱一直很安静](https://www.bilibili.com/video/BV1N3KC6jEAf) | 艾克芝士 | 822 | 2026-07 |
+| [【灯希】直接的告白](https://www.bilibili.com/video/BV12ArnBKEvP) | 胖头鱼GINGA | 819 | 2026-01 |
+| [TRUELOVE【希灯希】](https://www.bilibili.com/video/BV1H9Nv6QEnA) | 无法抵达的理想 | 759 | 2026-07 |
+| [（灯希）鼓手的嘴似乎不怎么干净【re4mod】](https://www.bilibili.com/video/BV1Vkby6sEHi) | 泽子超乖巧 | 682 | 2026-08 |
+| [【mygo/灯希灯】我们终将归于何方 序章](https://www.bilibili.com/video/BV1ZvnhzHE7f) | 四石Fst | 670 | 2025-09 |
+| [【灯希/MAD】《promise with you》-“Towards the place I promised to be.”](https://www.bilibili.com/video/BV1o6n9z7E6h) | SeawardRip | 663 | 2025-09 |
+| [【MyGo/灯希】《我不是黄蓉》我只要灯哥哥 完美的爱情](https://www.bilibili.com/video/BV1zw411r71b) | 希亦微 | 628 | 2023-10 |
+| [灯希99](https://www.bilibili.com/video/BV1i4bHzLEWG) | 情ちゃん | 620 | 2025-08 |
+| [灯希/竖屏 ｜｜ WORK](https://www.bilibili.com/video/BV1Z3CJBZEmL) | cosAsinBtanC | 606 | 2025-11 |
+| [【MyGO/灯希】爱你我不能说，看你们拥抱甜蜜【冬天的秘密】](https://www.bilibili.com/video/BV1Hc411o7Cv) | 雪音YukinoKoe | 546 | 2023-10 |
+| [【灯希】爱，憧憬与友谊00](https://www.bilibili.com/video/BV1TDxjzCEQL) | 爱-永恒不朽 | 488 | 2025-10 |
+| [【灯希】爱，憧憬与友谊02](https://www.bilibili.com/video/BV1Mj4BzgEpR) | 爱-永恒不朽 | 482 | 2025-10 |
+| [【ai立希cover/灯希】不要对我像块石头](https://www.bilibili.com/video/BV1HsadzxE2S) | 鹿一十二 | 479 | 2025-09 |
+| [红莲534干扰灯希丽801分](https://www.bilibili.com/video/BV1dgu96qEDV) | 邪恶最快乐 | 472 | 2026-08 |
+| [【灯希/MAD】如果有超能力，圈住你](https://www.bilibili.com/video/BV1SoKFexErv) | 陌一千里 | 462 | 2025-02 |
+| [【MyGO 灯希】  水星记  “至少还可以陪着你”](https://www.bilibili.com/video/BV1tUHweeEKz) | 薄荷有希那 | 449 | 2024-09 |
+| [【灯希】想看立希在灯灯怀里哭哭](https://www.bilibili.com/video/BV1dyg96MEsb) | 灯祥马希洛 | 390 | 2026-07 |
+| [鸡狗二创/灯希/海梦？立希要表白了？那我怎么办](https://www.bilibili.com/video/BV1ejpm6jEwf) | 鱼会梦到鸟在飞吗 | 378 | 2026-10 |
+| [【MAD·Mygo】灯希·连备胎都不是](https://www.bilibili.com/video/BV1SC4y1o7nP) | 中二の咸鱼sama | 334 | 2023-10 |
+| [【MyGO/灯希】期待大学并约定一辈子的灯希](https://www.bilibili.com/video/BV1CFFWecEuu) | 轰擂金刚希 | 315 | 2025-01 |
+| [【Mygo二创/灯希】 再无重逢的永别#? 崩颓前夜](https://www.bilibili.com/video/BV1r7PgzxEhC) | 食盐Salt_ | 314 | 2026-03 |
+| [【Mygo二创/灯希】 再无重逢的永别#？ 快乐跃迁](https://www.bilibili.com/video/BV1NaNKzWEpw) | 食盐Salt_ | 298 | 2026-03 |
+| [【MyGO/灯希奈/纪念初次视频】至死不休的争论Live!!!(微剧情mad)](https://www.bilibili.com/video/BV18H4y177YY) | 食虫物质 | 286 | 2024-02 |
+| [【MAD/灯希】“我不是她的菜，早该把手松开”](https://www.bilibili.com/video/BV1Xt421H7fi) | 迟到惯犯团 | 249 | 2024-02 |
+| [同时刷到灯希二人……这辈子有了😨](https://www.bilibili.com/video/BV1M6ehe2E9J) | 夙汐z | 248 | 2024-07 |
+| [灯希最欢乐的一集](https://www.bilibili.com/video/BV1M9gpeaEKn) | chris-嗜灵 | 236 | 2024-06 |
+| [灯希最感人的一集](https://www.bilibili.com/video/BV16ZN26mEH5) | 山后的樱花 | 204 | 2026-07 |
+| [【MyGO/灯希】''我现在就很幸福''](https://www.bilibili.com/video/BV19QX7Y1ECf) | 兵分十五路 | 125 | 2025-03 |
+| [灯希结婚 💍](https://www.bilibili.com/video/BV1Ks8w6fEjK) | 無趣太無趣 | 122 | 2026-08 |
+| [立希生日剧情上篇，灯希是对的！](https://www.bilibili.com/video/BV1bRtHzAEaD) | 曦锹 | 91 | 2025-08 |
 
 @[/details]
 
-- **更多专栏（按阅读排）**：南红枫SRMaple《[【MyGO!!!!!】【メリイ】(灯希)同人短漫](https://www.bilibili.com/read/cv28244889)》（阅读 12071）；二二号飞行员《[【Mygo!!!!!丨灯希】考虑将来高中升学志向的小灯](https://www.bilibili.com/read/cv41484795)》（阅读 5815）；花开富贵爱《[【MyGO】聊聊我眼中的灯希关系](https://www.bilibili.com/read/cv40442613)》（阅读 2774）；無奈来着w《[【灯希】磷光的作用](https://www.bilibili.com/read/cv41607464)》（阅读 1809）；新海快乐门《[【MyGO同人】灯、立希与兼职](https://www.bilibili.com/read/cv39008718)》（阅读 1418）；Soft-Sweet-Sugar《[灯希-椎名立希不喜欢海洋馆](https://www.bilibili.com/read/cv41662179)》（阅读 1179）；一江天尘《[「灯希灯」心障两侧，异心同思](https://www.bilibili.com/read/cv43870138)》（阅读 1048）；優木そら《[【汉化/mygo/灯希】直到太阳东升西落](https://www.bilibili.com/read/cv27260241)》（阅读 1028）；一江天尘《[「灯希」倦中行迷，梦幽寻依](https://www.bilibili.com/read/cv43870121)》（阅读 1014）；某科学的对苯二酚《[【灯希】翻唱失败之后](https://www.bilibili.com/read/cv40416161)》（阅读 711）；J-BK-L《[【mygo/灯希】戒断反应（下）](https://www.bilibili.com/read/cv41697332)》（阅读 645）；粉笔Kun《[【真希.立希.灯】代偿](https://www.bilibili.com/read/cv42027430)》（阅读 631）。
+**更多专栏**（按阅读排）
 
-@[details](另有 8 条，同样按阅读排)
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【MyGO!!!!!】【メリイ】(灯希)同人短漫](https://www.bilibili.com/read/cv28244889) | 南红枫SRMaple | 12071 |
+| [【Mygo!!!!!丨灯希】考虑将来高中升学志向的小灯](https://www.bilibili.com/read/cv41484795) | 二二号飞行员 | 5815 |
+| [【MyGO】聊聊我眼中的灯希关系](https://www.bilibili.com/read/cv40442613) | 花开富贵爱 | 2774 |
+| [【灯希】磷光的作用](https://www.bilibili.com/read/cv41607464) | 無奈来着w | 1809 |
+| [【MyGO同人】灯、立希与兼职](https://www.bilibili.com/read/cv39008718) | 新海快乐门 | 1418 |
+| [灯希-椎名立希不喜欢海洋馆](https://www.bilibili.com/read/cv41662179) | Soft-Sweet-Sugar | 1179 |
+| [「灯希灯」心障两侧，异心同思](https://www.bilibili.com/read/cv43870138) | 一江天尘 | 1048 |
+| [【汉化/mygo/灯希】直到太阳东升西落](https://www.bilibili.com/read/cv27260241) | 優木そら | 1028 |
+| [「灯希」倦中行迷，梦幽寻依](https://www.bilibili.com/read/cv43870121) | 一江天尘 | 1014 |
+| [【灯希】翻唱失败之后](https://www.bilibili.com/read/cv40416161) | 某科学的对苯二酚 | 711 |
+| [【mygo/灯希】戒断反应（下）](https://www.bilibili.com/read/cv41697332) | J-BK-L | 645 |
+| [【真希.立希.灯】代偿](https://www.bilibili.com/read/cv42027430) | 粉笔Kun | 631 |
 
-- 诗帅RTG《[MyGO的灯希同人](https://www.bilibili.com/read/cv40716240)》（阅读 589）
-- 眞縭《[【Mygo|灯希】《椎名的内心可曾悸动》Chap.3](https://www.bilibili.com/read/cv43565457)》（阅读 315）
-- -凉席子-《[说一下我对灯希和立希这个角色的看法](https://www.bilibili.com/read/cv46325414)》（阅读 288）
-- 李仰韶《[【灯希】秦皇岛](https://www.bilibili.com/read/cv41617055)》（阅读 280）
-- 泛泛东风千千缕《[关于描写灯的心理变化，并且略带一点点灯希的作品！](https://www.bilibili.com/read/cv44219875)》（阅读 249）
-- 眞縭《[【Mygo|灯希】《椎名的内心可曾悸动》Chap.2](https://www.bilibili.com/read/cv43224859)》（阅读 220）
-- 眞縭《[【Mygo|灯希】《椎名的内心可曾悸动》序](https://www.bilibili.com/read/cv43061788)》（阅读 219）
-- 李仰韶《[【灯希】秦皇岛](https://www.bilibili.com/read/cv41617019)》（阅读 206）
+@[details](另有 8 条)
+
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [MyGO的灯希同人](https://www.bilibili.com/read/cv40716240) | 诗帅RTG | 589 |
+| [【Mygo｜灯希】《椎名的内心可曾悸动》Chap.3](https://www.bilibili.com/read/cv43565457) | 眞縭 | 315 |
+| [说一下我对灯希和立希这个角色的看法](https://www.bilibili.com/read/cv46325414) | -凉席子- | 288 |
+| [【灯希】秦皇岛](https://www.bilibili.com/read/cv41617055) | 李仰韶 | 280 |
+| [关于描写灯的心理变化，并且略带一点点灯希的作品！](https://www.bilibili.com/read/cv44219875) | 泛泛东风千千缕 | 249 |
+| [【Mygo｜灯希】《椎名的内心可曾悸动》Chap.2](https://www.bilibili.com/read/cv43224859) | 眞縭 | 220 |
+| [【Mygo｜灯希】《椎名的内心可曾悸动》序](https://www.bilibili.com/read/cv43061788) | 眞縭 | 219 |
+| [【灯希】秦皇岛](https://www.bilibili.com/read/cv41617019) | 李仰韶 | 206 |
 
 @[/details]
 

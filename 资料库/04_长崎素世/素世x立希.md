@@ -83,72 +83,139 @@ Wrong Every Time 写这一话（2025-09-20）：「No surprise that Taki would o
 
 @[bilibili](BV16iZiB2Eaa "【素希素/手书】舌打ち · 作者：语废")
 
-- **手书**：《【素希素/手书】舌打ち》（语废，BV16iZiB2Eaa，9.4 万播放），评论区高赞引的是里面那句「我的烦恼和痛苦你明明看都懒得看一眼」；《【MyGO/素希】个人空间》（叶垚，BV1iDxAedEsD，2.9 万播放）；《等雨》（半截袜子_exe，BV1dyoDBCEqw，2.7 万播放，标签挂着官方漫画「雨中祈晴」）；《【素希/mygo】猛毒 meme》（BV1JXmABhEfj）
-- **MAD**：《【误解向/素希/MAD】"我们本就《不搭》"》（SeawardRip，BV12eyWBpEPR，4.8 万播放）；《【MyGO/素希】“但”你离开了这里（长崎素世×椎名立希）》（Avalon-梅林，BV16gozYZEeh，3.3 万播放）；《【Mygo/填词】【素希】5：20》（种瓜若葉睦，BV1NT421y7Lg）
+**手书**
+
+- 《【素希素/手书】舌打ち》（语废，BV16iZiB2Eaa，9.4 万播放），评论区高赞引的是里面那句「我的烦恼和痛苦你明明看都懒得看一眼」
+- 《【MyGO/素希】个人空间》（叶垚，BV1iDxAedEsD，2.9 万播放）
+- 《等雨》（半截袜子_exe，BV1dyoDBCEqw，2.7 万播放，标签挂着官方漫画「雨中祈晴」）
+- 《【素希/mygo】猛毒 meme》（BV1JXmABhEfj）
+
+**MAD**
+
+- 《【误解向/素希/MAD】"我们本就《不搭》"》（SeawardRip，BV12eyWBpEPR，4.8 万播放）
+- 《【MyGO/素希】“但”你离开了这里（长崎素世×椎名立希）》（Avalon-梅林，BV16gozYZEeh，3.3 万播放）
+- 《【Mygo/填词】【素希】5：20》（种瓜若葉睦，BV1NT421y7Lg）
 
 @[bilibili](BV12eyWBpEPR "【误解向/素希/MAD】我们本就《不搭》 · 作者：SeawardRip")
 
 - **连载**：祐天寺小天《【MyGO/素希】让我成为你的心跳》（#0 BV1ekfTYeENp 起，共 31 集，标签「父母爱情」），作息乱七八糟的立希倒在练习室，素世得到了能替别人承担体力消耗的能力。
-- **WebGal 和短剧**：《『🚨MyGO!!!!!/欢乐向』🥛你们的妈妈......是同一个人？》（反人员地雷，BV1xE98BcEQ9，4.6 万播放）；《【MyGo/安科】从梦中告白被拒开始的百合，但是素希——Flag破坏者立希》（眠叶绀Channel，BV1Hu1dY5EVP）；《[素世生贺/素希纯糖]在你说"不过生日也行"之前》（MikhailVedder，BV1wNjUzAEXj）；《【素希】我就不该亲那么一下！》（巴念之才良，BV1QU4PzJEhC）；《家有MYGO #1 离异带俩娃的素世和当妈的立希》（Live2d麻里奈，BV1UMQfBkEsY）；南部天邪《【Mygo/素希/日配】立希写同人，但是略希?! [完]》（BV1NdTQ6GEpd）
+
+**WebGal 和短剧**
+
+- 《『🚨MyGO!!!!!/欢乐向』🥛你们的妈妈......是同一个人？》（反人员地雷，BV1xE98BcEQ9，4.6 万播放）
+- 《【MyGo/安科】从梦中告白被拒开始的百合，但是素希——Flag破坏者立希》（眠叶绀Channel，BV1Hu1dY5EVP）
+- 《[素世生贺/素希纯糖]在你说"不过生日也行"之前》（MikhailVedder，BV1wNjUzAEXj）
+- 《【素希】我就不该亲那么一下！》（巴念之才良，BV1QU4PzJEhC）
+- 《家有MYGO #1 离异带俩娃的素世和当妈的立希》（Live2d麻里奈，BV1UMQfBkEsY）
+- 南部天邪《【Mygo/素希/日配】立希写同人，但是略希?! [完]》（BV1NdTQ6GEpd）
 - **漫画**：《素希真是一对苦命鸳鸯》（小橙小汁i，BV1R5ydBxES6）
 - **讨论**：《【MyGO/配音】 你知道吗？其实在设定上立希和素世并不是MyGO的严父慈母》（深秋里拾枫，BV1RMpF6jELZ）
 
-- **更多专栏（按阅读排）**：憨憨酱_哈韩《[【韩网热议】《无法抗拒的他》明晚迎来大结局！宋江韩素希 选出剧中名场面是？](https://www.bilibili.com/read/cv12779901)》（阅读 9738）；凌此苍穹《[【同人文·素希】直到她也抵达生命尽头](https://www.bilibili.com/read/cv38570283)》（阅读 2476）；応为《[【素希】忘了](https://www.bilibili.com/read/cv43611426)》（阅读 1495）；零-死前的百物语《[【素希】五年差的母女](https://www.bilibili.com/read/cv33782322)》（阅读 1201）；祐天寺小天《[让我成为你的心跳#1【素希】](https://www.bilibili.com/read/cv40758166)》（阅读 1187）；零-死前的百物语《[【素希】椎名立希的健康管理](https://www.bilibili.com/read/cv34154117)》（阅读 1067）；某B站的地上的月《[【MyGO/素希】又一场雨](https://www.bilibili.com/read/cv43779392)》（阅读 1067）；零-死前的百物语《[【素希】接机、安心感、立希妈妈](https://www.bilibili.com/read/cv33513837)》（阅读 953）；祐天寺小天《[让我成为你的心跳#2［素希］](https://www.bilibili.com/read/cv40838050)》（阅读 930）；某科学的对苯二酚《[【素希】忙不过来时记得求助他人](https://www.bilibili.com/read/cv40428340)》（阅读 887）；乌氏粘度计《[【素希】共犯](https://www.bilibili.com/read/cv26773539)》（阅读 860）；祐天寺小天《[［素希］让我成为你的心跳#5](https://www.bilibili.com/read/cv41185483)》（阅读 762）。
+**更多专栏**（按阅读排）
 
-@[details](另有 19 条，同样按阅读排)
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【韩网热议】《无法抗拒的他》明晚迎来大结局！宋江韩素希 选出剧中名场面是？](https://www.bilibili.com/read/cv12779901) | 憨憨酱_哈韩 | 9738 |
+| [【同人文·素希】直到她也抵达生命尽头](https://www.bilibili.com/read/cv38570283) | 凌此苍穹 | 2476 |
+| [【素希】忘了](https://www.bilibili.com/read/cv43611426) | 応为 | 1495 |
+| [【素希】五年差的母女](https://www.bilibili.com/read/cv33782322) | 零-死前的百物语 | 1201 |
+| [让我成为你的心跳#1【素希】](https://www.bilibili.com/read/cv40758166) | 祐天寺小天 | 1187 |
+| [【素希】椎名立希的健康管理](https://www.bilibili.com/read/cv34154117) | 零-死前的百物语 | 1067 |
+| [【MyGO/素希】又一场雨](https://www.bilibili.com/read/cv43779392) | 某B站的地上的月 | 1067 |
+| [【素希】接机、安心感、立希妈妈](https://www.bilibili.com/read/cv33513837) | 零-死前的百物语 | 953 |
+| [让我成为你的心跳#2［素希］](https://www.bilibili.com/read/cv40838050) | 祐天寺小天 | 930 |
+| [【素希】忙不过来时记得求助他人](https://www.bilibili.com/read/cv40428340) | 某科学的对苯二酚 | 887 |
+| [【素希】共犯](https://www.bilibili.com/read/cv26773539) | 乌氏粘度计 | 860 |
+| [［素希］让我成为你的心跳#5](https://www.bilibili.com/read/cv41185483) | 祐天寺小天 | 762 |
 
-- 祐天寺小天《[【素希】让我成为你的心跳#6](https://www.bilibili.com/read/cv41246647)》（阅读 758）
-- 祐天寺小天《[［素希］让我成为你的心跳#12](https://www.bilibili.com/read/cv41987451)》（阅读 751）
-- 祐天寺小天《[【素希】让我成为你的心跳#7](https://www.bilibili.com/read/cv41360476)》（阅读 719）
-- 祐天寺小天《[［素希］让我成为你的心跳#4](https://www.bilibili.com/read/cv41036833)》（阅读 708）
-- 祐天寺小天《[［素希］让我成为你的心跳#10](https://www.bilibili.com/read/cv41537417)》（阅读 663）
-- 祐天寺小天《[【素希】让我成为你的心跳#15](https://www.bilibili.com/read/cv42403347)》（阅读 663）
-- 祐天寺小天《[［素希］让我成为你的心跳#3](https://www.bilibili.com/read/cv41036835)》（阅读 642）
-- 祐天寺小天《[［素希］让我成为你的心跳#11](https://www.bilibili.com/read/cv41735152)》（阅读 595）
-- 椰子蒸不熟《[tksy素希——了解](https://www.bilibili.com/read/cv33933726)》（阅读 521）
-- 祐天寺小天《[［素希］让我成为你的心跳#13](https://www.bilibili.com/read/cv42014148)》（阅读 516）
-- 祐天寺小天《[【素希】让我成为你的心跳#14](https://www.bilibili.com/read/cv42221472)》（阅读 509）
-- 獭狸だつたぬき《[关于素希、素音对峙的一点小思考：](https://www.bilibili.com/read/cv25954159)》（阅读 418）
-- 祐天寺小天《[［素希］让我成为你的心跳#9](https://www.bilibili.com/read/cv41537411)》（阅读 374）
-- 过氧咕咕嘎《[【素希素】圣诞蓝调 Melancholy Christmas](https://www.bilibili.com/read/cv44434990)》（阅读 352）
-- 祐天寺小天《[［素希］让我成为你的心跳#8](https://www.bilibili.com/read/cv41537406)》（阅读 338）
-- 千鸟ちどり《[【素希】午夜小狼总是咬一口就跑（01）](https://www.bilibili.com/read/cv45911334)》（阅读 208）
-- EMO综合征《[请问素世的妈和立希的姐去哪了](https://www.bilibili.com/read/cv41075211)》（阅读 114）
-- 柚風《[【素希】椎名立希服下了长生不老药](https://www.bilibili.com/read/cv43358326)》（阅读 109）
-- 电音横扫《[【万字解析】立希下定的决心/素世意觉 惯性而行](https://www.bilibili.com/read/cv35089774)》（阅读 44）
+@[details](另有 19 条)
 
-@[/details]
-
-- **更多 B 站视频（按播放排）**：Hello楚萍芳《[【AI素希】青丝DJ版](https://www.bilibili.com/video/BV1MT59zEETz)》（3.5 万播放，2025-04）；18_28《[【MMD】No Title | 素希](https://www.bilibili.com/video/BV1BxJazWEbg)》（1.9 万播放，2025-05）；你瞧那月亮又大又圆《[【素希】那就把你○到哭出来](https://www.bilibili.com/video/BV1aypnzpEYC)》（1.7 万播放，2025-09）；仓田家真白《[【素希】在大楼后门吸烟的二人](https://www.bilibili.com/video/BV1YYjt6GEwt)》（6796 播放，2026-06）；千早上飞《[素希的互相挑逗](https://www.bilibili.com/video/BV1EcPheEENc)》（6523 播放，2025-02）；per碎铅秋《[【our notes】素希羁绊剧情三](https://www.bilibili.com/video/BV1KNaf6oEi5)》（6420 播放，2026-10）；YRFLY《[【mygo/素希】许愿](https://www.bilibili.com/video/BV1wHhBzrEU8)》（6305 播放，2025-08）；是似好呀《[鼓手余命十日谭 素希乘车CG](https://www.bilibili.com/video/BV1NDBDYxEeF)》（5988 播放，2024-11）；素世的硬刀《[（素希）假如立希当时选择赣素世](https://www.bilibili.com/video/BV1v8ZNBnEBo)》（5969 播放，2026-02）；応为《[【素希】忘了](https://www.bilibili.com/video/BV1qPrGBYEVr)》（5887 播放，2026-01）；Chloe塞小林《[【素希】不好好吃饭的下场是…](https://www.bilibili.com/video/BV1y136zPEoJ)》（4643 播放，2025-07）；尘凌君哦《[素希之间真是一对苦命鸳鸯…](https://www.bilibili.com/video/BV1D42BB3ESL)》（4358 播放，2025-12）。
-
-@[details](另有 20 条，同样按播放排)
-
-- 是似好呀《[鼓手余命十日谭 素希共舞CG](https://www.bilibili.com/video/BV1aFBXYMEzW)》（4193 播放，2024-11）
-- 南部天邪《[【Mygo/素希/日配】手机聊天不能断！【完】](https://www.bilibili.com/video/BV1shu662EZT)》（3760 播放，2026-08）
-- SeawardRip《[【素希/MAD】《不搭》-“一个故作气派看另一个置身事外。”](https://www.bilibili.com/video/BV1rEeRztEfV)》（3685 播放，2025-08）
-- 居元是剧院《[【椎不到就崎希再追/素希素七夕】安可舞](https://www.bilibili.com/video/BV1q6h9zCEXP)》（3530 播放，2025-08）
-- 応为《[【素希】同尘](https://www.bilibili.com/video/BV1bvo7BrE8k)》（3419 播放，2026-04）
-- 小车莫爆胎《[【素希】鼓手余命十日谭 配音——素世篇](https://www.bilibili.com/video/BV15R3izrEYW)》（3216 播放，2025-07）
-- 朝暮不言-《[【素希】我们之间的距离](https://www.bilibili.com/video/BV1mLKf6ZEw4)》（2841 播放，2026-07）
-- 鹅鹅鹅企鹅《[【素希】立希打工的原因？待人接物有了巨大进步 意外的bandman？ournotes 15级羁绊剧情2](https://www.bilibili.com/video/BV1mUaM6WEdr)》（2543 播放，2026-09）
-- 蜂神扇《[🎵【MYGO】素希组合🎵](https://www.bilibili.com/video/BV1MKWn6AEUs)》（2011 播放，2026-11）
-- 入梦Chaos《[【MyGO/素希】(有素希kiss🧡)如何让你明白我爱你~（长崎素世X椎名立希）](https://www.bilibili.com/video/BV1qDtzzfE4G)》（1981 播放，2025-08）
-- SSSS久樽《[【素希TV】父母爱情](https://www.bilibili.com/video/BV1yZPczTEjd)》（1827 播放，2026-03）
-- 椰狼の鸣菓《[【素希】会不会太甜了](https://www.bilibili.com/video/BV1ikh76xEo5)》（1752 播放，2026-09）
-- 黄白小火狐《[【狐杂谈/素希片段（可能是）最详细解说】mujica.7part1 丝线悄然易手](https://www.bilibili.com/video/BV1J5AWeaEig)》（1331 播放，2025-02）
-- 玄仙居士《[【AI素希】-牵丝戏](https://www.bilibili.com/video/BV1hU3UzPE54)》（858 播放，2025-07）
-- 梓倩与威廉卡特《[【MyGO填词/素希对唱】灰色与青](https://www.bilibili.com/video/BV1AWiEBjEAD)》（852 播放，2026-01）
-- _妙脆角先生_《[【素希线CUT】"慢慢喜欢你"---为双人舞曲换个bgm](https://www.bilibili.com/video/BV1WviqY3EG7)》（657 播放，2024-12）
-- 藍原かざき《[【mygo配音】给素希改个坏女人声线](https://www.bilibili.com/video/BV17J3b6GExz)》（370 播放，2026-07）
-- 应当立希希《[纯正的素希素风味](https://www.bilibili.com/video/BV1sTWz6LEe2)》（343 播放，2026-11）
-- 柑汁橘子柚《[素希幸福好不好](https://www.bilibili.com/video/BV1wZ576tEbr)》（296 播放，2026-05）
-- 术力口读术人《[【素希】手游主要街区小对话「刚才在咖啡厅……」](https://www.bilibili.com/video/BV17GgnzwEYZ)》（203 播放，2025-07）
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【素希】让我成为你的心跳#6](https://www.bilibili.com/read/cv41246647) | 祐天寺小天 | 758 |
+| [［素希］让我成为你的心跳#12](https://www.bilibili.com/read/cv41987451) | 祐天寺小天 | 751 |
+| [【素希】让我成为你的心跳#7](https://www.bilibili.com/read/cv41360476) | 祐天寺小天 | 719 |
+| [［素希］让我成为你的心跳#4](https://www.bilibili.com/read/cv41036833) | 祐天寺小天 | 708 |
+| [［素希］让我成为你的心跳#10](https://www.bilibili.com/read/cv41537417) | 祐天寺小天 | 663 |
+| [【素希】让我成为你的心跳#15](https://www.bilibili.com/read/cv42403347) | 祐天寺小天 | 663 |
+| [［素希］让我成为你的心跳#3](https://www.bilibili.com/read/cv41036835) | 祐天寺小天 | 642 |
+| [［素希］让我成为你的心跳#11](https://www.bilibili.com/read/cv41735152) | 祐天寺小天 | 595 |
+| [tksy素希——了解](https://www.bilibili.com/read/cv33933726) | 椰子蒸不熟 | 521 |
+| [［素希］让我成为你的心跳#13](https://www.bilibili.com/read/cv42014148) | 祐天寺小天 | 516 |
+| [【素希】让我成为你的心跳#14](https://www.bilibili.com/read/cv42221472) | 祐天寺小天 | 509 |
+| [关于素希、素音对峙的一点小思考：](https://www.bilibili.com/read/cv25954159) | 獭狸だつたぬき | 418 |
+| [［素希］让我成为你的心跳#9](https://www.bilibili.com/read/cv41537411) | 祐天寺小天 | 374 |
+| [【素希素】圣诞蓝调 Melancholy Christmas](https://www.bilibili.com/read/cv44434990) | 过氧咕咕嘎 | 352 |
+| [［素希］让我成为你的心跳#8](https://www.bilibili.com/read/cv41537406) | 祐天寺小天 | 338 |
+| [【素希】午夜小狼总是咬一口就跑（01）](https://www.bilibili.com/read/cv45911334) | 千鸟ちどり | 208 |
+| [请问素世的妈和立希的姐去哪了](https://www.bilibili.com/read/cv41075211) | EMO综合征 | 114 |
+| [【素希】椎名立希服下了长生不老药](https://www.bilibili.com/read/cv43358326) | 柚風 | 109 |
+| [【万字解析】立希下定的决心/素世意觉 惯性而行](https://www.bilibili.com/read/cv35089774) | 电音横扫 | 44 |
 
 @[/details]
 
-- **更多贴吧帖子（按发布时间排）**：抽象收录室6324《[素希vs乃贝：父母爱情哪个更真？](https://tieba.baidu.com/p/10282004615)》（讨论帖，2025-12）；lx荷包蛋🍳《[求好看的素希二创:D](https://tieba.baidu.com/p/9943510939)》（讨论帖，2025-08）；边走边削苹果《[素希/二创](https://tieba.baidu.com/p/9979294187)》（同人文，约 5000 字，2025-08）；panzer.Ⅲ.N《[其实设定上素希也是有七夕接力的](https://tieba.baidu.com/p/9993442537)》（图，2025-08）；枫叶林的奇迹《[这素希真好嗑吧](https://tieba.baidu.com/p/9837556950)》（图，2025-07）；gn一个魂《[一下就听出了素世重女的本质的立希](https://tieba.baidu.com/p/9544274917)》（讨论帖，2025-03）；有缘相控阵《[素世CP分析-素希篇](https://tieba.baidu.com/p/9593864486)》（解析，2025-03）；有缘相控阵《[素世cp分析-素希](https://tieba.baidu.com/p/9593878093)》（解析，2025-03）；呵呵呵呵呵1213《[做梦梦到素希了...](https://tieba.baidu.com/p/9609650272)》（讨论帖，2025-03）；t4Bzdea《[有吧友想来聊聊素希吗](https://tieba.baidu.com/p/9499116410)》（讨论帖，2025-02）；《[突然有点get到第九集的素希](https://tieba.baidu.com/p/9437761750)》（解析，2025-01）；OZ◆Nor《[【素希】重组乐队从形婚开始](https://tieba.baidu.com/p/9204498430)》（同人文，约 4000 字，2024-10）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 4 条，同样按发布时间排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【AI素希】青丝DJ版](https://www.bilibili.com/video/BV1MT59zEETz) | Hello楚萍芳 | 3.5 万 | 2025-04 |
+| [【MMD】No Title ｜ 素希](https://www.bilibili.com/video/BV1BxJazWEbg) | 18_28 | 1.9 万 | 2025-05 |
+| [【素希】那就把你○到哭出来](https://www.bilibili.com/video/BV1aypnzpEYC) | 你瞧那月亮又大又圆 | 1.7 万 | 2025-09 |
+| [【素希】在大楼后门吸烟的二人](https://www.bilibili.com/video/BV1YYjt6GEwt) | 仓田家真白 | 6796 | 2026-06 |
+| [素希的互相挑逗](https://www.bilibili.com/video/BV1EcPheEENc) | 千早上飞 | 6523 | 2025-02 |
+| [【our notes】素希羁绊剧情三](https://www.bilibili.com/video/BV1KNaf6oEi5) | per碎铅秋 | 6420 | 2026-10 |
+| [【mygo/素希】许愿](https://www.bilibili.com/video/BV1wHhBzrEU8) | YRFLY | 6305 | 2025-08 |
+| [鼓手余命十日谭 素希乘车CG](https://www.bilibili.com/video/BV1NDBDYxEeF) | 是似好呀 | 5988 | 2024-11 |
+| [（素希）假如立希当时选择赣素世](https://www.bilibili.com/video/BV1v8ZNBnEBo) | 素世的硬刀 | 5969 | 2026-02 |
+| [【素希】忘了](https://www.bilibili.com/video/BV1qPrGBYEVr) | 応为 | 5887 | 2026-01 |
+| [【素希】不好好吃饭的下场是…](https://www.bilibili.com/video/BV1y136zPEoJ) | Chloe塞小林 | 4643 | 2025-07 |
+| [素希之间真是一对苦命鸳鸯…](https://www.bilibili.com/video/BV1D42BB3ESL) | 尘凌君哦 | 4358 | 2025-12 |
+
+@[details](另有 20 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [鼓手余命十日谭 素希共舞CG](https://www.bilibili.com/video/BV1aFBXYMEzW) | 是似好呀 | 4193 | 2024-11 |
+| [【Mygo/素希/日配】手机聊天不能断！【完】](https://www.bilibili.com/video/BV1shu662EZT) | 南部天邪 | 3760 | 2026-08 |
+| [【素希/MAD】《不搭》-“一个故作气派看另一个置身事外。”](https://www.bilibili.com/video/BV1rEeRztEfV) | SeawardRip | 3685 | 2025-08 |
+| [【椎不到就崎希再追/素希素七夕】安可舞](https://www.bilibili.com/video/BV1q6h9zCEXP) | 居元是剧院 | 3530 | 2025-08 |
+| [【素希】同尘](https://www.bilibili.com/video/BV1bvo7BrE8k) | 応为 | 3419 | 2026-04 |
+| [【素希】鼓手余命十日谭 配音——素世篇](https://www.bilibili.com/video/BV15R3izrEYW) | 小车莫爆胎 | 3216 | 2025-07 |
+| [【素希】我们之间的距离](https://www.bilibili.com/video/BV1mLKf6ZEw4) | 朝暮不言- | 2841 | 2026-07 |
+| [【素希】立希打工的原因？待人接物有了巨大进步 意外的bandman？ournotes 15级羁绊剧情2](https://www.bilibili.com/video/BV1mUaM6WEdr) | 鹅鹅鹅企鹅 | 2543 | 2026-09 |
+| [🎵【MYGO】素希组合🎵](https://www.bilibili.com/video/BV1MKWn6AEUs) | 蜂神扇 | 2011 | 2026-11 |
+| [【MyGO/素希】(有素希kiss🧡)如何让你明白我爱你~（长崎素世X椎名立希）](https://www.bilibili.com/video/BV1qDtzzfE4G) | 入梦Chaos | 1981 | 2025-08 |
+| [【素希TV】父母爱情](https://www.bilibili.com/video/BV1yZPczTEjd) | SSSS久樽 | 1827 | 2026-03 |
+| [【素希】会不会太甜了](https://www.bilibili.com/video/BV1ikh76xEo5) | 椰狼の鸣菓 | 1752 | 2026-09 |
+| [【狐杂谈/素希片段（可能是）最详细解说】mujica.7part1 丝线悄然易手](https://www.bilibili.com/video/BV1J5AWeaEig) | 黄白小火狐 | 1331 | 2025-02 |
+| [【AI素希】-牵丝戏](https://www.bilibili.com/video/BV1hU3UzPE54) | 玄仙居士 | 858 | 2025-07 |
+| [【MyGO填词/素希对唱】灰色与青](https://www.bilibili.com/video/BV1AWiEBjEAD) | 梓倩与威廉卡特 | 852 | 2026-01 |
+| [【素希线CUT】"慢慢喜欢你"---为双人舞曲换个bgm](https://www.bilibili.com/video/BV1WviqY3EG7) | _妙脆角先生_ | 657 | 2024-12 |
+| [【mygo配音】给素希改个坏女人声线](https://www.bilibili.com/video/BV17J3b6GExz) | 藍原かざき | 370 | 2026-07 |
+| [纯正的素希素风味](https://www.bilibili.com/video/BV1sTWz6LEe2) | 应当立希希 | 343 | 2026-11 |
+| [素希幸福好不好](https://www.bilibili.com/video/BV1wZ576tEbr) | 柑汁橘子柚 | 296 | 2026-05 |
+| [【素希】手游主要街区小对话「刚才在咖啡厅……」](https://www.bilibili.com/video/BV17GgnzwEYZ) | 术力口读术人 | 203 | 2025-07 |
+
+@[/details]
+
+**更多贴吧帖子**（按发布时间排）
+
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [素希vs乃贝：父母爱情哪个更真？](https://tieba.baidu.com/p/10282004615)　讨论帖 | 抽象收录室6324 | 2025-12 |
+| [求好看的素希二创:D](https://tieba.baidu.com/p/9943510939)　讨论帖 | lx荷包蛋🍳 | 2025-08 |
+| [素希/二创](https://tieba.baidu.com/p/9979294187)　同人文，约 5000 字 | 边走边削苹果 | 2025-08 |
+| [其实设定上素希也是有七夕接力的](https://tieba.baidu.com/p/9993442537)　图 | panzer.Ⅲ.N | 2025-08 |
+| [这素希真好嗑吧](https://tieba.baidu.com/p/9837556950)　图 | 枫叶林的奇迹 | 2025-07 |
+| [一下就听出了素世重女的本质的立希](https://tieba.baidu.com/p/9544274917)　讨论帖 | gn一个魂 | 2025-03 |
+| [素世CP分析-素希篇](https://tieba.baidu.com/p/9593864486)　解析 | 有缘相控阵 | 2025-03 |
+| [素世cp分析-素希](https://tieba.baidu.com/p/9593878093)　解析 | 有缘相控阵 | 2025-03 |
+| [做梦梦到素希了...](https://tieba.baidu.com/p/9609650272)　讨论帖 | 呵呵呵呵呵1213 | 2025-03 |
+| [有吧友想来聊聊素希吗](https://tieba.baidu.com/p/9499116410)　讨论帖 | t4Bzdea | 2025-02 |
+| [突然有点get到第九集的素希](https://tieba.baidu.com/p/9437761750)　解析 |  | 2025-01 |
+| [【素希】重组乐队从形婚开始](https://tieba.baidu.com/p/9204498430)　同人文，约 4000 字 | OZ◆Nor | 2024-10 |
+
+@[details](另有 4 条)
 
 - 册页一_一与一《[这几天磕邪教素希上头](https://tieba.baidu.com/p/9057969484)》（讨论帖，2024-06）
 - 哒－_－哒《[大家不嗑素希真是太可惜了](https://tieba.baidu.com/p/9003499518)》（讨论帖，2024-05）

@@ -290,19 +290,73 @@ MyGO 动画播出期间，贴吧有人说：「在本作几乎全是单箭头的
 
 《我喜欢的人和我的朋友在交往》是爱灯希三角的手书，播放八十多万，点赞最高的评论是「难以想象唯一 ooc 的地方是这三个人不在一个学校」。
 
-- **MAD / 手书**：《【MyGO/MAD】灯灯金曲——有多少爱可以重来》（变成骆驼守护祥子，BV1Eu4y1s7we，简介「灯灯带猫开演唱会，猜猜谁没被邀请」）、《【mygo/爱灯】不一样的天台剧情》（猫雨猫猫，BV14FuNzcE2v）、《【mygo/手书】爱灯的目击！Teto31世》（末时亦，BV12PqrBHE7X）、《【爱灯/手书】如果爱音被灰熊袭击了》（破防骑士厨授权转载，原作者 X：すーどり，BV1RWrrBGE4q）、《【mygo/手书】爱灯的催眠术》（末时亦，BV1sQRrBcEN6）、《【爱灯】假如隐瞒交往的小情侣和队友玩了国王游戏》（破防骑士厨，BV1LdRYBxEUG）、《？！拉拉！？》（丨Sunset，BV1pG5L6nERH）、《[mygo!!!!!/爱灯]抱歉，我这么可爱呢》（ZIP-EXE未响应，BV1Y77D6yECA）、《【mygo手书】假如爱音知道了自己很受欢迎》（KAIN-_-，BV1tk3Q6REUs）、《【mygo】双击帮忙推一下爱音，爱音没力气了》（呜呜长一君，BV1Nh2cYvEGz）、《爱灯合唱APT，最甜的一集》（69岁牢二次元，BV14DJz6gE7c）
+**MAD / 手书**
+
+- 《【MyGO/MAD】灯灯金曲——有多少爱可以重来》（变成骆驼守护祥子，BV1Eu4y1s7we，简介「灯灯带猫开演唱会，猜猜谁没被邀请」）
+- 《【mygo/爱灯】不一样的天台剧情》（猫雨猫猫，BV14FuNzcE2v）
+- 《【mygo/手书】爱灯的目击！Teto31世》（末时亦，BV12PqrBHE7X）
+- 《【爱灯/手书】如果爱音被灰熊袭击了》（破防骑士厨授权转载，原作者 X：すーどり，BV1RWrrBGE4q）
+- 《【mygo/手书】爱灯的催眠术》（末时亦，BV1sQRrBcEN6）
+- 《【爱灯】假如隐瞒交往的小情侣和队友玩了国王游戏》（破防骑士厨，BV1LdRYBxEUG）
+- 《？！拉拉！？》（丨Sunset，BV1pG5L6nERH）
+- 《[mygo!!!!!/爱灯]抱歉，我这么可爱呢》（ZIP-EXE未响应，BV1Y77D6yECA）
+- 《【mygo手书】假如爱音知道了自己很受欢迎》（KAIN-_-，BV1tk3Q6REUs）
+- 《【mygo】双击帮忙推一下爱音，爱音没力气了》（呜呜长一君，BV1Nh2cYvEGz）
+- 《爱灯合唱APT，最甜的一集》（69岁牢二次元，BV14DJz6gE7c）
 - **MMD**：天鹅绒寝室长的「爱灯TV」系列，如《🐧凑企鹅，我入！🐧【爱灯TV】》（BV1n8gHzBEkq）、《🐧❤️企鹅高松灯的爱情❤️🐧》（BV17X8JzCErB）
-- **WebGal 连载**：穆云诗岚的《爱灯的孩子》系列（12 话，「爱灯已成家」的未来向，如 BV14uXQBXESv、BV14i5F6UEDt）；末怜《【MyGO/爱灯】爱灯婚后日常 Milk》（BV1xi421U79Q）；似秋雨之下《【爱灯/病娇灯】看吧，她们都不爱你》（BV13CooYFEBt，改编自 LOFTER 作者 MinamoroHero 的同名文）；超仁家仁者《【爱灯||微 sox】为了成为人类……于是每天都要干嘛?!》（BV1UQYD6LEoc）
+
+**WebGal 连载**
+
+- 穆云诗岚的《爱灯的孩子》系列（12 话，「爱灯已成家」的未来向，如 BV14uXQBXESv、BV14i5F6UEDt）
+- 末怜《【MyGO/爱灯】爱灯婚后日常 Milk》（BV1xi421U79Q）
+- 似秋雨之下《【爱灯/病娇灯】看吧，她们都不爱你》（BV13CooYFEBt，改编自 LOFTER 作者 MinamoroHero 的同名文）
+- 超仁家仁者《【爱灯||微 sox】为了成为人类……于是每天都要干嘛?!》（BV1UQYD6LEoc）
 - **游戏仿作**：SUK_白桦《Mygo!!!!! 乐队女孩重度依赖》系列，仿《主播女孩重度依赖》，爱音照顾灯，如《N_1 兴奋状态 从没见过 tomorin 这么高兴过》（BV12i421S7MK）
 - **动态壁纸**：《【动态壁纸/mygo】爱灯，标题想不出来了》（阐释_Nnayi，BV1ZN4y1n7sJ；画师 twitter @lsj_tomato）
-- **AI 声线翻唱**：[yukinomira《【Anon&Tomori】如果灯没有逃跑 Here, the world!-现场录音版》](https://www.bilibili.com/video/BV1WKfhYjE9A)（11 万播放，用爱音、灯的语音模型，以 sumimi 原曲为推理源，简介说是「潜入 KTV 偷回来的一手资料」）；[Kmz-_《AI千早爱音×高松灯 - Here, the world!》](https://www.bilibili.com/video/BV1wqDDYEE4p)（5.8 万）；[迷星诗超绊《爱灯的〈好きだから。〉》](https://www.bilibili.com/video/BV1rP3e6ZEjt)（2 万，灯模型自炼，封面和画面是 AI 绘制）；[羽酱YJ《对唱碧天伴走》](https://www.bilibili.com/video/BV1u4421c7EV)（画面用官方 MV）。
+
+**AI 声线翻唱**
+
+- [yukinomira《【Anon&Tomori】如果灯没有逃跑 Here, the world!-现场录音版》](https://www.bilibili.com/video/BV1WKfhYjE9A)（11 万播放，用爱音、灯的语音模型，以 sumimi 原曲为推理源，简介说是「潜入 KTV 偷回来的一手资料」）
+- [Kmz-_《AI千早爱音×高松灯 - Here, the world!》](https://www.bilibili.com/video/BV1wqDDYEE4p)（5.8 万）
+- [迷星诗超绊《爱灯的〈好きだから。〉》](https://www.bilibili.com/video/BV1rP3e6ZEjt)（2 万，灯模型自炼，封面和画面是 AI 绘制）
+- [羽酱YJ《对唱碧天伴走》](https://www.bilibili.com/video/BV1u4421c7EV)（画面用官方 MV）
 
 @[bilibili](BV1WKfhYjE9A "【Anon&Tomori】如果灯没有逃跑 Here, the world!-现场录音版 · yukinomira · AI 声线翻唱")
 
-- **MAD / AMV**：[---ryo---《爱音与灯的「心墙」》](https://www.bilibili.com/video/BV1Yz4y1T7vv)（2.6 万）、[希音Hichan《组一辈子乐队导致的》](https://www.bilibili.com/video/BV1JkdfYyE3r)（3.3 万，BGM 林俊杰《当你》）、[咸豆浆COYS《达尔文·进化成更好的人》](https://www.bilibili.com/video/BV12h4y1A7f5)（2.1 万，简介「以扭曲开始，以纯爱结束」）、[《七里香》](https://www.bilibili.com/video/BV1hw41117UN)（3.9 万）、[银树枝《谁说世界早已没有选择》](https://www.bilibili.com/video/BV1tJHJe7ESM)（剧情 MAD，李荣浩《模特》）、[AnDRed_T《今天我依旧会照耀着你》](https://www.bilibili.com/video/BV1GXjhzKEYa)（2025 年 MAD 创作大赛）、[遥憨《彼此仿若一人 无法分离 Two As One》](https://www.bilibili.com/video/BV1aKHtzBEhJ)、[xiao-yf《我的爱会攀上窗台盛放……》](https://www.bilibili.com/video/BV1cxqoBpEqU)（BGM《心墙》）、[シグレナギヤ《一首歌很短，一辈子还很长》](https://www.bilibili.com/video/BV1N6oUYFEkN)。
-- **手书**：[《一緒に迷子になろう》](https://www.bilibili.com/video/BV1SaVD68ELq)（2.5 万）、[《ブレーメン》](https://www.bilibili.com/video/BV1ugZdYoEN8)（淇五行缺水，简介说「虽然说是爱灯但是实际上跟友情向没有区别」）、[吉利蛋真的很萌萌哒《要学会说不的tomorin！》](https://www.bilibili.com/video/BV1P1x76dEif)、[《爱灯的undo》](https://www.bilibili.com/video/BV1bWpV6CEHg)（描改手书）。
-- **填词**：[百合教母出云子《"所谓天堂 是坚定的迷茫"》](https://www.bilibili.com/video/BV1n4dXYhE9f)（填词 @羽倾青流）、[抽象的棋手《大展鸿图 爱音家别墅里面唱k》](https://www.bilibili.com/video/BV1dUGQz9EN2)、[《爱的供养》](https://www.bilibili.com/video/BV1uh63YXEMc)（UP 账号已注销，声源用 ACE Studio）。另有菠萝塞一口的[《【R&B之爱灯】LOVE SONG》](https://www.bilibili.com/video/BV1vTpBzrE9b)（方大同）。
-- **剧情向**：[《【爱灯】耳朵进水的爱音把灯逼成了病娇》](https://www.bilibili.com/video/BV1yShpzKEe2)（人海右的坚定拥护者，6.9 万播放，改编自老福特同名文，WebGAL）；[哈曰天《当高松灯绑定了【一辈子系统】》](https://www.bilibili.com/video/BV1Qn4y197WC)（#6 有 8.4 万播放）；PA-Fantasy 的[《迷子十年：失业爱音遇见歌手灯》](https://www.bilibili.com/video/BV1igP5eTEQh)（背景是乐队成立十年后，失业的爱音回老家）；[baka小巡《如果灯和爱音是初中同学》](https://www.bilibili.com/video/BV16wUSYvEbX)（灯生贺，第一次做二创）；[毒奶猫圆圆《灯祥感情迅速升温，千早爱音终于要退出MYGO？》](https://www.bilibili.com/video/BV15N411j7iM)（#1「千早爱音绝对不是代餐」）；[《当爱灯有了小孩……》](https://www.bilibili.com/video/BV1v2mBBHEzT)（原作者 X：すーどり@misumi_suki，搬运嵌字）；[北风的猫5306《学会采耳的爱音在天文部探索灯的耳洞》](https://www.bilibili.com/video/BV1T9u1zjEqQ)，简介：「但是，灯很喜欢而且很享受！」
+**MAD / AMV**
+
+- [---ryo---《爱音与灯的「心墙」》](https://www.bilibili.com/video/BV1Yz4y1T7vv)（2.6 万）
+- [希音Hichan《组一辈子乐队导致的》](https://www.bilibili.com/video/BV1JkdfYyE3r)（3.3 万，BGM 林俊杰《当你》）
+- [咸豆浆COYS《达尔文·进化成更好的人》](https://www.bilibili.com/video/BV12h4y1A7f5)（2.1 万，简介「以扭曲开始，以纯爱结束」）
+- [《七里香》](https://www.bilibili.com/video/BV1hw41117UN)（3.9 万）
+- [银树枝《谁说世界早已没有选择》](https://www.bilibili.com/video/BV1tJHJe7ESM)（剧情 MAD，李荣浩《模特》）
+- [AnDRed_T《今天我依旧会照耀着你》](https://www.bilibili.com/video/BV1GXjhzKEYa)（2025 年 MAD 创作大赛）
+- [遥憨《彼此仿若一人 无法分离 Two As One》](https://www.bilibili.com/video/BV1aKHtzBEhJ)
+- [xiao-yf《我的爱会攀上窗台盛放……》](https://www.bilibili.com/video/BV1cxqoBpEqU)（BGM《心墙》）
+- [シグレナギヤ《一首歌很短，一辈子还很长》](https://www.bilibili.com/video/BV1N6oUYFEkN)
+
+**手书**
+
+- [《一緒に迷子になろう》](https://www.bilibili.com/video/BV1SaVD68ELq)（2.5 万）
+- [《ブレーメン》](https://www.bilibili.com/video/BV1ugZdYoEN8)（淇五行缺水，简介说「虽然说是爱灯但是实际上跟友情向没有区别」）
+- [吉利蛋真的很萌萌哒《要学会说不的tomorin！》](https://www.bilibili.com/video/BV1P1x76dEif)
+- [《爱灯的undo》](https://www.bilibili.com/video/BV1bWpV6CEHg)（描改手书）
+
+**填词**
+
+- [百合教母出云子《"所谓天堂 是坚定的迷茫"》](https://www.bilibili.com/video/BV1n4dXYhE9f)（填词 @羽倾青流）
+- [抽象的棋手《大展鸿图 爱音家别墅里面唱k》](https://www.bilibili.com/video/BV1dUGQz9EN2)
+- [《爱的供养》](https://www.bilibili.com/video/BV1uh63YXEMc)（UP 账号已注销，声源用 ACE Studio）。另有菠萝塞一口的[《【R&B之爱灯】LOVE SONG》](https://www.bilibili.com/video/BV1vTpBzrE9b)（方大同）
+
+**剧情向**
+
+- [《【爱灯】耳朵进水的爱音把灯逼成了病娇》](https://www.bilibili.com/video/BV1yShpzKEe2)（人海右的坚定拥护者，6.9 万播放，改编自老福特同名文，WebGAL）
+- [哈曰天《当高松灯绑定了【一辈子系统】》](https://www.bilibili.com/video/BV1Qn4y197WC)（#6 有 8.4 万播放）
+- PA-Fantasy 的[《迷子十年：失业爱音遇见歌手灯》](https://www.bilibili.com/video/BV1igP5eTEQh)（背景是乐队成立十年后，失业的爱音回老家）
+- [baka小巡《如果灯和爱音是初中同学》](https://www.bilibili.com/video/BV16wUSYvEbX)（灯生贺，第一次做二创）
+- [毒奶猫圆圆《灯祥感情迅速升温，千早爱音终于要退出MYGO？》](https://www.bilibili.com/video/BV15N411j7iM)（#1「千早爱音绝对不是代餐」）
+- [《当爱灯有了小孩……》](https://www.bilibili.com/video/BV1v2mBBHEzT)（原作者 X：すーどり@misumi_suki，搬运嵌字）
+- [北风的猫5306《学会采耳的爱音在天文部探索灯的耳洞》](https://www.bilibili.com/video/BV1T9u1zjEqQ)，简介：「但是，灯很喜欢而且很享受！」
 
 ### 6.2 图
 
@@ -319,115 +373,169 @@ B 站专栏里有 SiN_Ask 整理的《やぶのき老师的爱灯合集》、Sin
 ### 6.3 文
 
 - **贴吧 2024 年的爱灯安利整理帖**（踏上旅途snow）推荐的 LOFTER 文：saki614《唱诗企鹅》《闪光团子虫》《红叶来信》《地上行星》；梣《金鱼游于夏之梦》《奇迹自石头以上发生》《逃出口Ⅰ》；人生论者《Penguin's Detour》；Q太《爱无形》；无路一矢《星与泪滴与迷失之歌》；感外视线。《海要去向何方》；走无常《虺梦无终》系列；ihatemylife《无心人》；萝罗夕·Rho《银河列车与爱的邀约》；氷川胡桃《夕阳潮》；樱日狂想《音一会》《吻与爱互为表里》。墙外推荐了 pixiv 作者 OHATA 的《将你杀死的话语》《翻过身来吧，空蝉》（黑羽仙洛翻译）。帖主自己的说法是：「作为什么都可以推的 cdd，个人觉得爱灯的尤其犯规之处在于双向平等的互相支持……这对在原作的补完基础上其实蛮难有更创意式地发挥。」
-- **B 站专栏**：里芙《【爱灯】控制不住》、乌氏粘度计《【爱灯】灯的发烧之后》、洛猫猫不是猫《【MyGO 爱灯】Again》、好梦在何方nanoda《【爱灯】千里姻缘一线签》
+
+**B 站专栏**
+
+- 里芙《【爱灯】控制不住》
+- 乌氏粘度计《【爱灯】灯的发烧之后》
+- 洛猫猫不是猫《【MyGO 爱灯】Again》
+- 好梦在何方nanoda《【爱灯】千里姻缘一线签》
 - **pixiv 小说**：鬼翅融《企鹅的忏悔日记》（novel 21316888）
-- **安科**：NGA 上有《[安科/安价] 特级咒术师高松灯要和千早爱音打一辈子咒灵?》（tid=46246862）、《[安科] 高松灯今天的石》（tid=45170795）、《[安科] [东方project] 千早爱音想在幻想乡找齐乐队少女》（tid=42765988）；NGA 另有爱灯散图楼（tid=46467243）
 
-- **更多 B 站视频（按播放排）**：北风的猫5306《[【爱灯】”tomorin别哭啦，我只是换了一种方式陪伴你“](https://www.bilibili.com/video/BV1Gg75z9Eaa)》（2.9 万播放，2025-05）；LightningO0o《[爱音战败后集结复仇莫偷袭素世替换灯和大喵让祥崩溃感化然后爱灯](https://www.bilibili.com/video/BV1KBpb6JELw)》（1.6 万播放，2026-10）；殻殻殻殻子《[（衤卜）【爱灯】s○x需要的啊！](https://www.bilibili.com/video/BV1fYGVznEjQ)》（8594 播放，2025-07）；金灿灿的橘子www《[【爱灯】酒后/界限](https://www.bilibili.com/video/BV1usANzpE37)》（6997 播放，2026-03）；超重的酒精灯《[【高松灯生日会单品】我们都被生命所厌恶着【爱灯】【剧情MAD】](https://www.bilibili.com/video/BV1aeynBdEra)》（6960 播放，2025-11）；粉色苦瓜心情《[【MyGO】Airwaves ——献给爱灯的真情羁绊【补字幕】](https://www.bilibili.com/video/BV1c4ak6qEvs)》（6788 播放，2026-10）；-realself-《[我愿称之为爱灯人圣经…mygo 爱灯cp同人志-䛛恋詩 简短开箱](https://www.bilibili.com/video/BV1VZZEYFEPG)》（6175 播放，2025-03）；雪菜人啊啊啊《[【MyGo/爱灯MAD】“ 若能与你一同化作星座”](https://www.bilibili.com/video/BV1GN411W7nB)》（5957 播放，2023-09）；金灿灿的橘子www《[【爱灯】青春烦恼/爱的身份](https://www.bilibili.com/video/BV1sUL96PEAJ)》（5859 播放，2026-06）；北风的猫5306《[【爱灯】我喜欢你这件事你到底知不知道鸭？](https://www.bilibili.com/video/BV1mGcjzGE48)》（5745 播放，2026-02）；多倍体深海食人寄居蟹《[【爱灯】【手书】fly me to the star](https://www.bilibili.com/video/BV17Tz1BXEbM)》（5499 播放，2026-01）；无法访问em《[【AI爱灯】《风吹落花·DJ戏腔版》对+合唱【B萌应援】](https://www.bilibili.com/video/BV1o83d6JEkY)》（5406 播放，2026-08）。
+**安科**
 
-@[details](另有 44 条，同样按播放排)
+- NGA 上有《[安科/安价] 特级咒术师高松灯要和千早爱音打一辈子咒灵?》（tid=46246862）
+- 《[安科] 高松灯今天的石》（tid=45170795）
+- 《[安科] [东方project] 千早爱音想在幻想乡找齐乐队少女》（tid=42765988）；NGA 另有爱灯散图楼（tid=46467243）
 
-- 艾萨克_崭新出厂《[【mygo】从夯到NPC，给爱灯webgal剧情向二创排个名！](https://www.bilibili.com/video/BV1zusnzPEWm)》（4900 播放，2025-10）
-- 高松型结灯《[爱灯神人转场](https://www.bilibili.com/video/BV1dzLr6DErs)》（4651 播放，2026-05）
-- 欠草偷摸零《[（已完结/扭曲向/爱灯）爱死爱墓](https://www.bilibili.com/video/BV1oGHe6mEXA)》（4461 播放，2026-10）
-- 枫沫LZ《[【MyGO!!!!!/爱灯/MAD】可爱女人](https://www.bilibili.com/video/BV1ZN4y1s7ED)》（4266 播放，2023-12）
-- 失真偷摸零《[<爱灯>知晓一切的爱音回到了曾经与灯一起待着的天文部，在这里她看到了——（7）](https://www.bilibili.com/video/BV1sx9yYGEiV)》（3976 播放，2025-03）
-- 破防骑士厨《[【粥味/爱灯】假如灯的“饺子”天下最美味？](https://www.bilibili.com/video/BV1pKhU6HEGu)》（3517 播放，2026-09）
-- 账号已注销《[【爱灯】（上）说好排练，你俩怎么贴贴到一起了？偷偷写情话被同班暗恋对象发现了！【上】](https://www.bilibili.com/video/BV1PSw8zEEq5)》（3479 播放，2026-03）
-- baka小巡《[【MyGO/爱灯】如果灯和爱音是初中同学#6](https://www.bilibili.com/video/BV1QmcheNEU9)》（3474 播放，2025-01）
-- 溶溶溶容溶解《[【爱灯】ageha](https://www.bilibili.com/video/BV1E38czfExa)》（3370 播放，2025-07）
-- 芝士雪狸捏《[【爱灯/小爱音梦到和灯灯结婚了?！】](https://www.bilibili.com/video/BV1AKtr6tE7z)》（3358 播放，2026-09）
-- 滑稽之神哒《[【MyGO/爱灯】只是某个由爱音代班送灯回家的夜晚](https://www.bilibili.com/video/BV1theGzJEoz)》（3296 播放，2025-08）
-- silvertulip_114G《[【MYGO/爱灯/嗜睡症候群】是我喜欢的二创，直接开画](https://www.bilibili.com/video/BV1pm8dzXE7N)》（2280 播放，2025-07）
-- 雪人不是拿来吃的《[啊啊啊宝宝你是一个爱灯…](https://www.bilibili.com/video/BV1cq4L67E6c)》（2267 播放，2026-11）
-- Another_Serval《[【MyGO假药/爱灯】等雨停](https://www.bilibili.com/video/BV12fBRYvEpH)》（2262 播放，2024-11）
-- 胖头鱼GINGA《[【爱灯】一辈子](https://www.bilibili.com/video/BV1phvqB8Eqj)》（2171 播放，2025-12）
-- 无敌写诗大王《[【爱灯/MAD】「僕は...」—“是你让我看到，这世界有多么美丽”](https://www.bilibili.com/video/BV1gWZ6BGEKz)》（2049 播放，2026-02）
-- 芝士雪狸捏《[【爱灯】爱音，和企鹅一起征服北极！（?）](https://www.bilibili.com/video/BV1aypt6xEnu)》（2030 播放，2026-10）
-- 千早の牢肖《[爱灯情歌！全站最直白最区《碧天伴走》中文填词？（无翻唱）](https://www.bilibili.com/video/BV1rGgC6JEUi)》（1923 播放，2026-07）
-- 千早有爱灯《[【mygo/爱灯】假如爱音压力爆表并且离开了灯（上）？！](https://www.bilibili.com/video/BV1YyaY6PEsR)》（1802 播放，2026-09）
-- 双木LYS《[也许是另类的爱灯合照](https://www.bilibili.com/video/BV1AuHP6uE66)》（1786 播放，2026-10）
-- 破防骑士厨《[【爱灯】假如小灯在万圣节去要糖果~](https://www.bilibili.com/video/BV193xn61Evk)》（1722 播放，2026-10）
-- 一匹善长奔跑的马《[狐狸和道士（爱灯）](https://www.bilibili.com/video/BV1wvxC6bEsh)》（1583 播放，2026-10）
-- 红中CCB《[万圣节の爱灯](https://www.bilibili.com/video/BV1mGxx6nERe)》（1507 播放，2026-11）
-- 三文鳕鱼堡《[爱灯｜感谢你的出现 过去往事如烟](https://www.bilibili.com/video/BV1yBtN6fEG1)》（1159 播放，2026-08）
-- 亚凉頁《[【爱灯/Mad】Misty Memory](https://www.bilibili.com/video/BV12sFDzMEnk)》（1125 播放，2026-02）
-- 鱼的椰壳里《[【二创/爱灯】旧回忆止于水族馆](https://www.bilibili.com/video/BV1avKn6hEbm)》（1093 播放，2026-07）
-- 亿条魔法鱼《[【MyGO/爱灯/混剪】“我们一起，在迷失中前进”](https://www.bilibili.com/video/BV1antNzHEjJ)》（1048 播放，2025-08）
-- 子夜抒怀T_《[【Mygo/爱灯】只是顺便而已 #第4话的一半](https://www.bilibili.com/video/BV1rQHV6hEN4)》（1036 播放，2026-10）
-- 亿条魔法鱼《[【MyGO/爱灯】有点甜](https://www.bilibili.com/video/BV1Yjb3zGE7r)》（903 播放，2025-08）
-- 试试昵称可以几个字呀《[【MYGO】爱灯的《Love Story》](https://www.bilibili.com/video/BV1s1DVY7Eau)》（764 播放，2024-11）
-- LightningO0o《[爱灯 说爱你](https://www.bilibili.com/video/BV1Kcn862Eh2)》（727 播放，2026-10）
-- 小雨maru《[【MyGO/爱灯】心灵的创可贴](https://www.bilibili.com/video/BV13S411w7Gj)》（625 播放，2024-07）
-- 磁包《[【爱灯】「ai」世界上的另一个我](https://www.bilibili.com/video/BV1atsozoEFb)》（575 播放，2025-10）
-- 自娱唱片《[【MyGO金曲/爱灯】我不想你默然离开/《空气》](https://www.bilibili.com/video/BV1jsWGe2EgT)》（571 播放，2024-08）
-- 末特辽《[迷子集会爱灯Cut](https://www.bilibili.com/video/BV1J142167Zz)》（552 播放，2024-05）
-- 海归丸山彩《[【爱灯/MAD】绝对不会放开你的手](https://www.bilibili.com/video/BV1FxHy6SEkC)》（460 播放，2026-10）
-- 藕树w《[【Mygo/爱灯】听你说](https://www.bilibili.com/video/BV1x4VieMEmP)》（396 播放，2024-06）
-- 一直赖宿室《[【爱音生贺/爱灯/mad】“谁的眼泪惹哭了雨云”](https://www.bilibili.com/video/BV13UbG6FEFg)》（386 播放，2026-09）
-- 次卿迪奥猫《[【MyGO/爱灯MAD】长夜未央 前路盛放](https://www.bilibili.com/video/BV1Lbb76EEvk)》（360 播放，2026-09）
-- 自娱唱片《[【MyGO金曲/爱灯】但是，心却跳动在/《左边》](https://www.bilibili.com/video/BV1raCGYQE56)》（326 播放，2024-12）
-- 寒月溪ovo《[【MYGO/爱灯】你就像天外来物一样](https://www.bilibili.com/video/BV1u28U6cEx5)》（294 播放，2026-08）
-- 八佰伴片柠《[【AI爱灯】误红妆](https://www.bilibili.com/video/BV1bwnF6eEvD)》（184 播放，2026-10）
-- 白波跃水《[OurNotes视角故事 爱灯水族馆](https://www.bilibili.com/video/BV16Rae6LEBG)》（166 播放，2026-09）
-- 账号已注销《[【音乐】爱灯-vinethen-Remix](https://www.bilibili.com/video/BV1ZMWH6SEUr)》（25 播放，2026-11）
+**更多 B 站视频**（按播放排）
 
-@[/details]
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【爱灯】”tomorin别哭啦，我只是换了一种方式陪伴你“](https://www.bilibili.com/video/BV1Gg75z9Eaa) | 北风的猫5306 | 2.9 万 | 2025-05 |
+| [爱音战败后集结复仇莫偷袭素世替换灯和大喵让祥崩溃感化然后爱灯](https://www.bilibili.com/video/BV1KBpb6JELw) | LightningO0o | 1.6 万 | 2026-10 |
+| [（衤卜）【爱灯】s○x需要的啊！](https://www.bilibili.com/video/BV1fYGVznEjQ) | 殻殻殻殻子 | 8594 | 2025-07 |
+| [【爱灯】酒后/界限](https://www.bilibili.com/video/BV1usANzpE37) | 金灿灿的橘子www | 6997 | 2026-03 |
+| [【高松灯生日会单品】我们都被生命所厌恶着【爱灯】【剧情MAD】](https://www.bilibili.com/video/BV1aeynBdEra) | 超重的酒精灯 | 6960 | 2025-11 |
+| [【MyGO】Airwaves ——献给爱灯的真情羁绊【补字幕】](https://www.bilibili.com/video/BV1c4ak6qEvs) | 粉色苦瓜心情 | 6788 | 2026-10 |
+| [我愿称之为爱灯人圣经…mygo 爱灯cp同人志-䛛恋詩 简短开箱](https://www.bilibili.com/video/BV1VZZEYFEPG) | -realself- | 6175 | 2025-03 |
+| [【MyGo/爱灯MAD】“ 若能与你一同化作星座”](https://www.bilibili.com/video/BV1GN411W7nB) | 雪菜人啊啊啊 | 5957 | 2023-09 |
+| [【爱灯】青春烦恼/爱的身份](https://www.bilibili.com/video/BV1sUL96PEAJ) | 金灿灿的橘子www | 5859 | 2026-06 |
+| [【爱灯】我喜欢你这件事你到底知不知道鸭？](https://www.bilibili.com/video/BV1mGcjzGE48) | 北风的猫5306 | 5745 | 2026-02 |
+| [【爱灯】【手书】fly me to the star](https://www.bilibili.com/video/BV17Tz1BXEbM) | 多倍体深海食人寄居蟹 | 5499 | 2026-01 |
+| [【AI爱灯】《风吹落花·DJ戏腔版》对+合唱【B萌应援】](https://www.bilibili.com/video/BV1o83d6JEkY) | 无法访问em | 5406 | 2026-08 |
 
-- **更多专栏（按阅读排）**：里芙《[【爱灯】控制不住](https://www.bilibili.com/read/cv27165447)》（阅读 41432）；超勇的厉鬼《[【Mygo/爱灯】天文部的星空](https://www.bilibili.com/read/cv28963220)》（阅读 20094）；笑得正派《[【破防指南】你:“爱灯好嗑”，我:“爱灯烂完了”。当下节奏的结果就是你和圈子都坏掉](https://www.bilibili.com/read/cv40746823)》（阅读 11163）；SiN_Ask《[【MyGO!!!!!】やぶのき老师的爱灯合集](https://www.bilibili.com/read/cv27798370)》（阅读 6007）；虾头睦子米《[【怪味爱灯】 独有欲](https://www.bilibili.com/read/cv43854133)》（阅读 3561）；黑羽仙洛《[【授权翻译】将你杀死的话语【MyGO】【千早爱音×高松灯】](https://www.bilibili.com/read/cv27798786)》（阅读 3439）；Sinogi《[【MyGO!!!!!】【爱灯】膝毯（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv28273713)》（阅读 2750）；黑羽仙洛《[【授权翻译】翻过身来吧，空蝉。【MyGO】【千早爱音×高松灯】](https://www.bilibili.com/read/cv27784994)》（阅读 2705）；早川与飞鸟仍在人间《[【爱灯/退坑作/he】去北国吧。](https://www.bilibili.com/read/cv45292775)》（阅读 2698）；柚風《[【爱灯同人】吸血鬼](https://www.bilibili.com/read/cv26641562)》（阅读 2468）；某科学的对苯二酚《[【爱灯/ksar/筑白】【女孩节特辑】邦邦闯关问答综艺](https://www.bilibili.com/read/cv41180682)》（阅读 2453）；某科学的对苯二酚《[【爱灯】【情人节特辑】巧克力风波](https://www.bilibili.com/read/cv40721648)》（阅读 1872）。
+@[details](另有 44 条)
 
-@[details](另有 46 条，同样按阅读排)
-
-- AH141《[【爱灯】天文部的一辈子](https://www.bilibili.com/read/cv34073059)》（阅读 1819）
-- 桜流兔BunnysAKurA《[【MyGO】灵魂互换，但是同居爱灯](https://www.bilibili.com/read/cv33789130)》（阅读 1629）
-- Sinogi《[【MyGO!!!!!】【爱灯】电风扇（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv37022184)》（阅读 1572）
-- 潜行者M《[【MyGO/同人/爱灯】最终心愿](https://www.bilibili.com/read/cv27433311)》（阅读 1570）
-- 早川与飞鸟仍在人间《[【爱灯/be/异地】氧化](https://www.bilibili.com/read/cv45268011)》（阅读 1555）
-- 某科学的对苯二酚《[【爱灯】天文部的长椅太窄了？！](https://www.bilibili.com/read/cv46740875)》（阅读 1355）
-- 某科学的对苯二酚《[【爱灯】小企鹅也不可以有恋爱脑](https://www.bilibili.com/read/cv40464831)》（阅读 1308）
-- 邱凌雁《[【爱灯】迷失于回忆](https://www.bilibili.com/read/cv26789469)》（阅读 1148）
-- AH141《[【千灯映星河Day4 23:00/爱灯】最需要的你](https://www.bilibili.com/read/cv37181148)》（阅读 1057）
-- 睦叶若曦《[爱与创可贴——爱灯同人](https://www.bilibili.com/read/cv50491844)》（阅读 949）
-- 超级风火伦《[【爱灯】啾（原作者：なずな）](https://www.bilibili.com/read/cv34376420)》（阅读 946）
-- 二爻二爻二《[【mygoMAD】爱灯 写给我第一个喜欢的女孩的歌](https://www.bilibili.com/read/cv28406552)》（阅读 924）
-- Ameko0819《[【授权转载/mygo同人文】纯粹感性承诺（千早爱音×高松灯）](https://www.bilibili.com/read/cv40387028)》（阅读 856）
-- 桜流兔BunnysAKurA《[【爱灯】过度依爱](https://www.bilibili.com/read/cv28577218)》（阅读 786）
-- 桜流兔BunnysAKurA《[【MYGO/爱灯】某些令人在意的](https://www.bilibili.com/read/cv27361582)》（阅读 715）
-- 金灿灿的橘子www《[【爱灯】海棠花](https://www.bilibili.com/read/cv47481507)》（阅读 677）
-- 超级D大X《[【爱灯】高松灯的一日消失（#1&#2）](https://www.bilibili.com/read/cv39916827)》（阅读 596）
-- 捣鼓爱唱的八幡雫《[【爱灯的孩子】完结CG与隐藏壁纸纪念](https://www.bilibili.com/read/cv52055113)》（阅读 525）
-- 捣鼓爱唱的八幡雫《[《爱灯的孩子》专属表情包](https://www.bilibili.com/read/cv51983618)》（阅读 494）
-- トワツガイ-百合央《[迷途爱 歌词中2（爱灯、剧中剧）](https://www.bilibili.com/read/cv26816682)》（阅读 486）
-- 符文司制《[【邦多利×宝可梦】爱音的旅途#3 灯和霸主](https://www.bilibili.com/read/cv34297242)》（阅读 421）
-- 这有个十二《[高松灯＆千早爱音 ♥](https://www.bilibili.com/read/cv43734511)》（阅读 314）
-- 阿塔尼斯主教《[【友情巧克力】爱灯篇](https://www.bilibili.com/read/cv41441432)》（阅读 287）
-- 潜行者M《[【Mygo/同人/爱灯】圣诞前夜](https://www.bilibili.com/read/cv28745952)》（阅读 272）
-- 捣鼓爱唱的八幡雫《[《爱灯的孩子》神秘表情包 · 第一弹！](https://www.bilibili.com/read/cv52801604)》（阅读 261）
-- 紫昕keyboard《[mygo爱灯cp（帕累托最优）](https://www.bilibili.com/read/cv34057293)》（阅读 248）
-- 潜行者M《[【MyGO/同人/爱灯】螺旋楼梯](https://www.bilibili.com/read/cv33287679)》（阅读 241）
-- Kaltz_Lech《[【MyGO同人二创/爱灯】眼泪里的星光](https://www.bilibili.com/read/cv33902737)》（阅读 240）
-- 潜行者M《[【MyGO/同人/爱灯】千年](https://www.bilibili.com/read/cv31020395)》（阅读 233）
-- AnonCosmos《[迷途之孙—爱灯的孩子～](https://www.bilibili.com/read/cv52804253)》（阅读 233）
-- 北地雪魔氏《[【爱灯】假如爱音第十集往楼下跑，但好像混入了神金的设定…](https://www.bilibili.com/read/cv43049447)》（阅读 196）
-- Kaltz_Lech《[【MyGO同人二创/爱灯】原谅我这一首，只为你而作的歌](https://www.bilibili.com/read/cv34169645)》（阅读 183）
-- 小鱼子也《[《被爱灯收养的蝉》——其一，三生万物](https://www.bilibili.com/read/cv42558048)》（阅读 158）
-- TYYyaiwj《[【爱灯】耍酒疯？](https://www.bilibili.com/read/cv53087558)》（阅读 149）
-- 无眼猫《[【同人】【爱灯】千早爱音，拨动灯的心弦③](https://www.bilibili.com/read/cv41023060)》（阅读 149）
-- 灯之诗《[［mygo\爱灯］一起看星星！](https://www.bilibili.com/read/cv52727713)》（阅读 130）
-- 无眼猫《[【同人】【爱灯】千早爱音，拨动灯的心弦④](https://www.bilibili.com/read/cv41016451)》（阅读 128）
-- Kaltz_Lech《[【MyGO同人二创/爱灯】爱你的星空](https://www.bilibili.com/read/cv33990354)》（阅读 124）
-- 小迪咯_PA2hiro《[BDmygo（爱灯向）同人短文：食欲之秋](https://www.bilibili.com/read/cv35772557)》（阅读 112）
-- 无眼猫《[【同人】【爱灯】千早爱音，拨动灯的心弦②](https://www.bilibili.com/read/cv41002808)》（阅读 103）
-- QW_安歌《[我是灯和爱音厨](https://www.bilibili.com/read/cv41082549)》（阅读 92）
-- 无眼猫《[【同人】【爱灯】千早爱音，拨动灯的心弦⑥](https://www.bilibili.com/read/cv41023015)》（阅读 88）
-- Lily-chanです《[对于爱音是灯幻想出来的理想人格投射的假说分析](https://www.bilibili.com/read/cv47834457)》（阅读 83）
-- kkk是啥子《[什么叫做无所不能的高松灯？/假如千早爱音去混黑道#1](https://www.bilibili.com/read/cv44869313)》（阅读 49）
-- 零米唐黄牛《[爱音与灯数星星](https://www.bilibili.com/read/cv45131269)》（阅读 44）
-- 闲鱼轩风《[（mygo/爱灯同人）二人的烟花](https://www.bilibili.com/read/cv53337947)》（阅读 14）
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【mygo】从夯到NPC，给爱灯webgal剧情向二创排个名！](https://www.bilibili.com/video/BV1zusnzPEWm) | 艾萨克_崭新出厂 | 4900 | 2025-10 |
+| [爱灯神人转场](https://www.bilibili.com/video/BV1dzLr6DErs) | 高松型结灯 | 4651 | 2026-05 |
+| [（已完结/扭曲向/爱灯）爱死爱墓](https://www.bilibili.com/video/BV1oGHe6mEXA) | 欠草偷摸零 | 4461 | 2026-10 |
+| [【MyGO!!!!!/爱灯/MAD】可爱女人](https://www.bilibili.com/video/BV1ZN4y1s7ED) | 枫沫LZ | 4266 | 2023-12 |
+| [<爱灯>知晓一切的爱音回到了曾经与灯一起待着的天文部，在这里她看到了——（7）](https://www.bilibili.com/video/BV1sx9yYGEiV) | 失真偷摸零 | 3976 | 2025-03 |
+| [【粥味/爱灯】假如灯的“饺子”天下最美味？](https://www.bilibili.com/video/BV1pKhU6HEGu) | 破防骑士厨 | 3517 | 2026-09 |
+| [【爱灯】（上）说好排练，你俩怎么贴贴到一起了？偷偷写情话被同班暗恋对象发现了！【上】](https://www.bilibili.com/video/BV1PSw8zEEq5) | 账号已注销 | 3479 | 2026-03 |
+| [【MyGO/爱灯】如果灯和爱音是初中同学#6](https://www.bilibili.com/video/BV1QmcheNEU9) | baka小巡 | 3474 | 2025-01 |
+| [【爱灯】ageha](https://www.bilibili.com/video/BV1E38czfExa) | 溶溶溶容溶解 | 3370 | 2025-07 |
+| [【爱灯/小爱音梦到和灯灯结婚了?！】](https://www.bilibili.com/video/BV1AKtr6tE7z) | 芝士雪狸捏 | 3358 | 2026-09 |
+| [【MyGO/爱灯】只是某个由爱音代班送灯回家的夜晚](https://www.bilibili.com/video/BV1theGzJEoz) | 滑稽之神哒 | 3296 | 2025-08 |
+| [【MYGO/爱灯/嗜睡症候群】是我喜欢的二创，直接开画](https://www.bilibili.com/video/BV1pm8dzXE7N) | silvertulip_114G | 2280 | 2025-07 |
+| [啊啊啊宝宝你是一个爱灯…](https://www.bilibili.com/video/BV1cq4L67E6c) | 雪人不是拿来吃的 | 2267 | 2026-11 |
+| [【MyGO假药/爱灯】等雨停](https://www.bilibili.com/video/BV12fBRYvEpH) | Another_Serval | 2262 | 2024-11 |
+| [【爱灯】一辈子](https://www.bilibili.com/video/BV1phvqB8Eqj) | 胖头鱼GINGA | 2171 | 2025-12 |
+| [【爱灯/MAD】「僕は...」—“是你让我看到，这世界有多么美丽”](https://www.bilibili.com/video/BV1gWZ6BGEKz) | 无敌写诗大王 | 2049 | 2026-02 |
+| [【爱灯】爱音，和企鹅一起征服北极！（?）](https://www.bilibili.com/video/BV1aypt6xEnu) | 芝士雪狸捏 | 2030 | 2026-10 |
+| [爱灯情歌！全站最直白最区《碧天伴走》中文填词？（无翻唱）](https://www.bilibili.com/video/BV1rGgC6JEUi) | 千早の牢肖 | 1923 | 2026-07 |
+| [【mygo/爱灯】假如爱音压力爆表并且离开了灯（上）？！](https://www.bilibili.com/video/BV1YyaY6PEsR) | 千早有爱灯 | 1802 | 2026-09 |
+| [也许是另类的爱灯合照](https://www.bilibili.com/video/BV1AuHP6uE66) | 双木LYS | 1786 | 2026-10 |
+| [【爱灯】假如小灯在万圣节去要糖果~](https://www.bilibili.com/video/BV193xn61Evk) | 破防骑士厨 | 1722 | 2026-10 |
+| [狐狸和道士（爱灯）](https://www.bilibili.com/video/BV1wvxC6bEsh) | 一匹善长奔跑的马 | 1583 | 2026-10 |
+| [万圣节の爱灯](https://www.bilibili.com/video/BV1mGxx6nERe) | 红中CCB | 1507 | 2026-11 |
+| [爱灯｜感谢你的出现 过去往事如烟](https://www.bilibili.com/video/BV1yBtN6fEG1) | 三文鳕鱼堡 | 1159 | 2026-08 |
+| [【爱灯/Mad】Misty Memory](https://www.bilibili.com/video/BV12sFDzMEnk) | 亚凉頁 | 1125 | 2026-02 |
+| [【二创/爱灯】旧回忆止于水族馆](https://www.bilibili.com/video/BV1avKn6hEbm) | 鱼的椰壳里 | 1093 | 2026-07 |
+| [【MyGO/爱灯/混剪】“我们一起，在迷失中前进”](https://www.bilibili.com/video/BV1antNzHEjJ) | 亿条魔法鱼 | 1048 | 2025-08 |
+| [【Mygo/爱灯】只是顺便而已 #第4话的一半](https://www.bilibili.com/video/BV1rQHV6hEN4) | 子夜抒怀T_ | 1036 | 2026-10 |
+| [【MyGO/爱灯】有点甜](https://www.bilibili.com/video/BV1Yjb3zGE7r) | 亿条魔法鱼 | 903 | 2025-08 |
+| [【MYGO】爱灯的《Love Story》](https://www.bilibili.com/video/BV1s1DVY7Eau) | 试试昵称可以几个字呀 | 764 | 2024-11 |
+| [爱灯 说爱你](https://www.bilibili.com/video/BV1Kcn862Eh2) | LightningO0o | 727 | 2026-10 |
+| [【MyGO/爱灯】心灵的创可贴](https://www.bilibili.com/video/BV13S411w7Gj) | 小雨maru | 625 | 2024-07 |
+| [【爱灯】「ai」世界上的另一个我](https://www.bilibili.com/video/BV1atsozoEFb) | 磁包 | 575 | 2025-10 |
+| [【MyGO金曲/爱灯】我不想你默然离开/《空气》](https://www.bilibili.com/video/BV1jsWGe2EgT) | 自娱唱片 | 571 | 2024-08 |
+| [迷子集会爱灯Cut](https://www.bilibili.com/video/BV1J142167Zz) | 末特辽 | 552 | 2024-05 |
+| [【爱灯/MAD】绝对不会放开你的手](https://www.bilibili.com/video/BV1FxHy6SEkC) | 海归丸山彩 | 460 | 2026-10 |
+| [【Mygo/爱灯】听你说](https://www.bilibili.com/video/BV1x4VieMEmP) | 藕树w | 396 | 2024-06 |
+| [【爱音生贺/爱灯/mad】“谁的眼泪惹哭了雨云”](https://www.bilibili.com/video/BV13UbG6FEFg) | 一直赖宿室 | 386 | 2026-09 |
+| [【MyGO/爱灯MAD】长夜未央 前路盛放](https://www.bilibili.com/video/BV1Lbb76EEvk) | 次卿迪奥猫 | 360 | 2026-09 |
+| [【MyGO金曲/爱灯】但是，心却跳动在/《左边》](https://www.bilibili.com/video/BV1raCGYQE56) | 自娱唱片 | 326 | 2024-12 |
+| [【MYGO/爱灯】你就像天外来物一样](https://www.bilibili.com/video/BV1u28U6cEx5) | 寒月溪ovo | 294 | 2026-08 |
+| [【AI爱灯】误红妆](https://www.bilibili.com/video/BV1bwnF6eEvD) | 八佰伴片柠 | 184 | 2026-10 |
+| [OurNotes视角故事 爱灯水族馆](https://www.bilibili.com/video/BV16Rae6LEBG) | 白波跃水 | 166 | 2026-09 |
+| [【音乐】爱灯-vinethen-Remix](https://www.bilibili.com/video/BV1ZMWH6SEUr) | 账号已注销 | 25 | 2026-11 |
 
 @[/details]
 
-- **更多 NGA 帖子（按发布时间排）**：《[【闲聊】抛开mujica不谈，mygo里双向箭头最明显最对等的是不是只有爱灯](https://bbs.nga.cn/read.php?tid=43812714)》（讨论帖，2025-04）；《[【闲聊】 13集最后那个站位真是卖爱灯吗？](https://bbs.nga.cn/read.php?tid=43663129)》（讨论帖，2025-03）；《[【同人】 爱你的星空 爱音x灯](https://bbs.nga.cn/read.php?tid=39940212)》（同人文，约 2000 字，2024-04）；《[【爱灯】病娇的正确攻略方法](https://bbs.nga.cn/read.php?tid=39321642)》（同人文，约 3000 字，2024-02）；《[【Mygo/爱灯】重力](https://bbs.nga.cn/read.php?tid=38292604)》（同人文，约 3500 字，2023-11）；《[【mygo】【爱灯】分手吻](https://bbs.nga.cn/read.php?tid=38121032)》（同人文，约 3000 字，2023-10）。
+**更多专栏**（按阅读排）
+
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【爱灯】控制不住](https://www.bilibili.com/read/cv27165447) | 里芙 | 41432 |
+| [【Mygo/爱灯】天文部的星空](https://www.bilibili.com/read/cv28963220) | 超勇的厉鬼 | 20094 |
+| [【破防指南】你:“爱灯好嗑”，我:“爱灯烂完了”。当下节奏的结果就是你和圈子都坏掉](https://www.bilibili.com/read/cv40746823) | 笑得正派 | 11163 |
+| [【MyGO!!!!!】やぶのき老师的爱灯合集](https://www.bilibili.com/read/cv27798370) | SiN_Ask | 6007 |
+| [【怪味爱灯】 独有欲](https://www.bilibili.com/read/cv43854133) | 虾头睦子米 | 3561 |
+| [【授权翻译】将你杀死的话语【MyGO】【千早爱音×高松灯】](https://www.bilibili.com/read/cv27798786) | 黑羽仙洛 | 3439 |
+| [【MyGO!!!!!】【爱灯】膝毯（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv28273713) | Sinogi | 2750 |
+| [【授权翻译】翻过身来吧，空蝉。【MyGO】【千早爱音×高松灯】](https://www.bilibili.com/read/cv27784994) | 黑羽仙洛 | 2705 |
+| [【爱灯/退坑作/he】去北国吧。](https://www.bilibili.com/read/cv45292775) | 早川与飞鸟仍在人间 | 2698 |
+| [【爱灯同人】吸血鬼](https://www.bilibili.com/read/cv26641562) | 柚風 | 2468 |
+| [【爱灯/ksar/筑白】【女孩节特辑】邦邦闯关问答综艺](https://www.bilibili.com/read/cv41180682) | 某科学的对苯二酚 | 2453 |
+| [【爱灯】【情人节特辑】巧克力风波](https://www.bilibili.com/read/cv40721648) | 某科学的对苯二酚 | 1872 |
+
+@[details](另有 46 条)
+
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【爱灯】天文部的一辈子](https://www.bilibili.com/read/cv34073059) | AH141 | 1819 |
+| [【MyGO】灵魂互换，但是同居爱灯](https://www.bilibili.com/read/cv33789130) | 桜流兔BunnysAKurA | 1629 |
+| [【MyGO!!!!!】【爱灯】电风扇（ちょくじょう）（个人翻译）](https://www.bilibili.com/read/cv37022184) | Sinogi | 1572 |
+| [【MyGO/同人/爱灯】最终心愿](https://www.bilibili.com/read/cv27433311) | 潜行者M | 1570 |
+| [【爱灯/be/异地】氧化](https://www.bilibili.com/read/cv45268011) | 早川与飞鸟仍在人间 | 1555 |
+| [【爱灯】天文部的长椅太窄了？！](https://www.bilibili.com/read/cv46740875) | 某科学的对苯二酚 | 1355 |
+| [【爱灯】小企鹅也不可以有恋爱脑](https://www.bilibili.com/read/cv40464831) | 某科学的对苯二酚 | 1308 |
+| [【爱灯】迷失于回忆](https://www.bilibili.com/read/cv26789469) | 邱凌雁 | 1148 |
+| [【千灯映星河Day4 23:00/爱灯】最需要的你](https://www.bilibili.com/read/cv37181148) | AH141 | 1057 |
+| [爱与创可贴——爱灯同人](https://www.bilibili.com/read/cv50491844) | 睦叶若曦 | 949 |
+| [【爱灯】啾（原作者：なずな）](https://www.bilibili.com/read/cv34376420) | 超级风火伦 | 946 |
+| [【mygoMAD】爱灯 写给我第一个喜欢的女孩的歌](https://www.bilibili.com/read/cv28406552) | 二爻二爻二 | 924 |
+| [【授权转载/mygo同人文】纯粹感性承诺（千早爱音×高松灯）](https://www.bilibili.com/read/cv40387028) | Ameko0819 | 856 |
+| [【爱灯】过度依爱](https://www.bilibili.com/read/cv28577218) | 桜流兔BunnysAKurA | 786 |
+| [【MYGO/爱灯】某些令人在意的](https://www.bilibili.com/read/cv27361582) | 桜流兔BunnysAKurA | 715 |
+| [【爱灯】海棠花](https://www.bilibili.com/read/cv47481507) | 金灿灿的橘子www | 677 |
+| [【爱灯】高松灯的一日消失（#1&#2）](https://www.bilibili.com/read/cv39916827) | 超级D大X | 596 |
+| [【爱灯的孩子】完结CG与隐藏壁纸纪念](https://www.bilibili.com/read/cv52055113) | 捣鼓爱唱的八幡雫 | 525 |
+| [《爱灯的孩子》专属表情包](https://www.bilibili.com/read/cv51983618) | 捣鼓爱唱的八幡雫 | 494 |
+| [迷途爱 歌词中2（爱灯、剧中剧）](https://www.bilibili.com/read/cv26816682) | トワツガイ-百合央 | 486 |
+| [【邦多利×宝可梦】爱音的旅途#3 灯和霸主](https://www.bilibili.com/read/cv34297242) | 符文司制 | 421 |
+| [高松灯＆千早爱音 ♥](https://www.bilibili.com/read/cv43734511) | 这有个十二 | 314 |
+| [【友情巧克力】爱灯篇](https://www.bilibili.com/read/cv41441432) | 阿塔尼斯主教 | 287 |
+| [【Mygo/同人/爱灯】圣诞前夜](https://www.bilibili.com/read/cv28745952) | 潜行者M | 272 |
+| [《爱灯的孩子》神秘表情包 · 第一弹！](https://www.bilibili.com/read/cv52801604) | 捣鼓爱唱的八幡雫 | 261 |
+| [mygo爱灯cp（帕累托最优）](https://www.bilibili.com/read/cv34057293) | 紫昕keyboard | 248 |
+| [【MyGO/同人/爱灯】螺旋楼梯](https://www.bilibili.com/read/cv33287679) | 潜行者M | 241 |
+| [【MyGO同人二创/爱灯】眼泪里的星光](https://www.bilibili.com/read/cv33902737) | Kaltz_Lech | 240 |
+| [【MyGO/同人/爱灯】千年](https://www.bilibili.com/read/cv31020395) | 潜行者M | 233 |
+| [迷途之孙—爱灯的孩子～](https://www.bilibili.com/read/cv52804253) | AnonCosmos | 233 |
+| [【爱灯】假如爱音第十集往楼下跑，但好像混入了神金的设定…](https://www.bilibili.com/read/cv43049447) | 北地雪魔氏 | 196 |
+| [【MyGO同人二创/爱灯】原谅我这一首，只为你而作的歌](https://www.bilibili.com/read/cv34169645) | Kaltz_Lech | 183 |
+| [《被爱灯收养的蝉》——其一，三生万物](https://www.bilibili.com/read/cv42558048) | 小鱼子也 | 158 |
+| [【爱灯】耍酒疯？](https://www.bilibili.com/read/cv53087558) | TYYyaiwj | 149 |
+| [【同人】【爱灯】千早爱音，拨动灯的心弦③](https://www.bilibili.com/read/cv41023060) | 无眼猫 | 149 |
+| [［mygo\爱灯］一起看星星！](https://www.bilibili.com/read/cv52727713) | 灯之诗 | 130 |
+| [【同人】【爱灯】千早爱音，拨动灯的心弦④](https://www.bilibili.com/read/cv41016451) | 无眼猫 | 128 |
+| [【MyGO同人二创/爱灯】爱你的星空](https://www.bilibili.com/read/cv33990354) | Kaltz_Lech | 124 |
+| [BDmygo（爱灯向）同人短文：食欲之秋](https://www.bilibili.com/read/cv35772557) | 小迪咯_PA2hiro | 112 |
+| [【同人】【爱灯】千早爱音，拨动灯的心弦②](https://www.bilibili.com/read/cv41002808) | 无眼猫 | 103 |
+| [我是灯和爱音厨](https://www.bilibili.com/read/cv41082549) | QW_安歌 | 92 |
+| [【同人】【爱灯】千早爱音，拨动灯的心弦⑥](https://www.bilibili.com/read/cv41023015) | 无眼猫 | 88 |
+| [对于爱音是灯幻想出来的理想人格投射的假说分析](https://www.bilibili.com/read/cv47834457) | Lily-chanです | 83 |
+| [什么叫做无所不能的高松灯？/假如千早爱音去混黑道#1](https://www.bilibili.com/read/cv44869313) | kkk是啥子 | 49 |
+| [爱音与灯数星星](https://www.bilibili.com/read/cv45131269) | 零米唐黄牛 | 44 |
+| [（mygo/爱灯同人）二人的烟花](https://www.bilibili.com/read/cv53337947) | 闲鱼轩风 | 14 |
+
+@[/details]
+
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [【闲聊】抛开mujica不谈，mygo里双向箭头最明显最对等的是不是只有爱灯](https://bbs.nga.cn/read.php?tid=43812714)　讨论帖 | 2025-04 |
+| [【闲聊】 13集最后那个站位真是卖爱灯吗？](https://bbs.nga.cn/read.php?tid=43663129)　讨论帖 | 2025-03 |
+| [【同人】 爱你的星空 爱音x灯](https://bbs.nga.cn/read.php?tid=39940212)　同人文，约 2000 字 | 2024-04 |
+| [【爱灯】病娇的正确攻略方法](https://bbs.nga.cn/read.php?tid=39321642)　同人文，约 3000 字 | 2024-02 |
+| [【Mygo/爱灯】重力](https://bbs.nga.cn/read.php?tid=38292604)　同人文，约 3500 字 | 2023-11 |
+| [【mygo】【爱灯】分手吻](https://bbs.nga.cn/read.php?tid=38121032)　同人文，约 3000 字 | 2023-10 |
 
 - **更多 B 站动态（按发布时间排）**：iNiCoFox《[【MyGO\爱灯】带上她的眼睛](https://www.bilibili.com/opus/1090203767957094403)》（同人文，约 1.3 万 字，2025-07）；雪都さお梨《[椎名立希的说话之道？或许她才是mygo最大的爱灯cp头子](https://www.bilibili.com/opus/842297865025880065)》（讨论帖，2023-09）。
 

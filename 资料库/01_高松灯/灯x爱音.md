@@ -1663,7 +1663,11 @@ Reply to
 
 ![ともあの · JINJIN（pixiv）](https://embed.pixiv.net/artwork.php?illust_id=124964837 "pixiv · JINJIN《ともあの》")
 
-- **pixiv「ともあの」**：赤青色《ともあの》（5600 多收藏，https://www.pixiv.net/artworks/111897340 ）、BODHI《爱灯》（4600 多）、JINJIN 的「ともあの」系列（https://www.pixiv.net/artworks/124964837 ）、Morynatsu《Tomoano》（https://www.pixiv.net/artworks/121413356 ）。
+**pixiv「ともあの」**
+
+- 赤青色《ともあの》（5600 多收藏，https://www.pixiv.net/artworks/111897340 ）
+- BODHI《爱灯》（4600 多）、JINJIN 的「ともあの」系列（https://www.pixiv.net/artworks/124964837 ）
+- Morynatsu《Tomoano》（https://www.pixiv.net/artworks/121413356 ）
 
 ### 剧情、WebGal
 
@@ -1693,7 +1697,12 @@ Reply to
 - 《[【爱灯】关于灯给我的情书是爱灯小皇叔这件事（下）](https://www.bilibili.com/video/BV1iqnS6XEYe)》（爵士阿侬厨）
 - 《[（灯爱）灯颂爱音#1：假如「爱心」是「灯芯」的燃点？](https://www.bilibili.com/video/BV1TfCRBCEHQ)》（大爱二五仔）
 - 《[灯灯，你怎么亲上来了！！【补档】](https://www.bilibili.com/video/BV1kjYZ6pEBQ)》（五星美工刀）
-- 咕嘎的灯灯的系列：《[🥰爱音意外变成石头？灯却把她放进自己的阴湿洞穴！🥵](https://www.bilibili.com/video/BV1G7j96EE9x)》（9 万播放）、《[🥰强欲灯想将爱音占为己有？爱音反击不料被榨干身体！🥵](https://www.bilibili.com/video/BV17XQZB9E7E)》、《[🥰爱音品鉴病娇灯的工地冰红茶，不料迷恋上了灯生命潮涌的味道🥵](https://www.bilibili.com/video/BV1HSGH6aEqm)》
+
+**咕嘎的灯灯的系列**
+
+- 《[🥰爱音意外变成石头？灯却把她放进自己的阴湿洞穴！🥵](https://www.bilibili.com/video/BV1G7j96EE9x)》（9 万播放）
+- 《[🥰强欲灯想将爱音占为己有？爱音反击不料被榨干身体！🥵](https://www.bilibili.com/video/BV17XQZB9E7E)》
+- 《[🥰爱音品鉴病娇灯的工地冰红茶，不料迷恋上了灯生命潮涌的味道🥵](https://www.bilibili.com/video/BV1HSGH6aEqm)》
 - 《[灯欲求不满，往牛奶里下药上垒爱音](https://www.bilibili.com/video/BV1EoLYz7EwG)》（羽丘小魅魔）
 - 《[补档【爱灯】灯喝醉之后想和爱音sox？！](https://www.bilibili.com/video/BV12rj8z9EaV)》（老许不是牢鼠）
 - 《[tomorin: 我们果体吧](https://www.bilibili.com/video/BV1zdpyzAEpF)》（幻de手帕）
@@ -1736,15 +1745,38 @@ Reply to
 
 ### 文
 
-- **B 站专栏**：凛绪1《[【MyGO/灯×爱文】一直迷失着](https://www.bilibili.com/read/cv27713833)》；DMeower《[【MyGO同人】刺心脏](https://www.bilibili.com/read/cv34543971)》《[【MyGO同人】穿髓](https://www.bilibili.com/read/cv34494729)》；柚風《[偷看灯对爱音告白的摩卡和兰](https://www.bilibili.com/read/cv25905270)》；SUK_白桦《[乐队女孩重度依赖--前提](https://www.bilibili.com/read/cv34972898)》（游戏大纲）；潜行者M《[【MyGO/同人/爱灯】你眼中的星空](https://www.bilibili.com/read/cv27166163)》上中下（[中](https://www.bilibili.com/read/cv27206257)、[下](https://www.bilibili.com/read/cv27283848)）；卷饼_kido《[【mygo/爱灯】今天的灯灯想要主动](https://www.bilibili.com/read/cv39283967)》两篇（[完结篇](https://www.bilibili.com/read/cv39293255)）；哲人罗尔斯《[好想看灯宝把屑海王爱音推倒啊！](https://www.bilibili.com/read/cv39289918)》；白安世《[【灯爱 爱灯】向阳](https://www.bilibili.com/read/cv26804125)》；无差的有霜叶树上掉霜夜《[【爱灯】一季花开](https://www.bilibili.com/read/cv27151199)》、龙华寺烧麦《[（灯爱灯）假如千早爱音成为了吉他主唱？！](https://www.bilibili.com/read/cv51983351)》。
-- **NGA**：《[［MYGO］［爱灯］只愿这夜空与你相通](https://bbs.nga.cn/read.php?tid=39462683)》（2024-03-02，灯第一人称，诗超绊之后到爱音逃去初华那里）；安科《[高松灯今天的石](https://bbs.nga.cn/read.php?tid=45170795)》、《[特级咒术师高松灯要和千早爱音打一辈子咒灵?](https://bbs.nga.cn/read.php?tid=46246862)》（共 120 页）；《[［同人］ ［mygo］法师灯三创：幼女退行千早爱音会不会遇到高松灯妈妈](https://bbs.nga.cn/read.php?tid=46318224)》（2026-03-06）。
+**B 站专栏**
+
+- 凛绪1《[【MyGO/灯×爱文】一直迷失着](https://www.bilibili.com/read/cv27713833)》
+- DMeower《[【MyGO同人】刺心脏](https://www.bilibili.com/read/cv34543971)》《[【MyGO同人】穿髓](https://www.bilibili.com/read/cv34494729)》
+- 柚風《[偷看灯对爱音告白的摩卡和兰](https://www.bilibili.com/read/cv25905270)》
+- SUK_白桦《[乐队女孩重度依赖--前提](https://www.bilibili.com/read/cv34972898)》（游戏大纲）
+- 潜行者M《[【MyGO/同人/爱灯】你眼中的星空](https://www.bilibili.com/read/cv27166163)》上中下（[中](https://www.bilibili.com/read/cv27206257)、[下](https://www.bilibili.com/read/cv27283848)）
+- 卷饼_kido《[【mygo/爱灯】今天的灯灯想要主动](https://www.bilibili.com/read/cv39283967)》两篇（[完结篇](https://www.bilibili.com/read/cv39293255)）
+- 哲人罗尔斯《[好想看灯宝把屑海王爱音推倒啊！](https://www.bilibili.com/read/cv39289918)》
+- 白安世《[【灯爱 爱灯】向阳](https://www.bilibili.com/read/cv26804125)》
+- 无差的有霜叶树上掉霜夜《[【爱灯】一季花开](https://www.bilibili.com/read/cv27151199)》
+- 龙华寺烧麦《[（灯爱灯）假如千早爱音成为了吉他主唱？！](https://www.bilibili.com/read/cv51983351)》
+
+**NGA**
+
+- 《[［MYGO］［爱灯］只愿这夜空与你相通](https://bbs.nga.cn/read.php?tid=39462683)》（2024-03-02，灯第一人称，诗超绊之后到爱音逃去初华那里）
+- 安科《[高松灯今天的石](https://bbs.nga.cn/read.php?tid=45170795)》
+- 《[特级咒术师高松灯要和千早爱音打一辈子咒灵?](https://bbs.nga.cn/read.php?tid=46246862)》（共 120 页）
+- 《[［同人］ ［mygo］法师灯三创：幼女退行千早爱音会不会遇到高松灯妈妈](https://bbs.nga.cn/read.php?tid=46318224)》（2026-03-06）
 - **贴吧**：《（灯爱）粉色的跳单和粉色的她》（2024-08）；穆云诗岚《假如高松灯为了 MyGO 把祥子做了》。
 
 更多手书、MAD、MMD、WebGal 和 LOFTER 推荐文见《爱音x灯.md》。
 
 - **更多专栏（按阅读排）**：牙缸底的青苔《[爱音和灯是怎么双向奔赴的？](https://www.bilibili.com/read/cv42155765)》（阅读 698）。
 
-- **更多 pixiv 作品（按收藏排）**：JINJIN《[ともあの](https://www.pixiv.net/artworks/128079877)》（收藏 1793）；ちょくじょう《[MyGOまんが　ひざかけ](https://www.pixiv.net/artworks/113930471)》（收藏 1248）；ちょくじょう《[MyGOまんが　扇風機](https://www.pixiv.net/artworks/121434046)》（收藏 992）。
+**更多 pixiv 作品**（按收藏排）
+
+| 作品 | 作者 | 收藏 |
+|---|---|---|
+| [ともあの](https://www.pixiv.net/artworks/128079877) | JINJIN | 1793 |
+| [MyGOまんが　ひざかけ](https://www.pixiv.net/artworks/113930471) | ちょくじょう | 1248 |
+| [MyGOまんが　扇風機](https://www.pixiv.net/artworks/121434046) | ちょくじょう | 992 |
 
 - **B 站视频**：-CMos《[【爱音生贺/填词】《花に亡霊》「灯写给爱音的一封情书」](https://www.bilibili.com/video/BV1qVYMzHEE9)》（2025-09）。
 

@@ -364,15 +364,49 @@ Mortis的发展
 
 16.6 万播放，UTAU 填词的祥睦对唱。评论里点赞最高的一条是：「多年后，站在红月下审判世人的丰川祥子仍会想起那个大雨磅礴的下午；惟有身边无声的绿叶带有几分逝去春日的影子」。
 
-- **其他高播放**：蟹粉小笼好吃《[【祥睦/MAD】Cherry Pop](https://www.bilibili.com/video/BV1VMe7z6EGy)》（27.4 万，评论「祥左睦右是正确的」）；天堂沙耶香《[该配合你演出的我，尽力在「表演」](https://www.bilibili.com/video/BV1A5cfeaEyq)》（13.7 万，薛之谦《演员》，剧情 MAD）；Aether-I《[【睦祥睦/动画短片】Tranquility Mixtape](https://www.bilibili.com/video/BV1HjptzREHF)》（12.6 万，简介说是用 AI 复刻自己梦里的情景）；纯糖无刀白桦企鹅《[如果第三集祥子直接亲小睦](https://www.bilibili.com/video/BV1aewkeqEFD)》（12.6 万，写成台本做的视频）；-Ansa-《[【AveMujica/祥睦】Mortis：「已经没事了哦」](https://www.bilibili.com/video/BV1zWwHe9E8r)》（10.9 万，手书）；奶油Kuriimu《[祥睦对你发出圣诞邀请](https://www.bilibili.com/video/BV17EB1BHEpq)》（9.3 万，cos）；账号已注销《[【祥睦/填词】半身之间，分享一颗鲜血淋漓的《野心》](https://www.bilibili.com/video/BV1BrrpYBEUr)》（7.7 万）；宫永美穗是勇者《[咖啡厅打工的祥睦不会遇见来喝茶的爱素](https://www.bilibili.com/video/BV1fbFpeHENi)》（7.7 万，28 分钟的长篇二创）；别闹0w0《[【祥睦/MAD/坏女孩】](https://www.bilibili.com/video/BV1pifoYQEBD)》（5.9 万）；夫妻房《[【mujica重制①】祥睦相杀篇](https://www.bilibili.com/video/BV1UaXWY9EeX)》（5.7 万）；endergon《[【祥睦/轻喜剧】笨蛋杀手和她的高冷前辈 #0](https://www.bilibili.com/video/BV1NpEuzNEUT)》（5.6 万，连载）；AI 翻唱《[【AI祥睦】戒烟](https://www.bilibili.com/video/BV1TwiGBTEvg)》（砂锅竹鼠，14.4 万，李荣浩原曲，评论里点赞最高的是「听哭了，不愧是森美奈美的女儿和丰川瑞穗的女儿」）。
+**其他高播放**
+
+- 蟹粉小笼好吃《[【祥睦/MAD】Cherry Pop](https://www.bilibili.com/video/BV1VMe7z6EGy)》（27.4 万，评论「祥左睦右是正确的」）
+- 天堂沙耶香《[该配合你演出的我，尽力在「表演」](https://www.bilibili.com/video/BV1A5cfeaEyq)》（13.7 万，薛之谦《演员》，剧情 MAD）
+- Aether-I《[【睦祥睦/动画短片】Tranquility Mixtape](https://www.bilibili.com/video/BV1HjptzREHF)》（12.6 万，简介说是用 AI 复刻自己梦里的情景）
+- 纯糖无刀白桦企鹅《[如果第三集祥子直接亲小睦](https://www.bilibili.com/video/BV1aewkeqEFD)》（12.6 万，写成台本做的视频）
+- -Ansa-《[【AveMujica/祥睦】Mortis：「已经没事了哦」](https://www.bilibili.com/video/BV1zWwHe9E8r)》（10.9 万，手书）
+- 奶油Kuriimu《[祥睦对你发出圣诞邀请](https://www.bilibili.com/video/BV17EB1BHEpq)》（9.3 万，cos）
+- 账号已注销《[【祥睦/填词】半身之间，分享一颗鲜血淋漓的《野心》](https://www.bilibili.com/video/BV1BrrpYBEUr)》（7.7 万）
+- 宫永美穗是勇者《[咖啡厅打工的祥睦不会遇见来喝茶的爱素](https://www.bilibili.com/video/BV1fbFpeHENi)》（7.7 万，28 分钟的长篇二创）
+- 别闹0w0《[【祥睦/MAD/坏女孩】](https://www.bilibili.com/video/BV1pifoYQEBD)》（5.9 万）
+- 夫妻房《[【mujica重制①】祥睦相杀篇](https://www.bilibili.com/video/BV1UaXWY9EeX)》（5.7 万）
+- endergon《[【祥睦/轻喜剧】笨蛋杀手和她的高冷前辈 #0](https://www.bilibili.com/video/BV1NpEuzNEUT)》（5.6 万，连载）
+- AI 翻唱《[【AI祥睦】戒烟](https://www.bilibili.com/video/BV1TwiGBTEvg)》（砂锅竹鼠，14.4 万，李荣浩原曲，评论里点赞最高的是「听哭了，不愧是森美奈美的女儿和丰川瑞穗的女儿」）
 - **祥睦写法**：
 《【祥睦/手书】dogdog》（落日阈值，BV1sM4Me9E6q，2024-10-01，9746 播放）；《【MyGO/祥睦填词】《栖凰》「若半身两乡，亦携手书新章」【原创剧情向】》（发癫Nemo，BV16obkzLELs，2025-07-26，1.4 万播放）；《【Mujica/祥睦MAD】我只能永远读着对白，读着我对你的伤害》（虚无星尘_nihility，BV1NaffYAEbL，2025-01-25，8145 播放）；《【Ave Mujica/祥睦】Treacherous》（灵眸酱，BV1ZUASePELV，2025-02-23）；《【Ave Mujika/祥睦】我无法传达我自己，从何说起？》（依言若兮，BV1HqKsejE6V，2025-02-13）；《【泛式/切片】MyGO后日谈之祥睦生日》（夏日君SummerG，BV14w411A71d，2023-10-07，3.5 万播放）；《【祥睦cos】只是白月光时期的小青梅在过圣诞节》（小龙坏好，BV17Sk9YtEw2，2024-12-27）；《祥睦 双生姐妹》（人工客服你好，BV1HTZyBzEpF，2026-02-17）。
 
 
 - **pixiv「さきむつ」标签**（全年龄，共 66 件标了祥子；两个方向的标签常混用，下面是收藏最多、资料库里还没有的）：matamorez《さきむつ》（收藏 3951，2023-11，https://www.pixiv.net/artworks/113389209 ）；アイン《むつさき》（收藏 778，2025-01，https://www.pixiv.net/artworks/126683259 ）；橙葉ChengYe《童年倆小隻》（收藏 773，2025-07，https://www.pixiv.net/artworks/133192659 ）；冷房病《むつさきむつ１》（收藏 694，2025-01，https://www.pixiv.net/artworks/126009612 ）；アイン《帰ってきて、睦》（收藏 680，2025-02，https://www.pixiv.net/artworks/126833082 ）；YU《My Mujica》（收藏 641，2025-07，https://www.pixiv.net/artworks/132514603 ）。
-- **YouTube**：《[[Ave Mujica]祥子と睦(モーティス)のあれこれ](https://www.youtube.com/watch?v=yWBe8AzOZTU)》（眠的，1:07，7.8 万次）；《[[アワーノーツ]昔の頃を覚えていた睦(祥子、睦　絆ストーリー3)](https://www.youtube.com/watch?v=jTkL1cyx3FU)》（眠的，3:17，1400 次）；《[[アワーノーツ]アニメ本編後の「睦」の違和感に気づく祥子(AveMujicaアナザーストーリー)](https://www.youtube.com/watch?v=t6Y4-85OOy8)》（眠的，5:22，2.5 万次）。
-- **短篇小说（B 站专栏，全文收在下面）**：7777777y 的「假如祥睦」系列：《[假如祥睦去了大阪游玩](https://www.bilibili.com/read/cv41221285)》（2025-04-03，1181 字）、《[假如祥睦在夜间游玩](https://www.bilibili.com/read/cv43029983)》（2025-09-13，1508 字）、《[假如祥睦那之后有过一次故地重游](https://www.bilibili.com/read/cv40775603)》（2025-02-21，1805 字，文末有作者对第 8 话的感想）、《[假如祥睦有一次拍摄](https://www.bilibili.com/read/cv40883846)》（2025-03-03，1889 字）；AveMujica-若叶睦《[［祥睦/睦祥］如果那一天真的到来了，你就认为我是一个大傻瓜](https://www.bilibili.com/read/cv44676725)》（2026-01-05，2111 字，文末署「榆柳ya（原创）」）。
-- **长篇和其他只列信息**：就喜欢樱莲怎么了你《[【睦祥睦】雏菊的话语](https://www.bilibili.com/read/cv26879450)》（2023-10-05，约 5700 字）和《[愚神(上)【睦祥睦】](https://www.bilibili.com/read/cv40503714)》（2025-01-23，约 5900 字）；夜狼NNightWolfW《[雏菊与小黄花](https://www.bilibili.com/read/cv50947375)》（2026-06-28，约 6000 字）；听我解释我真的不是DD《[（mygo）祥睦 石月](https://www.bilibili.com/read/cv26558073)》（2023-09-16，约 1.3 万字）和《[（mygo 祥睦）海鸥](https://www.bilibili.com/read/cv25684039)》（2023-08-11，约 5400 字，写祥子和睦小时候在海边）；御坂鋼琴《[【MyGO/AveMujica祥睦同人】当月光碎在黄瓜花蕊（上）](https://www.bilibili.com/read/cv40605710)》（2025-02-05，约 1.3 万字，连载）；楹莓_优门《[〖mygo同人/「余爱」#6〔祥睦〕〗](https://www.bilibili.com/read/cv41790616)》（2025-05-24，约 1.6 万字）；AveMujica-若叶睦《[［祥睦］我什么都没看见…我…我什么都不知道](https://www.bilibili.com/read/cv45566546)》（2026-02-10，约 4900 字，睦装病偷看祥子的情话笔记本，含一些暧昧的玩笑句，所以不收全文）；迅鸽不是鸽子《[中秋写了一点祥睦](https://www.bilibili.com/read/cv53179402)》（2026-09-25，约 2300 字，分 he、be 两线，be 线含自杀情节，不收全文）。
+
+**YouTube**
+
+- 《[［Ave Mujica］祥子と睦(モーティス)のあれこれ](https://www.youtube.com/watch?v=yWBe8AzOZTU)》（眠的，1:07，7.8 万次）
+- 《[［アワーノーツ］昔の頃を覚えていた睦(祥子、睦　絆ストーリー3)](https://www.youtube.com/watch?v=jTkL1cyx3FU)》（眠的，3:17，1400 次）
+- 《[［アワーノーツ］アニメ本編後の「睦」の違和感に気づく祥子(AveMujicaアナザーストーリー)](https://www.youtube.com/watch?v=t6Y4-85OOy8)》（眠的，5:22，2.5 万次）
+
+**短篇小说（B 站专栏，全文收在下面）**
+
+- 7777777y 的「假如祥睦」系列：《[假如祥睦去了大阪游玩](https://www.bilibili.com/read/cv41221285)》（2025-04-03，1181 字）
+- 《[假如祥睦在夜间游玩](https://www.bilibili.com/read/cv43029983)》（2025-09-13，1508 字）
+- 《[假如祥睦那之后有过一次故地重游](https://www.bilibili.com/read/cv40775603)》（2025-02-21，1805 字，文末有作者对第 8 话的感想）
+- 《[假如祥睦有一次拍摄](https://www.bilibili.com/read/cv40883846)》（2025-03-03，1889 字）
+- AveMujica-若叶睦《[［祥睦/睦祥］如果那一天真的到来了，你就认为我是一个大傻瓜](https://www.bilibili.com/read/cv44676725)》（2026-01-05，2111 字，文末署「榆柳ya（原创）」）
+
+**长篇和其他只列信息**
+
+- 就喜欢樱莲怎么了你《[【睦祥睦】雏菊的话语](https://www.bilibili.com/read/cv26879450)》（2023-10-05，约 5700 字）和《[愚神(上)【睦祥睦】](https://www.bilibili.com/read/cv40503714)》（2025-01-23，约 5900 字）
+- 夜狼NNightWolfW《[雏菊与小黄花](https://www.bilibili.com/read/cv50947375)》（2026-06-28，约 6000 字）
+- 听我解释我真的不是DD《[（mygo）祥睦 石月](https://www.bilibili.com/read/cv26558073)》（2023-09-16，约 1.3 万字）和《[（mygo 祥睦）海鸥](https://www.bilibili.com/read/cv25684039)》（2023-08-11，约 5400 字，写祥子和睦小时候在海边）
+- 御坂鋼琴《[【MyGO/AveMujica祥睦同人】当月光碎在黄瓜花蕊（上）](https://www.bilibili.com/read/cv40605710)》（2025-02-05，约 1.3 万字，连载）
+- 楹莓_优门《[〖mygo同人/「余爱」#6〔祥睦〕〗](https://www.bilibili.com/read/cv41790616)》（2025-05-24，约 1.6 万字）
+- AveMujica-若叶睦《[［祥睦］我什么都没看见…我…我什么都不知道](https://www.bilibili.com/read/cv45566546)》（2026-02-10，约 4900 字，睦装病偷看祥子的情话笔记本，含一些暧昧的玩笑句，所以不收全文）
+- 迅鸽不是鸽子《[中秋写了一点祥睦](https://www.bilibili.com/read/cv53179402)》（2026-09-25，约 2300 字，分 he、be 两线，be 线含自杀情节，不收全文）
 
 @[原文](假如祥睦去了大阪游玩 | B 站专栏 · 7777777y · 2025-04-03)
 [在 B 站打开专栏](https://www.bilibili.com/read/cv41221285)
@@ -1262,7 +1296,13 @@ pr～
 文：榆柳ya（原创）
 @[/原文]
 
-- **更多 NGA 帖子（按发布时间排）**：《[【吐槽】 【闲聊】 即使三十年過去了，祥睦還能是朋友嗎？](https://bbs.nga.cn/read.php?tid=44232582)》（讨论帖，2025-05）；《[【假药】 通过谐音梗(？)验证祥睦关系](https://bbs.nga.cn/read.php?tid=43337885)》（解析，2025-02）；《[(MyGO)祥睦远坂姐妹说](https://bbs.nga.cn/read.php?tid=37628824)》（解析，2023-09）。
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [【吐槽】 【闲聊】 即使三十年過去了，祥睦還能是朋友嗎？](https://bbs.nga.cn/read.php?tid=44232582)　讨论帖 | 2025-05 |
+| [【假药】 通过谐音梗(？)验证祥睦关系](https://bbs.nga.cn/read.php?tid=43337885)　解析 | 2025-02 |
+| [(MyGO)祥睦远坂姐妹说](https://bbs.nga.cn/read.php?tid=37628824)　解析 | 2023-09 |
 
 ---
 

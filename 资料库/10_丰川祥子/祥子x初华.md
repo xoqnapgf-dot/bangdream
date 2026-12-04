@@ -99,14 +99,34 @@ animate Times 2025 年 7 月 28 日的佐佐木李子、高尾奏音对谈里，
 
 ## 三、作品推荐
 
-- **pixiv**：きょう《ムジカlog3》（https://www.pixiv.net/artworks/134001799 ）、aLeir《PLAY》（https://www.pixiv.net/artworks/130220503 ）、17AIJO《三角初華生誕祭2026》（https://www.pixiv.net/artworks/146461517 ）。
+**pixiv**
+
+- きょう《ムジカlog3》（https://www.pixiv.net/artworks/134001799 ）
+- aLeir《PLAY》（https://www.pixiv.net/artworks/130220503 ）
+- 17AIJO《三角初華生誕祭2026》（https://www.pixiv.net/artworks/146461517 ）
 - **B 站**：老茂lll《「熟肉」初祥婚后生活！OurNotes手游新羁绊剧情，贤妻祥子查账发现初华乱花钱！》（BV1aS7Y6fEM1）、TASC_extension《初祥30级羁绊剧情》（BV1XJhd6RE45）。
 
 更多见《初华x祥子.md》。
-- **祥初写法**：《【MyGO手书/祥初】若能用星星占卜和你交往的话》（ImplausibleMe，BV17xAte6E8J，2025-02-21，简介写明「CP：祥初gl（丰川祥子 攻 × 三角初华 受）」）；《【祥初/真初向手书】祥子不行她不能捐!》（东炎_建设产品版，BV1oiNZewEfu，2025-02-10，9871 播放）；《【祥初】逗逗自家金毛大型犬》（_溫暖的火_，BV1bjKhzeEkn，2025-06-23，7264 播放）；《【祥初】⚡老公是1我是0⚡》（HeliCres，BV1ghX1B5EJz，2026-03-28，4830 播放）。
 
-- **祥初（B 站标题写作「祥初」，按播放排）**：贱歪《[⚡「在你的心上，自由地飞祥」⚡丰华传奇最新力作](https://www.bilibili.com/video/BV1NKeXzfEgB)》（2025-08-28，18.5 万播放，人力 VOCALOID 鬼畜，简介是「祥初特别篇」）；茶若樗《[【祥初】真結上啦？？？](https://www.bilibili.com/video/BV1tmQ5YZEQo)》（2025-03-11，3.9 万，简介写「祥初偏左右無差」）；-木易英北-《[【Ave Mujica/祥初】丰川祥子也染上了啤酒？！](https://www.bilibili.com/video/BV1KJNVz1EPw)》（2026-03-08，3.2 万，WebGal 小剧场，简介标「严重OOC警告」）；躲雨的灯《[【Ave Mujica/祥初】隐喻性的 她](https://www.bilibili.com/video/BV1yacfzbEmC)》（2026-03-11，2.8 万，配乐是 TOPKINGCREAM《隐喻性的 她》，简介说画师比较在意 CP 左右位，评论里最高的一条是「合情合理的，这俩性格绝对需要祥来主导。别看舞台上主唱帅气但生活中还是太软糯了，祥的羽丘西装校服也是强气buff加成」）。
-- **初祥初（两个方向不分）**：青林木心的手书《[【初祥初丨手书】以爱为名的牢笼（Imprisoned XII）](https://www.bilibili.com/video/BV1UmKPztE21)》（15.6 万）、小包包一枚的 cos《[初祥还是祥初](https://www.bilibili.com/video/BV1oaeoz4EWC)》（8.3 万）、午后不知道的系列《[伪装情侣，实际夫妻](https://www.bilibili.com/video/BV1oZ37zdEu2)》等，见《初华x祥子.md》第五节。
+**祥初写法**
+
+- 《【MyGO手书/祥初】若能用星星占卜和你交往的话》（ImplausibleMe，BV17xAte6E8J，2025-02-21，简介写明「CP：祥初gl（丰川祥子 攻 × 三角初华 受）」）
+- 《【祥初/真初向手书】祥子不行她不能捐!》（东炎_建设产品版，BV1oiNZewEfu，2025-02-10，9871 播放）
+- 《【祥初】逗逗自家金毛大型犬》（_溫暖的火_，BV1bjKhzeEkn，2025-06-23，7264 播放）
+- 《【祥初】⚡老公是1我是0⚡》（HeliCres，BV1ghX1B5EJz，2026-03-28，4830 播放）
+
+**祥初（B 站标题写作「祥初」，按播放排）**
+
+- 贱歪《[⚡「在你的心上，自由地飞祥」⚡丰华传奇最新力作](https://www.bilibili.com/video/BV1NKeXzfEgB)》（2025-08-28，18.5 万播放，人力 VOCALOID 鬼畜，简介是「祥初特别篇」）
+- 茶若樗《[【祥初】真結上啦？？？](https://www.bilibili.com/video/BV1tmQ5YZEQo)》（2025-03-11，3.9 万，简介写「祥初偏左右無差」）
+- -木易英北-《[【Ave Mujica/祥初】丰川祥子也染上了啤酒？！](https://www.bilibili.com/video/BV1KJNVz1EPw)》（2026-03-08，3.2 万，WebGal 小剧场，简介标「严重OOC警告」）
+- 躲雨的灯《[【Ave Mujica/祥初】隐喻性的 她](https://www.bilibili.com/video/BV1yacfzbEmC)》（2026-03-11，2.8 万，配乐是 TOPKINGCREAM《隐喻性的 她》，简介说画师比较在意 CP 左右位，评论里最高的一条是「合情合理的，这俩性格绝对需要祥来主导。别看舞台上主唱帅气但生活中还是太软糯了，祥的羽丘西装校服也是强气buff加成」）
+
+**初祥初（两个方向不分）**
+
+- 青林木心的手书《[【初祥初丨手书】以爱为名的牢笼（Imprisoned XII）](https://www.bilibili.com/video/BV1UmKPztE21)》（15.6 万）
+- 小包包一枚的 cos《[初祥还是祥初](https://www.bilibili.com/video/BV1oaeoz4EWC)》（8.3 万）
+- 午后不知道的系列《[伪装情侣，实际夫妻](https://www.bilibili.com/video/BV1oZ37zdEu2)》等，见《初华x祥子.md》第五节
 
 - **短篇小说（B 站专栏，TYYyaiwj，全文收在下面）**：《[【初祥初】私奔](https://www.bilibili.com/read/cv49180550)》（2026-05-17，1133 字，灵感来自いよわ《妨碍散步（Everything）》）；《[【初祥初】缓解压力的方法？](https://www.bilibili.com/read/cv51812304)》（2026-07-26，2198 字，两人已交往的设定，作者说是半夜速码）。
 
@@ -363,7 +383,12 @@ ooc致歉。
 @[/原文]
 
 - **pixiv「さきうい」标签**（全年龄，共 66 件标了祥子；两个方向的标签常混用，下面是收藏最多、资料库里还没有的）：かせ《むつそよとさきういの話。》（收藏 759，2025-11，https://www.pixiv.net/artworks/137189509 ）；Ra.《ういさき (3)》（收藏 712，2025-09，https://www.pixiv.net/artworks/135662034 ）；魚魚《初祥初無差》（收藏 658，2026-01，https://www.pixiv.net/artworks/139998812 ）；YU《My Mujica》（收藏 641，2025-07，https://www.pixiv.net/artworks/132514603 ）；17AIJO《百翁新刊《契印》試閱》（收藏 621，2026-09，https://www.pixiv.net/artworks/149689133 ）；Ra.《ういさき (12)》（收藏 579，2026-02，https://www.pixiv.net/artworks/140852887 ）。
-- **YouTube**：《[【AveMujica】三角初華の「さきちゃん♡」(+α)まとめ](https://www.youtube.com/watch?v=28nnyzlDYGQ)》（ロックハンダー，1:54，11.2 万次）；《[【ガルパ】どうしても”ういさき”をカップリングしたい李子ちゃん](https://www.youtube.com/watch?v=gUzsAXAiL-M)》（中級音ゲーマー　冷やしメロン，1:25，1.3 万次）；《[[アワーノーツ]アニメ本編後　ひたすらイチャイチャしているはつさき集(初華、祥子 絆ストーリー1、2)](https://www.youtube.com/watch?v=Wy2LrZwbqgY)》（眠的，6:42，3100 次）。后两条是《Our Notes》羁绊剧情录屏和直播切片，只列标题，没有核对内容。
+
+**YouTube**
+
+- 《[【AveMujica】三角初華の「さきちゃん♡」(+α)まとめ](https://www.youtube.com/watch?v=28nnyzlDYGQ)》（ロックハンダー，1:54，11.2 万次）
+- 《[【ガルパ】どうしても”ういさき”をカップリングしたい李子ちゃん](https://www.youtube.com/watch?v=gUzsAXAiL-M)》（中級音ゲーマー　冷やしメロン，1:25，1.3 万次）
+- 《[［アワーノーツ］アニメ本編後　ひたすらイチャイチャしているはつさき集(初華、祥子 絆ストーリー1、2)](https://www.youtube.com/watch?v=Wy2LrZwbqgY)》（眠的，6:42，3100 次）。后两条是《Our Notes》羁绊剧情录屏和直播切片，只列标题，没有核对内容
 
 - **更多 B 站视频（按播放排）**：软糯猫猫祥《[【黑道祥/祥初】"浮生若梦，爱意如初"](https://www.bilibili.com/video/BV1rUwqzwEcG)》（2573 播放，2026-03）；红色幽灵__《[【祥初】初华飞鸟山偶遇祥1，保镖若叶睦强如怪物，拼尽全力无法战胜。](https://www.bilibili.com/video/BV1hpKZzLEc3)》（1943 播放，2025-06）。
 

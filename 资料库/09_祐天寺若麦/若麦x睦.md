@@ -68,35 +68,73 @@ NamuWiki 英文版把这一对写成若麦所有配对里最主流的一个，�
 - 《【动画】扣拟几，喵睦喵睦～》（AN0N_LONDON，BV13GGSzrEYU）
 - 更多见《睦x若麦.md》第四节。
 
-- **更多 B 站视频（按播放排）**：千早爱音学习中《[Ave mujica 喵睦上大分！](https://www.bilibili.com/video/BV1CmZVYhEcY)》（3.3 万播放，2025-03）；四石Fst《[【喵睦】同居、与豆腐炖鱼](https://www.bilibili.com/video/BV1dgmkBaEsk)》（3 万播放，2025-12）；newesthy《[喵睦亲](https://www.bilibili.com/video/BV1w391YrEkc)》（2.1 万播放，2025-03）；YRFLY《[【喵睦】麦](https://www.bilibili.com/video/BV1cPq2BoEWH)》（1.4 万播放，2025-12）；TKGEKKOU《[【喵睦/MAD】“讓我為你寫一本恐怖小說”](https://www.bilibili.com/video/BV1YuRjYVE1Z)》（1.2 万播放，2025-03）；YRFLY《[【喵睦】松鼠](https://www.bilibili.com/video/BV18xRvB9EDq)》（7127 播放，2026-05）；星观后《[【喵睦】如果睦开始打直球](https://www.bilibili.com/video/BV1vkHW6EEgX)》（7111 播放，2026-10）；栎の悅《[【喵睦tv】邪恶喵梦被骗到小睦家里，给小墨提斯报大别墅被炸之仇。](https://www.bilibili.com/video/BV19cKV6rEPk)》（6573 播放，2026-07）；刺头人《[喵睦](https://www.bilibili.com/video/BV19C4169Eof)》（6339 播放，2026-08）；晴岚柊Hiiragi《[【Ave Mujica/喵睦】 渎神者的扭曲之爱](https://www.bilibili.com/video/BV1xWMFzjEqL)》（4842 播放，2025-06）；Alfred_Ingemar《[【mygo/喵睦】向日葵](https://www.bilibili.com/video/BV1BagQ6BEwd)》（4453 播放，2026-07）；Alfred_Ingemar《[【mygo/喵睦】离乡](https://www.bilibili.com/video/BV1iCsZ6xEm5)》（3506 播放，2026-10）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 12 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [Ave mujica 喵睦上大分！](https://www.bilibili.com/video/BV1CmZVYhEcY) | 千早爱音学习中 | 3.3 万 | 2025-03 |
+| [【喵睦】同居、与豆腐炖鱼](https://www.bilibili.com/video/BV1dgmkBaEsk) | 四石Fst | 3 万 | 2025-12 |
+| [喵睦亲](https://www.bilibili.com/video/BV1w391YrEkc) | newesthy | 2.1 万 | 2025-03 |
+| [【喵睦】麦](https://www.bilibili.com/video/BV1cPq2BoEWH) | YRFLY | 1.4 万 | 2025-12 |
+| [【喵睦/MAD】“讓我為你寫一本恐怖小說”](https://www.bilibili.com/video/BV1YuRjYVE1Z) | TKGEKKOU | 1.2 万 | 2025-03 |
+| [【喵睦】松鼠](https://www.bilibili.com/video/BV18xRvB9EDq) | YRFLY | 7127 | 2026-05 |
+| [【喵睦】如果睦开始打直球](https://www.bilibili.com/video/BV1vkHW6EEgX) | 星观后 | 7111 | 2026-10 |
+| [【喵睦tv】邪恶喵梦被骗到小睦家里，给小墨提斯报大别墅被炸之仇。](https://www.bilibili.com/video/BV19cKV6rEPk) | 栎の悅 | 6573 | 2026-07 |
+| [喵睦](https://www.bilibili.com/video/BV19C4169Eof) | 刺头人 | 6339 | 2026-08 |
+| [【Ave Mujica/喵睦】 渎神者的扭曲之爱](https://www.bilibili.com/video/BV1xWMFzjEqL) | 晴岚柊Hiiragi | 4842 | 2025-06 |
+| [【mygo/喵睦】向日葵](https://www.bilibili.com/video/BV1BagQ6BEwd) | Alfred_Ingemar | 4453 | 2026-07 |
+| [【mygo/喵睦】离乡](https://www.bilibili.com/video/BV1iCsZ6xEm5) | Alfred_Ingemar | 3506 | 2026-10 |
 
-- 放假低聚果糖《[个人见解谈一谈喵，以及喵睦之间的关系（什么我cp打赢复活赛了？）](https://www.bilibili.com/video/BV1cpRWYmEsC)》（3472 播放，2025-03）
-- 自由里森堡解放力量《[［Ave Mujica/喵睦/Kards］大喵拿小睦的万能金合别-4！？](https://www.bilibili.com/video/BV1Wck1BBEYF)》（2214 播放，2025-11）
-- 四石Fst《[【喵睦】掌心（原作：北北）](https://www.bilibili.com/video/BV1TXe36KEys)》（2195 播放，2026-09）
-- OftenmockSuShi《[感觉喵睦跳舞片段很配这首歌就剪了](https://www.bilibili.com/video/BV1nKx465Efz)》（1666 播放，2026-11）
-- 我挺神秘啊《[喵睦calpcalp](https://www.bilibili.com/video/BV1Vjaj6EEV3)》（1212 播放，2026-09）
-- NAVI-AmorB1t《[「钟摆 会把什么带来 是悲哀的空白 或被爱填满的存在」喵睦对唱『猜猜看』](https://www.bilibili.com/video/BV1u6xH61ESt)》（635 播放，2026-11）
-- 小扶年年有福《[【喵睦】来合张照吧但位置反了](https://www.bilibili.com/video/BV16Usn64EcZ)》（492 播放，2026-11）
-- 燈了了了了《[【喵睦】messages from the stars](https://www.bilibili.com/video/BV1YnhA65Ehn)》（473 播放，2026-08）
-- Metal_Ghost《[【自用】mujica外传喵睦跳舞完整版](https://www.bilibili.com/video/BV1SgaH6oEzZ)》（440 播放，2026-09）
-- Tanatos_-《[【AI祐天寺若麦/若叶睦 喵睦】想听你说月色真美/月が綺麗ねと言われたい！ - 初音ミク【カササギ】](https://www.bilibili.com/video/BV19Zx16nES7)》（413 播放，2026-11）
-- 箓临《[喵睦一则](https://www.bilibili.com/video/BV11PytzJELs)》（118 播放，2026-11）
-- 五里亭亭长《[【瞄睦大合集】若叶睦＆祐天寺若麦全互动/线索合集](https://www.bilibili.com/video/BV1oK5z6kEKF)》（2026-05）
+@[details](另有 12 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [个人见解谈一谈喵，以及喵睦之间的关系（什么我cp打赢复活赛了？）](https://www.bilibili.com/video/BV1cpRWYmEsC) | 放假低聚果糖 | 3472 | 2025-03 |
+| [［Ave Mujica/喵睦/Kards］大喵拿小睦的万能金合别-4！？](https://www.bilibili.com/video/BV1Wck1BBEYF) | 自由里森堡解放力量 | 2214 | 2025-11 |
+| [【喵睦】掌心（原作：北北）](https://www.bilibili.com/video/BV1TXe36KEys) | 四石Fst | 2195 | 2026-09 |
+| [感觉喵睦跳舞片段很配这首歌就剪了](https://www.bilibili.com/video/BV1nKx465Efz) | OftenmockSuShi | 1666 | 2026-11 |
+| [喵睦calpcalp](https://www.bilibili.com/video/BV1Vjaj6EEV3) | 我挺神秘啊 | 1212 | 2026-09 |
+| [「钟摆 会把什么带来 是悲哀的空白 或被爱填满的存在」喵睦对唱『猜猜看』](https://www.bilibili.com/video/BV1u6xH61ESt) | NAVI-AmorB1t | 635 | 2026-11 |
+| [【喵睦】来合张照吧但位置反了](https://www.bilibili.com/video/BV16Usn64EcZ) | 小扶年年有福 | 492 | 2026-11 |
+| [【喵睦】messages from the stars](https://www.bilibili.com/video/BV1YnhA65Ehn) | 燈了了了了 | 473 | 2026-08 |
+| [【自用】mujica外传喵睦跳舞完整版](https://www.bilibili.com/video/BV1SgaH6oEzZ) | Metal_Ghost | 440 | 2026-09 |
+| [【AI祐天寺若麦/若叶睦 喵睦】想听你说月色真美/月が綺麗ねと言われたい！ - 初音ミク【カササギ】](https://www.bilibili.com/video/BV19Zx16nES7) | Tanatos_- | 413 | 2026-11 |
+| [喵睦一则](https://www.bilibili.com/video/BV11PytzJELs) | 箓临 | 118 | 2026-11 |
+| [【瞄睦大合集】若叶睦＆祐天寺若麦全互动/线索合集](https://www.bilibili.com/video/BV1oK5z6kEKF) | 五里亭亭长 |  | 2026-05 |
 
 @[/details]
 
-- **更多专栏（按阅读排）**：真实二号心理医师《[【mujica同人文/喵睦】爱为何物](https://www.bilibili.com/read/cv41441201)》（阅读 6779）；無奈来着w《[【喵睦】请一直记住我](https://www.bilibili.com/read/cv41385469)》（阅读 6625）；喜欢波奇多一点《[本应如此的喵睦](https://www.bilibili.com/read/cv41593432)》（阅读 5470）；YRFLY《[【喵睦】农舍](https://www.bilibili.com/read/cv42670885)》（阅读 4379）；粉笔Kun《[【喵睦】法莫替丁](https://www.bilibili.com/read/cv42390164)》（阅读 1351）；秋月桐枫《[【喵睦】爱，死亡和虚拟伴侣](https://www.bilibili.com/read/cv41872757)》（阅读 490）；云雀鸣于月桂的周二《[拟剧论（喵睦同人）](https://www.bilibili.com/read/cv41474177)》（阅读 462）；云雀鸣于月桂的周二《[暴君与弄臣（喵睦同人）](https://www.bilibili.com/read/cv42533227)》（阅读 207）；龙华寺烧麦《[（喵睦/喵莫）假如森美奈美要去熊本拍戏](https://www.bilibili.com/read/cv50159538)》（阅读 186）；D文文D《[【喵睦】无所谓](https://www.bilibili.com/read/cv43562132)》（阅读 175）；梦想成为希海头子《[【喵睦/睦水仙】爱莫能助](https://www.bilibili.com/read/cv47014819)》（阅读 124）；轻浮奋力软糯要强《[懂点喵睦的逻辑](https://www.bilibili.com/read/cv41363825)》（阅读 70）。
+**更多专栏**（按阅读排）
 
-@[details](另有 2 条，同样按阅读排)
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【mujica同人文/喵睦】爱为何物](https://www.bilibili.com/read/cv41441201) | 真实二号心理医师 | 6779 |
+| [【喵睦】请一直记住我](https://www.bilibili.com/read/cv41385469) | 無奈来着w | 6625 |
+| [本应如此的喵睦](https://www.bilibili.com/read/cv41593432) | 喜欢波奇多一点 | 5470 |
+| [【喵睦】农舍](https://www.bilibili.com/read/cv42670885) | YRFLY | 4379 |
+| [【喵睦】法莫替丁](https://www.bilibili.com/read/cv42390164) | 粉笔Kun | 1351 |
+| [【喵睦】爱，死亡和虚拟伴侣](https://www.bilibili.com/read/cv41872757) | 秋月桐枫 | 490 |
+| [拟剧论（喵睦同人）](https://www.bilibili.com/read/cv41474177) | 云雀鸣于月桂的周二 | 462 |
+| [暴君与弄臣（喵睦同人）](https://www.bilibili.com/read/cv42533227) | 云雀鸣于月桂的周二 | 207 |
+| [（喵睦/喵莫）假如森美奈美要去熊本拍戏](https://www.bilibili.com/read/cv50159538) | 龙华寺烧麦 | 186 |
+| [【喵睦】无所谓](https://www.bilibili.com/read/cv43562132) | D文文D | 175 |
+| [【喵睦/睦水仙】爱莫能助](https://www.bilibili.com/read/cv47014819) | 梦想成为希海头子 | 124 |
+| [懂点喵睦的逻辑](https://www.bilibili.com/read/cv41363825) | 轻浮奋力软糯要强 | 70 |
+
+@[details](另有 2 条)
 
 - 睦子米就是睦子米哒《[喵睦到底在哪？？？！！](https://www.bilibili.com/read/cv53157376)》（阅读 52）
 - Tanatos_-《[【喵睦/个人汉化】一起去水族馆](https://www.bilibili.com/read/cv53667779)》（阅读 44）
 
 @[/details]
 
-- **更多 NGA 帖子（按发布时间排）**：《[同人搬运.《Salome》(喵睦)](https://bbs.nga.cn/read.php?tid=46233378)》（图，2026-02）；《[【闲聊】喵睦(祥)短漫三则](https://bbs.nga.cn/read.php?tid=44094007)》（图，2025-05）；《[【闲聊】别踩喵睦了我好害怕](https://bbs.nga.cn/read.php?tid=43689128)》（讨论帖，2025-03）。
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [同人搬运.《Salome》(喵睦)](https://bbs.nga.cn/read.php?tid=46233378)　图 | 2026-02 |
+| [【闲聊】喵睦(祥)短漫三则](https://bbs.nga.cn/read.php?tid=44094007)　图 | 2025-05 |
+| [【闲聊】别踩喵睦了我好害怕](https://bbs.nga.cn/read.php?tid=43689128)　讨论帖 | 2025-03 |
 
 - **更多贴吧帖子（按发布时间排）**：《[长篇角色关系性分析：若麦和睦](https://tieba.baidu.com/p/9427019484)》（解析，2025-01）。
 

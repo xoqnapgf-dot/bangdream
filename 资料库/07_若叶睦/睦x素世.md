@@ -35,11 +35,29 @@
 - 《【素睦/手书】熱愛発覚中》（猫又猫又猫又猫，BV1tQ4y177rm）等两个方向都挂的作品见《04_长崎素世/素世x睦.md》。
 - B 站「睦素」标签下的作品；日文 pixiv「むつそよ」标签。
 
-- **更多 B 站视频（按播放排）**：枯れ葉-rotouzenn《[【同人动画/MyGO】 睦素自制逐帧手绘动画](https://www.bilibili.com/video/BV11r421g79X)》（6486 播放，2024-04）；这里是残庙啦《[【睦素/手书】同班同学是狐狸怎么办？](https://www.bilibili.com/video/BV1XZH1zdEfC)》（3843 播放，2025-09）；AS星轨共鸣_Official《[【原创音乐手书/睦素】遥かな青いシルエット【bilibilionly同人扶持计划】](https://www.bilibili.com/video/BV1iReH6yE5u)》（2736 播放，2026-09）。
+**更多 B 站视频**（按播放排）
 
-- **更多 pixiv 作品（按收藏排）**：coldcat.《[むつそよ](https://www.pixiv.net/artworks/110845356)》（收藏 5183）；coldcat.《[むつそよ](https://www.pixiv.net/artworks/130595711)》（收藏 2327）；coldcat.《[むつそよ](https://www.pixiv.net/artworks/129429905)》（收藏 2282）。
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【同人动画/MyGO】 睦素自制逐帧手绘动画](https://www.bilibili.com/video/BV11r421g79X) | 枯れ葉-rotouzenn | 6486 | 2024-04 |
+| [【睦素/手书】同班同学是狐狸怎么办？](https://www.bilibili.com/video/BV1XZH1zdEfC) | 这里是残庙啦 | 3843 | 2025-09 |
+| [【原创音乐手书/睦素】遥かな青いシルエット【bilibilionly同人扶持计划】](https://www.bilibili.com/video/BV1iReH6yE5u) | AS星轨共鸣_Official | 2736 | 2026-09 |
 
-- **更多 NGA 帖子（按发布时间排）**：《[【新番讨论】看了好几遍还是没懂soyo对睦的态度](https://bbs.nga.cn/read.php?tid=37577321)》（讨论帖，2023-09）；《[【MyGO】从挺好颜的角度看素世和睦关系的破裂：为什么若叶睦无法成为正牌挺王](https://bbs.nga.cn/read.php?tid=37581118)》（解析，2023-09）；《[【MyGO氵】话说怎么没人讨论过睦头人怎么看上soyo的](https://bbs.nga.cn/read.php?tid=37611610)》（讨论帖，2023-09）。
+**更多 pixiv 作品**（按收藏排）
+
+| 作品 | 作者 | 收藏 |
+|---|---|---|
+| [むつそよ](https://www.pixiv.net/artworks/110845356) | coldcat. | 5183 |
+| [むつそよ](https://www.pixiv.net/artworks/130595711) | coldcat. | 2327 |
+| [むつそよ](https://www.pixiv.net/artworks/129429905) | coldcat. | 2282 |
+
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [【新番讨论】看了好几遍还是没懂soyo对睦的态度](https://bbs.nga.cn/read.php?tid=37577321)　讨论帖 | 2023-09 |
+| [【MyGO】从挺好颜的角度看素世和睦关系的破裂：为什么若叶睦无法成为正牌挺王](https://bbs.nga.cn/read.php?tid=37581118)　解析 | 2023-09 |
+| [【MyGO氵】话说怎么没人讨论过睦头人怎么看上soyo的](https://bbs.nga.cn/read.php?tid=37611610)　讨论帖 | 2023-09 |
 
 - **更多贴吧帖子（按发布时间排）**：特别铃鹿✨《[睦x素世 第九话细节(分析、嗑药，邦邦吧同步)](https://tieba.baidu.com/p/8545582539)》（解析，2023-08）。
 

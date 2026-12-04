@@ -775,10 +775,30 @@ MyGO!!!!! 第 13 话里，Ave Mujica 首演那天，开场的舞台剧中初华�
 
 ## 五、作品推荐
 
-- **pixiv「ういさき」**：aLeir《PLAY》（https://www.pixiv.net/artworks/130220503 ）、きょう《ムジカlog3》（https://www.pixiv.net/artworks/134001799 ）、青椿トト《いつまで経っても手を出してこない初音》（https://www.pixiv.net/artworks/131509223 ）、亿只蓝鲲《無題》（https://www.pixiv.net/artworks/142022135 ）、零九《無題》（https://www.pixiv.net/artworks/130611620 ）；漫画有はちみつのど飴《ういさき》（https://www.pixiv.net/artworks/127801977 ）、Ra.《ういさき》系列。
+**pixiv「ういさき」**
+
+- aLeir《PLAY》（https://www.pixiv.net/artworks/130220503 ）
+- きょう《ムジカlog3》（https://www.pixiv.net/artworks/134001799 ）
+- 青椿トト《いつまで経っても手を出してこない初音》（https://www.pixiv.net/artworks/131509223 ）
+- 亿只蓝鲲《無題》（https://www.pixiv.net/artworks/142022135 ）
+- 零九《無題》（https://www.pixiv.net/artworks/130611620 ）
+- 漫画有はちみつのど飴《ういさき》（https://www.pixiv.net/artworks/127801977 ）
+- Ra.《ういさき》系列
 - **pixiv「さきうい」**：17AIJO《三角初華生誕祭2026》（https://www.pixiv.net/artworks/146461517 ）、M10CM《ういさき 4》（https://www.pixiv.net/artworks/132888319 ）。
-- **B 站二创**：Alfred_Ingemar《【mygo/初祥初/sox】反转（原作：北Nanis）》（BV1pghX6NEJD，WebGAL 剧情）；梦挽时倾《【初祥MAD·重制版】“我挚爱的Fatal”》（BV1pMHs68EGi）；主播猫《【初祥/误解向MAD】初音没能给祥子的「如果的事」》（BV1CNozYwEHY）；波韬丶《【初祥/二创】病娇小祥的神明初华（序）》（BV1S84c6REQP）；一二角初华《你！背着我！藏了！什么东西！》（BV16uHs6fE9R，简介里说是想写小祥关心过去的小初）。
-- **官方剧情熟肉**：老茂lll《「熟肉」初祥婚后生活！OurNotes手游新羁绊剧情，贤妻祥子查账发现初华乱花钱！》（BV1aS7Y6fEM1）；TASC_extension《初祥30级羁绊剧情》（BV1XJhd6RE45）；毋畏希望_QvQ《【OurNotes】Mujica篇角色羁绊剧情 合集（2.0全完结）》（BV1rZaK6zE4W）。
+
+**B 站二创**
+
+- Alfred_Ingemar《【mygo/初祥初/sox】反转（原作：北Nanis）》（BV1pghX6NEJD，WebGAL 剧情）
+- 梦挽时倾《【初祥MAD·重制版】“我挚爱的Fatal”》（BV1pMHs68EGi）
+- 主播猫《【初祥/误解向MAD】初音没能给祥子的「如果的事」》（BV1CNozYwEHY）
+- 波韬丶《【初祥/二创】病娇小祥的神明初华（序）》（BV1S84c6REQP）
+- 一二角初华《你！背着我！藏了！什么东西！》（BV16uHs6fE9R，简介里说是想写小祥关心过去的小初）
+
+**官方剧情熟肉**
+
+- 老茂lll《「熟肉」初祥婚后生活！OurNotes手游新羁绊剧情，贤妻祥子查账发现初华乱花钱！》（BV1aS7Y6fEM1）
+- TASC_extension《初祥30级羁绊剧情》（BV1XJhd6RE45）
+- 毋畏希望_QvQ《【OurNotes】Mujica篇角色羁绊剧情 合集（2.0全完结）》（BV1rZaK6zE4W）
 - **文**：贴吧初祥吧《黑咖啡和一块方糖》（2025-09-30，一万一千字，原作向，TV 之后同居日常）。
 
 - **B 站手书与剧场**：
@@ -787,98 +807,139 @@ MyGO!!!!! 第 13 话里，Ave Mujica 首演那天，开场的舞台剧中初华�
 
 15.6 万播放，歌是第 10 话的《Imprisoned XII》。点赞最高的评论说：「从这个视频长评来看，初祥压不压抑我不知道，但初祥厨快压抑死掉了，糟糕的社区环境压抑着我们对初祥蓬勃的爱，有一道口子，爱就蓬勃涌出」。
 
-- **午后不知道的系列**：《[【初祥初】伪装情侣，实际夫妻](https://www.bilibili.com/video/BV1oZ37zdEu2)》（4.4 万，14 分钟）、《[【祥初祥】喵梦教初华给祥子做1](https://www.bilibili.com/video/BV1KcG5zAETo)》（2.5 万，18 分钟，简介说视频里初华生气的动作表情用的全是祥子的素材）、《[【初祥初】主唱大人是小狗](https://www.bilibili.com/video/BV1KuyFBpEG4)》（9548，16 分钟）。
+**午后不知道的系列**
+
+- 《[【初祥初】伪装情侣，实际夫妻](https://www.bilibili.com/video/BV1oZ37zdEu2)》（4.4 万，14 分钟）
+- 《[【祥初祥】喵梦教初华给祥子做1](https://www.bilibili.com/video/BV1KcG5zAETo)》（2.5 万，18 分钟，简介说视频里初华生气的动作表情用的全是祥子的素材）
+- 《[【初祥初】主唱大人是小狗](https://www.bilibili.com/video/BV1KuyFBpEG4)》（9548，16 分钟）
 - **cos**：小包包一枚《[初祥还是祥初](https://www.bilibili.com/video/BV1oaeoz4EWC)》（2025-08-25，8.3 万）、御剑怜侍《[［祥初祥cos］我们的舞台剧](https://www.bilibili.com/video/BV1avN26YEhJ)》（2026-07-13，3.3 万）。
 - **画**：进食无差解《[【初祥初】一些私设，后面有小漫画](https://www.bilibili.com/video/BV1CEVKzrE9v)》（1.6 万）；晴岚柊Hiiragi《[【Ave Mujica/初祥初】假如祥子想要体验酒的味道](https://www.bilibili.com/video/BV179sRzwEig)》（1.2 万，18 分钟，简介注明剧情里两人已成年）。
 
-- **更多 B 站视频（按播放排）**：御星是个弟弟《[【填词/初祥】“小姨不可以，你靠的越来越近”](https://www.bilibili.com/video/BV17cQ3YYE9k)》（64.7 万播放，2025-03）；栀四《[【初祥】你没怀孕吗？](https://www.bilibili.com/video/BV1LEdXBjEHk)》（32.7 万播放，2026-04）；落谷Ochita《[以防你不知道金毛初华躺在床上会抱着祥祥看星星](https://www.bilibili.com/video/BV15taBzhEDH)》（21.2 万播放，2025-09）；Mikoi_《[【中字/官方联动】初祥新干线旅行语音](https://www.bilibili.com/video/BV12wZ4YzEh1)》（17.1 万播放，2025-04）；么么浊蒂《[体育生祥子，蹬20公里找初华](https://www.bilibili.com/video/BV1kNamzTE2Z)》（13.3 万播放，2025-09）；地图上F《[【初祥】用缘分天空的方式打开第12集](https://www.bilibili.com/video/BV1ftoiYUE4z)》（12.6 万播放，2025-03）；影上川丶《[【Ave mujica】【初祥】看看三角初华写的歌词](https://www.bilibili.com/video/BV1Vsr9YDEih)》（10.9 万播放，2025-01）；御星是个弟弟《[【填词/初祥】“夜夜笙歌不停歇成天想着solo”---《苦茶子》](https://www.bilibili.com/video/BV1mT7JzcEUp)》（10.3 万播放，2025-05）；菌事猫傻喵《[过来握手好的主人（初祥初整活向）](https://www.bilibili.com/video/BV17wKgzWEZ4)》（6.7 万播放，2025-06）；悠游POI《[【初祥】另一个雨天](https://www.bilibili.com/video/BV19CnRe9Eyr)》（4.8 万播放，2024-08）；不爱整活的小虫《[Our Notes初祥同居剧情](https://www.bilibili.com/video/BV1NE7h6VEht)》（4.3 万播放，2026-06）；北极暖水港《[邦邦2024情人节对话：初祥](https://www.bilibili.com/video/BV1Aq421P7CN)》（2.9 万播放，2024-03）。
+**更多 B 站视频**（按播放排）
 
-@[details](另有 78 条，同样按播放排)
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【填词/初祥】“小姨不可以，你靠的越来越近”](https://www.bilibili.com/video/BV17cQ3YYE9k) | 御星是个弟弟 | 64.7 万 | 2025-03 |
+| [【初祥】你没怀孕吗？](https://www.bilibili.com/video/BV1LEdXBjEHk) | 栀四 | 32.7 万 | 2026-04 |
+| [以防你不知道金毛初华躺在床上会抱着祥祥看星星](https://www.bilibili.com/video/BV15taBzhEDH) | 落谷Ochita | 21.2 万 | 2025-09 |
+| [【中字/官方联动】初祥新干线旅行语音](https://www.bilibili.com/video/BV12wZ4YzEh1) | Mikoi_ | 17.1 万 | 2025-04 |
+| [体育生祥子，蹬20公里找初华](https://www.bilibili.com/video/BV1kNamzTE2Z) | 么么浊蒂 | 13.3 万 | 2025-09 |
+| [【初祥】用缘分天空的方式打开第12集](https://www.bilibili.com/video/BV1ftoiYUE4z) | 地图上F | 12.6 万 | 2025-03 |
+| [【Ave mujica】【初祥】看看三角初华写的歌词](https://www.bilibili.com/video/BV1Vsr9YDEih) | 影上川丶 | 10.9 万 | 2025-01 |
+| [【填词/初祥】“夜夜笙歌不停歇成天想着solo”---《苦茶子》](https://www.bilibili.com/video/BV1mT7JzcEUp) | 御星是个弟弟 | 10.3 万 | 2025-05 |
+| [过来握手好的主人（初祥初整活向）](https://www.bilibili.com/video/BV17wKgzWEZ4) | 菌事猫傻喵 | 6.7 万 | 2025-06 |
+| [【初祥】另一个雨天](https://www.bilibili.com/video/BV19CnRe9Eyr) | 悠游POI | 4.8 万 | 2024-08 |
+| [Our Notes初祥同居剧情](https://www.bilibili.com/video/BV1NE7h6VEht) | 不爱整活的小虫 | 4.3 万 | 2026-06 |
+| [邦邦2024情人节对话：初祥](https://www.bilibili.com/video/BV1Aq421P7CN) | 北极暖水港 | 2.9 万 | 2024-03 |
 
-- 尤佐sama《[【初祥同居生活#0】第12话后的故事](https://www.bilibili.com/video/BV1vEoNYsEjw)》（2.8 万播放，2025-04）
-- 白琥珀虎《[【认真分析】第十集初祥同姓间的关系性](https://www.bilibili.com/video/BV19eRHYhECk)》（2.7 万播放，2025-03）
-- 杯面陌余《[初祥粮就是要细品才美味！](https://www.bilibili.com/video/BV1Ny8czTEiA)》（2.4 万播放，2025-07）
-- 艾斯氯胺酮《[【初祥/手书】春夏秋冬](https://www.bilibili.com/video/BV16qhyzREYd)》（2.4 万播放，2025-08）
-- 午后不知道《[【初祥】同居的一天](https://www.bilibili.com/video/BV1tmEqzDESx)》（2 万播放，2025-05）
-- 忘辽_《[【手书/初祥】易怒的祥瘾患者](https://www.bilibili.com/video/BV1zrcozyEGh)》（2 万播放，2026-03）
-- 终焉火龙果《[【初祥】初华家的空调好像坏了](https://www.bilibili.com/video/BV1Ai8L6fE2o)》（1.9 万播放，2026-08）
-- _C_P_R_《[【初祥/手书】一起交出余生吧♥](https://www.bilibili.com/video/BV1RhR9YXEHJ)》（1.8 万播放，2025-04）
-- 魔法小祥《[【便宜动画】在海边的初祥](https://www.bilibili.com/video/BV1RZfABjENH)》（1.7 万播放，2026-02）
-- 一二角初华《[［初祥］你们两个在干吗](https://www.bilibili.com/video/BV1MXoZBpEqp)》（1.6 万播放，2026-04）
-- 月之森大将《[初祥温馨日常（误）](https://www.bilibili.com/video/BV1VeZTBxEok)》（1.5 万播放，2026-02）
-- 高仁zweir《[【初祥】戒断之后](https://www.bilibili.com/video/BV1FE7V6JEhk)》（1.5 万播放，2026-06）
-- 乃贝今晚上大分《[【初祥】小情侣同居日常](https://www.bilibili.com/video/BV1AANHzbEk9)》（1.4 万播放，2025-06）
-- Oblivionis本人《[关于初祥的女儿穿越到初祥的婚礼现场这档事 前篇](https://www.bilibili.com/video/BV17bKBzzEd2)》（1.4 万播放，2025-06）
-- 丰川祥子吧desuwa《[lyy小漫画初祥内容引吧友吐槽【丰川祥子吧】](https://www.bilibili.com/video/BV13k3WzwEkP)》（1.2 万播放，2025-07）
-- 奪命小喵_《[【初祥/微虐】把暗恋对象的小号误认为AI并表白了？！](https://www.bilibili.com/video/BV11kfEBkELD)》（1.2 万播放，2026-02）
-- 八百歳汐莉《[【mygo/mujica/初祥】苏丹小祥特别篇/初祥专场](https://www.bilibili.com/video/BV1BwSHYREHF)》（1.1 万播放，2024-11）
-- v蓝莓与黑巧v《[【初祥/对话框meme】 说一百遍喜欢我](https://www.bilibili.com/video/BV1uCZNBrE9M)》（1 万播放，2026-02）
-- 南部天邪《[【Mygo/初祥】我以为是直女的侄女其实是无性恋【完】](https://www.bilibili.com/video/BV1huXyBzEMe)》（9942 播放，2026-03）
-- 八百歳汐莉《[【mujica/初祥/苏丹小祥】后日谈#2#3 如果母鸡卡世界观是奥斯曼帝国](https://www.bilibili.com/video/BV1aPfTY8Evq)》（8094 播放，2025-04）
-- 初溡TU《[【初祥】如果我在睡前跟你说了声晚安](https://www.bilibili.com/video/BV12dghzrETG)》（7232 播放，2025-07）
-- 乐无愁乐无忧《[【初祥/讨厌】“讨厌爱上了你，要我苦苦压抑委屈”](https://www.bilibili.com/video/BV1V43b6qEoL)》（6762 播放，2026-07）
-- 丰川祥子吧desuwa《[不知道在做什么的键盘和主唱～初祥同人图合集2【丰川祥子吧】侵删](https://www.bilibili.com/video/BV1dcbtz4ERF)》（5517 播放，2025-08）
-- 忧伤节拍器《[【OurNotes内测】初祥Live互动语音熟肉](https://www.bilibili.com/video/BV1zi7Y6BEXb)》（5513 播放，2026-06）
-- 西红柿ta《[小祥....其实姨并不喜欢你......](https://www.bilibili.com/video/BV15owHzrEAt)》（5291 播放，2026-03）
-- 我画不出来啊啊《[初祥【nastydog meme】](https://www.bilibili.com/video/BV1yvL7zjEE2)》（4829 播放，2025-04）
-- AAA好女人薇欧拉《[【初祥】方舟联动治好了我的祥压抑](https://www.bilibili.com/video/BV1dDarz3Eox)》（4554 播放，2025-09）
-- 西里EmpPg《[【初祥/手书】神曲](https://www.bilibili.com/video/BV1bPcSe7E56)》（4524 播放，2025-01）
-- avemujica的uisaki《[【初祥/剧情MAD】我们的爱能做到什么](https://www.bilibili.com/video/BV1a1gyzdEhj)》（4449 播放，2025-07）
-- 罗茜娅《[「初祥」悲伤小狗睹物思人](https://www.bilibili.com/video/BV17tu1zPEqF)》（3989 播放，2025-07）
-- 一碗芋薯饭《[【初祥】初华和祥子的甜蜜小日常 #②](https://www.bilibili.com/video/BV12nKkzhEiW)》（3980 播放，2025-06）
-- 封尘awa《[【初祥】请让我在你身边入眠](https://www.bilibili.com/video/BV1raqBBvE8M)》（3813 播放，2025-12）
-- 暗患内表《[【初祥】“可怜的我是个悲剧女主角”](https://www.bilibili.com/video/BV1cqdPY8EjU)》（3684 播放，2025-04）
-- 忘却悲伤の箱庭乐园《[「这个生日，你不再是孤身一人」](https://www.bilibili.com/video/BV1ayFkzWEgZ)》（3563 播放，2026-02）
-- 梦世琉璃《[【Mujica/假药/初祥】初华的监视爱恋#2](https://www.bilibili.com/video/BV1JVAWeAEoq)》（3523 播放，2025-02）
-- セリナとむつみ《[【yuri/短篇】祥子：这个初华就是逊唉，挑逗几下就脸红啦](https://www.bilibili.com/video/BV1eyaG6CErE)》（3496 播放，2026-09）
-- 八百歳汐莉《[【初祥】烟雾缭绕：假如初华祥子是中国大学生](https://www.bilibili.com/video/BV1AxdgBrE2D)》（3265 播放，2026-05）
-- 双生咸鱼《[【初祥/剧情mad/误解向】“别讲想念我，我会受不了这样”](https://www.bilibili.com/video/BV1f5TizPERn)》（3191 播放，2025-06）
-- 宥元kk《[初祥七夕保留节目](https://www.bilibili.com/video/BV1T2hozTEdh)》（3163 播放，2025-08）
-- 森亚露露卡-嘉莱娜影《[我说初祥官宣你耳🐲了吗！](https://www.bilibili.com/video/BV1pToBBHEYt)》（2934 播放，2026-04）
-- 没Sai酱《[【初祥/高甜】星空下的告白](https://www.bilibili.com/video/BV12ayYB1ETm)》（2587 播放，2025-10）
-- 龙尘尘尘尘《[初祥初无差手书(あるふぁYOU)](https://www.bilibili.com/video/BV1AMj8z7E9u)》（2360 播放，2025-05）
-- 邪恶_海豹《[【初祥/AMV】“你是我的残阳，我是你的星光”](https://www.bilibili.com/video/BV1RCZoBaErX)》（2119 播放，2026-02）
-- LemonShark_M《[【初祥/手书】Terrifying丨你将遭遇难免的致命邂逅，若听从我的每一句话便能存活。](https://www.bilibili.com/video/BV1N8e9zwExG)》（1970 播放，2025-08）
-- 木时亦《[【Ave Mujica/初祥】“你就是我 世界正中”](https://www.bilibili.com/video/BV1M3fDYyEcZ)》（1951 播放，2025-01）
-- 千早上飞《[（初祥）传达到了的心意](https://www.bilibili.com/video/BV1WZg6zwEFA)》（1890 播放，2025-06）
-- 柊雪铃《[【初祥】【三角初华2025生贺】与你在一起的点滴，就是幸福](https://www.bilibili.com/video/BV1qvKSzPEKw)》（1851 播放，2025-06）
-- 千早上飞《[初祥](https://www.bilibili.com/video/BV1Dj47zUEu5)》（1849 播放，2025-10）
-- AK_mangguo《[【初祥/剧情MAD】你相信平行时空吗](https://www.bilibili.com/video/BV19WBFBnE2i)》（1733 播放，2025-12）
-- 忘却悲伤の箱庭乐园《[【初祥投屏】初华626生日的初祥初上海百联投屏原视频来啦！](https://www.bilibili.com/video/BV1DYKXzAES9)》（1698 播放，2025-06）
-- 崭新的冒险者《[【初祥MAD】年轮（AI初华翻唱版）](https://www.bilibili.com/video/BV1nwbozJEQ9)》（1622 播放，2025-07）
-- 站起来老屁《[【初祥】🦋夜蝶🦋「因为我想和小祥永远在一起的愿望，已经实现了」老屁X雪黎](https://www.bilibili.com/video/BV1DCLq6YEqZ)》（1455 播放，2026-05）
-- 牛克思Nurx《[「初祥/MAD」向夜晚奔去 夜に駆ける YOASOBI](https://www.bilibili.com/video/BV1Juuqz5Eug)》（1448 播放，2025-07）
-- 白日梦做尽的夜晚《[假如给你60秒向上帝提问 初祥篇](https://www.bilibili.com/video/BV1pTwtzuEG1)》（1360 播放，2026-03）
-- 豊川祥さきこ《[【初祥】【科幻】【微恐】全自动乐队主义](https://www.bilibili.com/video/BV1aze86oEBa)》（1339 播放，2026-09）
-- 莫茶芭菲猫《[【初祥】藏在谎言底下的爱 #4](https://www.bilibili.com/video/BV14r8czuE87)》（1310 播放，2025-07）
-- 清芳婉莹《[“怪我把你呼吸，当作是我氧气。”【初祥/MAD】](https://www.bilibili.com/video/BV18sAMezEuo)》（1071 播放，2025-02）
-- 友希友希那《[【初祥】七夕……](https://www.bilibili.com/video/BV1sjhSzCE5C)》（932 播放，2025-08）
-- 想复活李宁玉的豆沙《[【初祥MAD/初华生贺】繫生](https://www.bilibili.com/video/BV1Gsjd6HEu5)》（866 播放，2026-06）
-- 墨骨鲨《[【初祥/绘画过程】冬日早晨](https://www.bilibili.com/video/BV1xmq9YcEQy)》（817 播放，2024-12）
-- 其名为呆《[初祥](https://www.bilibili.com/video/BV1Pj8EzJEoA)》（734 播放，2025-07）
-- 软糯猫猫祥《[【初祥/生贺单品】"最好的礼物"](https://www.bilibili.com/video/BV15X7q65Err)》（713 播放，2026-06）
-- 灵眸酱《[【Ave Mujica/初祥(Episode 12.ver)】Enchanted](https://www.bilibili.com/video/BV1Z5otYxERf)》（621 播放，2025-03）
-- 思安倾《[【mujica/初祥mad】我真的爱你，句句不轻易](https://www.bilibili.com/video/BV1AUNoeKE7m)》（614 播放，2025-02）
-- 萝卜samaの妮可爸爸《[【初祥初】星空下](https://www.bilibili.com/video/BV1gennzVErk)》（556 播放，2025-09）
-- 右右几《[【初祥】内含初华的小心思](https://www.bilibili.com/video/BV1HeeJzhEDE)》（530 播放，2025-08）
-- 速食初祥足《[【初祥】看完十二集有感而发](https://www.bilibili.com/video/BV16sVfz7EWr)》（441 播放，2025-05）
-- 初华大人秒了一切《[【MAD/初祥/初华生贺】](https://www.bilibili.com/video/BV1e77j62E3V)》（351 播放，2026-06）
-- 冰渡香名江《[【mygo/初祥/MAD】书里说，山不见我，那我便去见山](https://www.bilibili.com/video/BV1wTgRzYEuS)》（324 播放，2025-06）
-- 麦子IlI《[【初祥】 三日月step](https://www.bilibili.com/video/BV1Vq8TzKEpv)》（282 播放，2025-07）
-- Jolshika_久鹿希卡《[CD结束后拍的一些初祥短视频](https://www.bilibili.com/video/BV1pdgBzRE7o)》（271 播放，2025-07）
-- 昙华依仙《[【Mujica/初祥】“分分钟都渴望与她相见”](https://www.bilibili.com/video/BV1pyZ1YXEBG)》（255 播放，2025-04）
-- PunkYuri《[【初祥】Georgette Me, Georgette You](https://www.bilibili.com/video/BV15KFbeaESq)》（234 播放，2025-01）
-- Lost-in-Fjord《[【初祥/爱素/mygo】人偶操纵师与完美箱庭 | 第一章](https://www.bilibili.com/video/BV1m9RZYWEHQ)》（204 播放，2025-04）
-- yyyd233《[初祥/“是不是放下仑理，撞向初华，才会让音想起，她是我小姨妈](https://www.bilibili.com/video/BV1TdLRztEfs)》（178 播放，2025-04）
-- 三角初电音《[《天外来客》/初祥](https://www.bilibili.com/video/BV1ueRUBdELV)》（138 播放，2026-05）
-- 灵眸酱《[【Ave Mujica/初祥(Episode 10.ver)】Guilty as Sin?](https://www.bilibili.com/video/BV1aZQFYREAR)》（127 播放，2025-03）
-- 科斯祥子睦《[【Ave Mujica/初祥】颂乐庭](https://www.bilibili.com/video/BV1YpRsYiEZW)》（20 播放，2025-03）
+@[details](另有 78 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【初祥同居生活#0】第12话后的故事](https://www.bilibili.com/video/BV1vEoNYsEjw) | 尤佐sama | 2.8 万 | 2025-04 |
+| [【认真分析】第十集初祥同姓间的关系性](https://www.bilibili.com/video/BV19eRHYhECk) | 白琥珀虎 | 2.7 万 | 2025-03 |
+| [初祥粮就是要细品才美味！](https://www.bilibili.com/video/BV1Ny8czTEiA) | 杯面陌余 | 2.4 万 | 2025-07 |
+| [【初祥/手书】春夏秋冬](https://www.bilibili.com/video/BV16qhyzREYd) | 艾斯氯胺酮 | 2.4 万 | 2025-08 |
+| [【初祥】同居的一天](https://www.bilibili.com/video/BV1tmEqzDESx) | 午后不知道 | 2 万 | 2025-05 |
+| [【手书/初祥】易怒的祥瘾患者](https://www.bilibili.com/video/BV1zrcozyEGh) | 忘辽_ | 2 万 | 2026-03 |
+| [【初祥】初华家的空调好像坏了](https://www.bilibili.com/video/BV1Ai8L6fE2o) | 终焉火龙果 | 1.9 万 | 2026-08 |
+| [【初祥/手书】一起交出余生吧♥](https://www.bilibili.com/video/BV1RhR9YXEHJ) | _C_P_R_ | 1.8 万 | 2025-04 |
+| [【便宜动画】在海边的初祥](https://www.bilibili.com/video/BV1RZfABjENH) | 魔法小祥 | 1.7 万 | 2026-02 |
+| [［初祥］你们两个在干吗](https://www.bilibili.com/video/BV1MXoZBpEqp) | 一二角初华 | 1.6 万 | 2026-04 |
+| [初祥温馨日常（误）](https://www.bilibili.com/video/BV1VeZTBxEok) | 月之森大将 | 1.5 万 | 2026-02 |
+| [【初祥】戒断之后](https://www.bilibili.com/video/BV1FE7V6JEhk) | 高仁zweir | 1.5 万 | 2026-06 |
+| [【初祥】小情侣同居日常](https://www.bilibili.com/video/BV1AANHzbEk9) | 乃贝今晚上大分 | 1.4 万 | 2025-06 |
+| [关于初祥的女儿穿越到初祥的婚礼现场这档事 前篇](https://www.bilibili.com/video/BV17bKBzzEd2) | Oblivionis本人 | 1.4 万 | 2025-06 |
+| [lyy小漫画初祥内容引吧友吐槽【丰川祥子吧】](https://www.bilibili.com/video/BV13k3WzwEkP) | 丰川祥子吧desuwa | 1.2 万 | 2025-07 |
+| [【初祥/微虐】把暗恋对象的小号误认为AI并表白了？！](https://www.bilibili.com/video/BV11kfEBkELD) | 奪命小喵_ | 1.2 万 | 2026-02 |
+| [【mygo/mujica/初祥】苏丹小祥特别篇/初祥专场](https://www.bilibili.com/video/BV1BwSHYREHF) | 八百歳汐莉 | 1.1 万 | 2024-11 |
+| [【初祥/对话框meme】 说一百遍喜欢我](https://www.bilibili.com/video/BV1uCZNBrE9M) | v蓝莓与黑巧v | 1 万 | 2026-02 |
+| [【Mygo/初祥】我以为是直女的侄女其实是无性恋【完】](https://www.bilibili.com/video/BV1huXyBzEMe) | 南部天邪 | 9942 | 2026-03 |
+| [【mujica/初祥/苏丹小祥】后日谈#2#3 如果母鸡卡世界观是奥斯曼帝国](https://www.bilibili.com/video/BV1aPfTY8Evq) | 八百歳汐莉 | 8094 | 2025-04 |
+| [【初祥】如果我在睡前跟你说了声晚安](https://www.bilibili.com/video/BV12dghzrETG) | 初溡TU | 7232 | 2025-07 |
+| [【初祥/讨厌】“讨厌爱上了你，要我苦苦压抑委屈”](https://www.bilibili.com/video/BV1V43b6qEoL) | 乐无愁乐无忧 | 6762 | 2026-07 |
+| [不知道在做什么的键盘和主唱～初祥同人图合集2【丰川祥子吧】侵删](https://www.bilibili.com/video/BV1dcbtz4ERF) | 丰川祥子吧desuwa | 5517 | 2025-08 |
+| [【OurNotes内测】初祥Live互动语音熟肉](https://www.bilibili.com/video/BV1zi7Y6BEXb) | 忧伤节拍器 | 5513 | 2026-06 |
+| [小祥....其实姨并不喜欢你......](https://www.bilibili.com/video/BV15owHzrEAt) | 西红柿ta | 5291 | 2026-03 |
+| [初祥【nastydog meme】](https://www.bilibili.com/video/BV1yvL7zjEE2) | 我画不出来啊啊 | 4829 | 2025-04 |
+| [【初祥】方舟联动治好了我的祥压抑](https://www.bilibili.com/video/BV1dDarz3Eox) | AAA好女人薇欧拉 | 4554 | 2025-09 |
+| [【初祥/手书】神曲](https://www.bilibili.com/video/BV1bPcSe7E56) | 西里EmpPg | 4524 | 2025-01 |
+| [【初祥/剧情MAD】我们的爱能做到什么](https://www.bilibili.com/video/BV1a1gyzdEhj) | avemujica的uisaki | 4449 | 2025-07 |
+| [「初祥」悲伤小狗睹物思人](https://www.bilibili.com/video/BV17tu1zPEqF) | 罗茜娅 | 3989 | 2025-07 |
+| [【初祥】初华和祥子的甜蜜小日常 #②](https://www.bilibili.com/video/BV12nKkzhEiW) | 一碗芋薯饭 | 3980 | 2025-06 |
+| [【初祥】请让我在你身边入眠](https://www.bilibili.com/video/BV1raqBBvE8M) | 封尘awa | 3813 | 2025-12 |
+| [【初祥】“可怜的我是个悲剧女主角”](https://www.bilibili.com/video/BV1cqdPY8EjU) | 暗患内表 | 3684 | 2025-04 |
+| [「这个生日，你不再是孤身一人」](https://www.bilibili.com/video/BV1ayFkzWEgZ) | 忘却悲伤の箱庭乐园 | 3563 | 2026-02 |
+| [【Mujica/假药/初祥】初华的监视爱恋#2](https://www.bilibili.com/video/BV1JVAWeAEoq) | 梦世琉璃 | 3523 | 2025-02 |
+| [【yuri/短篇】祥子：这个初华就是逊唉，挑逗几下就脸红啦](https://www.bilibili.com/video/BV1eyaG6CErE) | セリナとむつみ | 3496 | 2026-09 |
+| [【初祥】烟雾缭绕：假如初华祥子是中国大学生](https://www.bilibili.com/video/BV1AxdgBrE2D) | 八百歳汐莉 | 3265 | 2026-05 |
+| [【初祥/剧情mad/误解向】“别讲想念我，我会受不了这样”](https://www.bilibili.com/video/BV1f5TizPERn) | 双生咸鱼 | 3191 | 2025-06 |
+| [初祥七夕保留节目](https://www.bilibili.com/video/BV1T2hozTEdh) | 宥元kk | 3163 | 2025-08 |
+| [我说初祥官宣你耳🐲了吗！](https://www.bilibili.com/video/BV1pToBBHEYt) | 森亚露露卡-嘉莱娜影 | 2934 | 2026-04 |
+| [【初祥/高甜】星空下的告白](https://www.bilibili.com/video/BV12ayYB1ETm) | 没Sai酱 | 2587 | 2025-10 |
+| [初祥初无差手书(あるふぁYOU)](https://www.bilibili.com/video/BV1AMj8z7E9u) | 龙尘尘尘尘 | 2360 | 2025-05 |
+| [【初祥/AMV】“你是我的残阳，我是你的星光”](https://www.bilibili.com/video/BV1RCZoBaErX) | 邪恶_海豹 | 2119 | 2026-02 |
+| [【初祥/手书】Terrifying丨你将遭遇难免的致命邂逅，若听从我的每一句话便能存活。](https://www.bilibili.com/video/BV1N8e9zwExG) | LemonShark_M | 1970 | 2025-08 |
+| [【Ave Mujica/初祥】“你就是我 世界正中”](https://www.bilibili.com/video/BV1M3fDYyEcZ) | 木时亦 | 1951 | 2025-01 |
+| [（初祥）传达到了的心意](https://www.bilibili.com/video/BV1WZg6zwEFA) | 千早上飞 | 1890 | 2025-06 |
+| [【初祥】【三角初华2025生贺】与你在一起的点滴，就是幸福](https://www.bilibili.com/video/BV1qvKSzPEKw) | 柊雪铃 | 1851 | 2025-06 |
+| [初祥](https://www.bilibili.com/video/BV1Dj47zUEu5) | 千早上飞 | 1849 | 2025-10 |
+| [【初祥/剧情MAD】你相信平行时空吗](https://www.bilibili.com/video/BV19WBFBnE2i) | AK_mangguo | 1733 | 2025-12 |
+| [【初祥投屏】初华626生日的初祥初上海百联投屏原视频来啦！](https://www.bilibili.com/video/BV1DYKXzAES9) | 忘却悲伤の箱庭乐园 | 1698 | 2025-06 |
+| [【初祥MAD】年轮（AI初华翻唱版）](https://www.bilibili.com/video/BV1nwbozJEQ9) | 崭新的冒险者 | 1622 | 2025-07 |
+| [【初祥】🦋夜蝶🦋「因为我想和小祥永远在一起的愿望，已经实现了」老屁X雪黎](https://www.bilibili.com/video/BV1DCLq6YEqZ) | 站起来老屁 | 1455 | 2026-05 |
+| [「初祥/MAD」向夜晚奔去 夜に駆ける YOASOBI](https://www.bilibili.com/video/BV1Juuqz5Eug) | 牛克思Nurx | 1448 | 2025-07 |
+| [假如给你60秒向上帝提问 初祥篇](https://www.bilibili.com/video/BV1pTwtzuEG1) | 白日梦做尽的夜晚 | 1360 | 2026-03 |
+| [【初祥】【科幻】【微恐】全自动乐队主义](https://www.bilibili.com/video/BV1aze86oEBa) | 豊川祥さきこ | 1339 | 2026-09 |
+| [【初祥】藏在谎言底下的爱 #4](https://www.bilibili.com/video/BV14r8czuE87) | 莫茶芭菲猫 | 1310 | 2025-07 |
+| [“怪我把你呼吸，当作是我氧气。”【初祥/MAD】](https://www.bilibili.com/video/BV18sAMezEuo) | 清芳婉莹 | 1071 | 2025-02 |
+| [【初祥】七夕……](https://www.bilibili.com/video/BV1sjhSzCE5C) | 友希友希那 | 932 | 2025-08 |
+| [【初祥MAD/初华生贺】繫生](https://www.bilibili.com/video/BV1Gsjd6HEu5) | 想复活李宁玉的豆沙 | 866 | 2026-06 |
+| [【初祥/绘画过程】冬日早晨](https://www.bilibili.com/video/BV1xmq9YcEQy) | 墨骨鲨 | 817 | 2024-12 |
+| [初祥](https://www.bilibili.com/video/BV1Pj8EzJEoA) | 其名为呆 | 734 | 2025-07 |
+| [【初祥/生贺单品】"最好的礼物"](https://www.bilibili.com/video/BV15X7q65Err) | 软糯猫猫祥 | 713 | 2026-06 |
+| [【Ave Mujica/初祥(Episode 12.ver)】Enchanted](https://www.bilibili.com/video/BV1Z5otYxERf) | 灵眸酱 | 621 | 2025-03 |
+| [【mujica/初祥mad】我真的爱你，句句不轻易](https://www.bilibili.com/video/BV1AUNoeKE7m) | 思安倾 | 614 | 2025-02 |
+| [【初祥初】星空下](https://www.bilibili.com/video/BV1gennzVErk) | 萝卜samaの妮可爸爸 | 556 | 2025-09 |
+| [【初祥】内含初华的小心思](https://www.bilibili.com/video/BV1HeeJzhEDE) | 右右几 | 530 | 2025-08 |
+| [【初祥】看完十二集有感而发](https://www.bilibili.com/video/BV16sVfz7EWr) | 速食初祥足 | 441 | 2025-05 |
+| [【MAD/初祥/初华生贺】](https://www.bilibili.com/video/BV1e77j62E3V) | 初华大人秒了一切 | 351 | 2026-06 |
+| [【mygo/初祥/MAD】书里说，山不见我，那我便去见山](https://www.bilibili.com/video/BV1wTgRzYEuS) | 冰渡香名江 | 324 | 2025-06 |
+| [【初祥】 三日月step](https://www.bilibili.com/video/BV1Vq8TzKEpv) | 麦子IlI | 282 | 2025-07 |
+| [CD结束后拍的一些初祥短视频](https://www.bilibili.com/video/BV1pdgBzRE7o) | Jolshika_久鹿希卡 | 271 | 2025-07 |
+| [【Mujica/初祥】“分分钟都渴望与她相见”](https://www.bilibili.com/video/BV1pyZ1YXEBG) | 昙华依仙 | 255 | 2025-04 |
+| [【初祥】Georgette Me, Georgette You](https://www.bilibili.com/video/BV15KFbeaESq) | PunkYuri | 234 | 2025-01 |
+| [【初祥/爱素/mygo】人偶操纵师与完美箱庭 ｜ 第一章](https://www.bilibili.com/video/BV1m9RZYWEHQ) | Lost-in-Fjord | 204 | 2025-04 |
+| [初祥/“是不是放下仑理，撞向初华，才会让音想起，她是我小姨妈](https://www.bilibili.com/video/BV1TdLRztEfs) | yyyd233 | 178 | 2025-04 |
+| [《天外来客》/初祥](https://www.bilibili.com/video/BV1ueRUBdELV) | 三角初电音 | 138 | 2026-05 |
+| [【Ave Mujica/初祥(Episode 10.ver)】Guilty as Sin?](https://www.bilibili.com/video/BV1aZQFYREAR) | 灵眸酱 | 127 | 2025-03 |
+| [【Ave Mujica/初祥】颂乐庭](https://www.bilibili.com/video/BV1YpRsYiEZW) | 科斯祥子睦 | 20 | 2025-03 |
 
 @[/details]
 
-- **更多 NGA 帖子（按发布时间排）**：《[【讨论】初祥还是胜在人设漂亮加有在推加故事线相对完整](https://bbs.nga.cn/read.php?tid=43745095)》（讨论帖，2025-04）；《[【闲聊】初祥初二创文推荐](https://bbs.nga.cn/read.php?tid=43907960)》（讨论帖，2025-04）；《[【感想】从第十话出发，谈一下个人对于初华的理解。](https://bbs.nga.cn/read.php?tid=43470788)》（解析，2025-03）；《[【假药】 柿本不写的初祥互动我来补](https://bbs.nga.cn/read.php?tid=43563839)》（同人文，2025-03）；《[【初祥】【Ave Mujica】我的姪女哪有这麽可爱](https://bbs.nga.cn/read.php?tid=43581631)》（同人文，2025-03）；《[【闲聊】终于看懂了初祥的花园戏](https://bbs.nga.cn/read.php?tid=43619997)》（讨论帖，2025-03）；《[【同人】【MyGO】【初祥】跨越银河【完】](https://bbs.nga.cn/read.php?tid=39199653)》（同人文，2024-02）；《[【同人】 【MyGO/初祥】追随](https://bbs.nga.cn/read.php?tid=38561279)》（同人文，2023-12）；《[【mygo】 【同人】 雪绒花(初祥) (12·9更新)](https://bbs.nga.cn/read.php?tid=38574676)》（同人文，2023-12）；《[(mygo)(初祥)丰川祥子的消失](https://bbs.nga.cn/read.php?tid=38514640)》（同人文，2023-11）；《[【mujica】【初祥文】【ooc】如果初华真的是沉重病娇](https://bbs.nga.cn/read.php?tid=37769044)》（同人文，2023-09）。
+**更多 NGA 帖子**（按发布时间排）
 
-- **更多 B 站动态（按发布时间排）**：陌千Mochian《[这是一场祥子对初华救赎的开端，是她为她献上的一封情书──第十三集隐藏的初祥主线](https://www.bilibili.com/opus/1050608580445601795)》（解析，2025-04）；陌千Mochian《[带你感受第十集初祥关係与细节──初祥主僕说及第十集解析（包含歌词分析）](https://www.bilibili.com/opus/1042799578226622472)》（解析，2025-03）；陌千Mochian《[【续初华救赎说并引用人偶说】这大概是全网唯一的全曲串联分析了](https://www.bilibili.com/opus/1033918500686528512)》（解析，2025-02）。
+| 作品 | 日期 |
+|---|---|
+| [【讨论】初祥还是胜在人设漂亮加有在推加故事线相对完整](https://bbs.nga.cn/read.php?tid=43745095)　讨论帖 | 2025-04 |
+| [【闲聊】初祥初二创文推荐](https://bbs.nga.cn/read.php?tid=43907960)　讨论帖 | 2025-04 |
+| [【感想】从第十话出发，谈一下个人对于初华的理解。](https://bbs.nga.cn/read.php?tid=43470788)　解析 | 2025-03 |
+| [【假药】 柿本不写的初祥互动我来补](https://bbs.nga.cn/read.php?tid=43563839)　同人文 | 2025-03 |
+| [【初祥】【Ave Mujica】我的姪女哪有这麽可爱](https://bbs.nga.cn/read.php?tid=43581631)　同人文 | 2025-03 |
+| [【闲聊】终于看懂了初祥的花园戏](https://bbs.nga.cn/read.php?tid=43619997)　讨论帖 | 2025-03 |
+| [【同人】【MyGO】【初祥】跨越银河【完】](https://bbs.nga.cn/read.php?tid=39199653)　同人文 | 2024-02 |
+| [【同人】 【MyGO/初祥】追随](https://bbs.nga.cn/read.php?tid=38561279)　同人文 | 2023-12 |
+| [【mygo】 【同人】 雪绒花(初祥) (12·9更新)](https://bbs.nga.cn/read.php?tid=38574676)　同人文 | 2023-12 |
+| [(mygo)(初祥)丰川祥子的消失](https://bbs.nga.cn/read.php?tid=38514640)　同人文 | 2023-11 |
+| [【mujica】【初祥文】【ooc】如果初华真的是沉重病娇](https://bbs.nga.cn/read.php?tid=37769044)　同人文 | 2023-09 |
+
+**更多 B 站动态**（按发布时间排）
+
+| 作品 | 作者 | 日期 |
+|---|---|---|
+| [这是一场祥子对初华救赎的开端，是她为她献上的一封情书──第十三集隐藏的初祥主线](https://www.bilibili.com/opus/1050608580445601795)　解析 | 陌千Mochian | 2025-04 |
+| [带你感受第十集初祥关係与细节──初祥主僕说及第十集解析（包含歌词分析）](https://www.bilibili.com/opus/1042799578226622472)　解析 | 陌千Mochian | 2025-03 |
+| [【续初华救赎说并引用人偶说】这大概是全网唯一的全曲串联分析了](https://www.bilibili.com/opus/1033918500686528512)　解析 | 陌千Mochian | 2025-02 |
 
 ---
 

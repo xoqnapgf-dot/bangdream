@@ -237,9 +237,31 @@ Ave Mujica 首演散场，素世头也不回地走了，爱音马上给立希发
 
 ![爱音与立希 · coldcat.《mygo》（pixiv）](https://embed.pixiv.net/artwork.php?illust_id=116896171 "pixiv · coldcat.《mygo》")
 
-- **pixiv**：「あのたき」「たきあの」两边都是 coldcat. 撑起来的，《mygo》（3900 多收藏，https://www.pixiv.net/artworks/116896171 ）、《遅刻》《あのたき》《♪》；另有 ななみ《バまとめ⑧》、yogurt_pt《AveMyGo LOG 6》、鱼水饺《爱希》、磯貝祐司《私たち 迷子の月》、patch《anontaki , anon》、TannyV《Taki and Anon》。
-- **B 站 MAD / 填词**：《【MAD/爱希/MyGO】忽然间全世界只有你》（湯里没有鱼，BV1M5tHzhEts）、《【MyGO填词/爱希对唱】有点扭》（卡卡鲁利，BV1b21uYaEHc）、《脳漿炸裂ガール / 千早爱音*椎名立希》（尾崎流夏，BV1aVXQY6Eot）、《【依旧粉黑】椎名立希 & 千早爱音 - HOOLIGANG》（菠萝塞一口，BV1GKojBkE4J）
-- **B 站小剧场 / 有声**：《【爱希】假如立希以为爱音是男娘（lofter转写作品）》（千早家爱音，BV1NbQRYPEjh，十万播放）、《[爱希]哈基希假扮凑粉毛粉丝，只为让她多练吉他》（i5-12400F，BV1cWd6BsEem）、《【MyGO/爱希】她所遗忘的我》（明月圣王，BV1eJ2NYtEPk）、《【爱希】傲娇攻略指南》（此心亦有远方，BV1g99XBvE6h）、《[mygo/爱希]假如没有演奏春日影》系列（黎恩___，BV1xatKeWEMB）
+**pixiv**
+
+- 「あのたき」「たきあの」两边都是 coldcat. 撑起来的，《mygo》（3900 多收藏，https://www.pixiv.net/artworks/116896171 ）
+- 《遅刻》《あのたき》《♪》
+- 另有 ななみ《バまとめ⑧》
+- yogurt_pt《AveMyGo LOG 6》
+- 鱼水饺《爱希》
+- 磯貝祐司《私たち 迷子の月》
+- patch《anontaki , anon》
+- TannyV《Taki and Anon》
+
+**B 站 MAD / 填词**
+
+- 《【MAD/爱希/MyGO】忽然间全世界只有你》（湯里没有鱼，BV1M5tHzhEts）
+- 《【MyGO填词/爱希对唱】有点扭》（卡卡鲁利，BV1b21uYaEHc）
+- 《脳漿炸裂ガール / 千早爱音*椎名立希》（尾崎流夏，BV1aVXQY6Eot）
+- 《【依旧粉黑】椎名立希 & 千早爱音 - HOOLIGANG》（菠萝塞一口，BV1GKojBkE4J）
+
+**B 站小剧场 / 有声**
+
+- 《【爱希】假如立希以为爱音是男娘（lofter转写作品）》（千早家爱音，BV1NbQRYPEjh，十万播放）
+- 《[爱希]哈基希假扮凑粉毛粉丝，只为让她多练吉他》（i5-12400F，BV1cWd6BsEem）
+- 《【MyGO/爱希】她所遗忘的我》（明月圣王，BV1eJ2NYtEPk）
+- 《【爱希】傲娇攻略指南》（此心亦有远方，BV1g99XBvE6h）
+- 《[mygo/爱希]假如没有演奏春日影》系列（黎恩___，BV1xatKeWEMB）
 - **B 站系列**：某科学的对苯二酚的《吵吵嚷嚷的MyGO》系列，爱音、立希的日常拌嘴戏份很多。
 - **B 站动画和搞笑向**：
   - [《【MyGO/同人动画】爱音大战立希》](https://www.bilibili.com/video/BV1tw411T7rx)：面包娟子，47 秒，38.6 万播放，简介「没有mygo的2个月，寝食难安，彻夜难眠」；另有[《②》](https://www.bilibili.com/video/BV1SEEazNEY8)（17.6 万）。
@@ -254,77 +276,142 @@ Ave Mujica 首演散场，素世头也不回地走了，爱音马上给立希发
 
 @[bilibili](BV1Ap4y1g7yP "【中字切片】爱音：立希也夸夸我可爱嘛~ · 搬运：万俟韵川")
 
-- **B 站 MAD**：[《【爱希单曲】【扭曲误解向】我们的爱》](https://www.bilibili.com/video/BV1vx4y1X7aB)（小树吃大素，9.4 万播放，简介「含有大量OOC内容，听春日影听的」）、[《【爱音立希单曲】有何不可》](https://www.bilibili.com/video/BV1kc411w7VS)（雾雨月藏，2.3 万，简介「不含扭曲」，BGM 许嵩《有何不可》）、[《【MyGO/爱希/MAD】爱我还是她》](https://www.bilibili.com/video/BV1YZCNYDECY)（滴泪南）。
+**B 站 MAD**
+
+- [《【爱希单曲】【扭曲误解向】我们的爱》](https://www.bilibili.com/video/BV1vx4y1X7aB)（小树吃大素，9.4 万播放，简介「含有大量OOC内容，听春日影听的」）
+- [《【爱音立希单曲】有何不可》](https://www.bilibili.com/video/BV1kc411w7VS)（雾雨月藏，2.3 万，简介「不含扭曲」，BGM 许嵩《有何不可》）
+- [《【MyGO/爱希/MAD】爱我还是她》](https://www.bilibili.com/video/BV1YZCNYDECY)（滴泪南）
 - **B 站 WebGAL 剧情**：
-  - [《[mygo/爱希]假如没有演奏春日影》](https://www.bilibili.com/video/BV1H3xCe1Ewp)（黎恩___，#1 起到#完，原文是 LOFTER 高松武神的同名系列）。
+  - [《［mygo/爱希］假如没有演奏春日影》](https://www.bilibili.com/video/BV1H3xCe1Ewp)（黎恩___，#1 起到#完，原文是 LOFTER 高松武神的同名系列）。
   - [《【爱希】爱在希元前#1：哭泣的千早爱音》](https://www.bilibili.com/video/BV1y7osYoE7d)（千早家爱音，LOFTER 白茶清欢的文稿视频化）。
   - VCT明如月的 LOFTER 系列被做成了视频：[《年上立希如何偶遇小学生爱音？》](https://www.bilibili.com/video/BV1bBPXeaECN)（下北沢总督，2.9 万播放，原作《LIVE，然后捡到小学生》）和[《打工与小学女生》](https://www.bilibili.com/video/BV1GKuiztEcX)，以及[《「爱希」粉黑食堂!!》](https://www.bilibili.com/video/BV1yhugz5Enc)（Ginkgobilo，原作《粉黑食堂》）。
   - [《冷酷的爱音被立希疯狂表白》](https://www.bilibili.com/video/BV1BvME66EqY)（霜痕E）、[《没劲日》](https://www.bilibili.com/video/BV1CVT9zZEqD)（YRFLY）、[《错爱》](https://www.bilibili.com/video/BV1viGRz8EfU)（柏珂怔琉）、[《我救回了爱音，但代价是被遗忘》](https://www.bilibili.com/video/BV1GUJe6TE6z)（无敌的曼波）、[《面对冷落自己的立希，爱音选择cos成为鸫？！》](https://www.bilibili.com/video/BV1NXRXBFEaa)（此心亦有远方，原创文，简介说「绕来绕去第一篇短文还是写给爱希了」）。
-- **B 站万字解析**：子非鱼kun 的逐话拉片系列里，和爱希相关的几集有[《爱音立希双双破防？其实是爱希假药哒》](https://www.bilibili.com/video/BV1Fi4y1s71V)、[《立希火力全开 爱音二连破防》](https://www.bilibili.com/video/BV16N4y1s7eP)、[《海玲真情流露 爱音扑倒立希》](https://www.bilibili.com/video/BV1r5411y733)。
-- **其他**：[《聊一聊爱希》](https://www.bilibili.com/video/BV1ptGmzXEEw)（比奇堡的比奇，1 万）、[《爱音和立希的亲密互动合集》](https://www.bilibili.com/video/BV1qGijexESB)（XCWすごい，1.7 万）；[《椎名立希跟千早爱音是不是仇人啊？…》](https://www.bilibili.com/video/BV1SS9tBcEpk)（玄冥二老板，1.3 万播放），标题问的是手游剧情里立希对爱音是不是双标到了极致。
-- **贴吧文**：《【爱希】云翳遮蔽太阳之时》（mygo 吧，2024-01）、《【爱希】潮湿的拼图》（mygo 吧，2024-02）、《应当立希の秘密调查：当她误以为爱音是小楠娘》（2025-02）、《暮春雨霁放晴时》（mygo爱希吧，2025-05）、《爱希▏雪花与春日》（椎名立希吧，2026-01）
 
-- **更多 B 站视频（按播放排）**：NekOoYo《[【mygo/熟切】爱希又在打情骂俏...猫猫表情最丰富的一集！](https://www.bilibili.com/video/BV1St6aYLEFG)》（31.6 万播放，2024-12）；子非鱼kun《[爱希谈心却没共频？素世为何突然转念？](https://www.bilibili.com/video/BV19QB4YiE57)》（14.4 万播放，2024-11）；叶垚《[【MyGO/爱希】我胖吗？](https://www.bilibili.com/video/BV1dy411a7us)》（8.9 万播放，2024-06）；小爱音音的《[爱希tv之爱希户外违规使用起爆器并演唱迷星交](https://www.bilibili.com/video/BV16MmGBpEv6)》（4.2 万播放，2025-12）；镇东_Towneast《[【MyGo/爱希】为什么乐队内禁止谈恋爱](https://www.bilibili.com/video/BV1vPBVYwEMB)》（3.3 万播放，2024-12）；是一个一个黄前前辈《[有个简单的问题，什么是爱希？](https://www.bilibili.com/video/BV16K42117S8)》（2.9 万播放，2024-02）；Htexzl《[【爱希】yonayonadance](https://www.bilibili.com/video/BV1iZPqeYE5M)》（2.3 万播放，2025-02）；糖玉钗《[好好好 素世带头嗑爱希？](https://www.bilibili.com/video/BV1hboTYxEfV)》（2 万播放，2025-04）；巴念之才良《[【MyGO二创/爱希】吐真剂？与无法隐藏的爱意！](https://www.bilibili.com/video/BV1a2N1zjEDa)》（2 万播放，2025-07）；反人员地雷《[『🎪MyGO!!!!!/欢乐向』🚨呐，你今天有在偷看我对吧......](https://www.bilibili.com/video/BV1WX7f69E3c)》（2 万播放，2026-06）；赤赤川《[【MyGO手书/爱希/描改】纱麻](https://www.bilibili.com/video/BV1cDGWzSEnY)》（8094 播放，2025-07）；畕冝《[🍬爱音陪你磕爱希🥁](https://www.bilibili.com/video/BV1xLqVBgE9P)》（6168 播放，2025-12）。
+**B 站万字解析**
 
-@[details](另有 29 条，同样按播放排)
+- 子非鱼kun 的逐话拉片系列里，和爱希相关的几集有[《爱音立希双双破防？其实是爱希假药哒》](https://www.bilibili.com/video/BV1Fi4y1s71V)
+- [《立希火力全开 爱音二连破防》](https://www.bilibili.com/video/BV16N4y1s7eP)
+- [《海玲真情流露 爱音扑倒立希》](https://www.bilibili.com/video/BV1r5411y733)
 
-- ヰ世界芽组《[【鼓手余命十日谭】爱希部分BGM1](https://www.bilibili.com/video/BV1VdizYvEXz)》（4922 播放，2024-12）
-- 是个复制壬《[「爱希」救下队里粉毛吉他手后，她似乎不对劲起来了#3](https://www.bilibili.com/video/BV1fGRvBYEDm)》（4611 播放，2026-05）
-- 不足挂镰刀《[【MyGO二创|爱希向】爱希约会，但是Rikki要打工？#2 斜阳般温暖的你](https://www.bilibili.com/video/BV1k6NQzyEem)》（4257 播放，2025-06）
-- QQ.COM《[【Mygo/爱希】我们仍未知道那天爱音追了多远才追到立希](https://www.bilibili.com/video/BV1Zm4y157My)》（3925 播放，2023-09）
-- 巴念之才良《[【爱希】Love You So](https://www.bilibili.com/video/BV1b9ad6xEpd)》（3426 播放，2026-09）
-- 重生之我在东软剪视频《[【mygo/爱希/误解向mad】爱音x立希  快进来乖乖接受爱堕！](https://www.bilibili.com/video/BV1qB4y1o7m8)》（2710 播放，2023-10）
-- 天才透子酱《[【爱希】](https://www.bilibili.com/video/BV1YUDpB1E9k)》（2703 播放，2026-04）
-- SeawardRip《[【爱希/MAD】其实都算是《有理想》](https://www.bilibili.com/video/BV13xyZBoEUK)》（2238 播放，2025-11）
-- 邪王睡不着《[【爱希】理理我嘛！！！（七夕快乐](https://www.bilibili.com/video/BV1D3h9zYECM)》（2111 播放，2025-08）
-- 捣鼓爱唱的八幡雫《[【AI爱希】《情非得已》“难以忘记初次见你 一双迷人的眼睛”](https://www.bilibili.com/video/BV1JTs3zyEkt)》（2058 播放，2025-10）
-- 巴念之才良《[【爱希】雪后回声](https://www.bilibili.com/video/BV1teN967Ees)》（1804 播放，2026-07）
-- 白翎优《[【MyGO|爱希】隐居，然后与“老情人”重逢，然后被吃醋的粉毛大小姐一脚踹出生物圈（10）](https://www.bilibili.com/video/BV1kQDcBPEue)》（1504 播放，2026-04）
-- 想给所有白毛一个家《[【MyGO/爱希】《她的猫》](https://www.bilibili.com/video/BV1Hy4y1P7H2)》（1205 播放，2023-10）
-- 屑魔女XXX《[“爱希”踩脚一分钟（自用），颂乐人偶2＊](https://www.bilibili.com/video/BV1M9cJeaE6z)》（1191 播放，2025-01）
-- 糊涂穷奇《[【爱希】迷子特别回——说反话挑战](https://www.bilibili.com/video/BV1aS4p6HENz)》（1076 播放，2026-11）
-- Raana-Rimba《[【MyGO/爱希】 千早爱音&椎名立希 - 私はピアノ「如果没有你在身边，我只是孤身一人」](https://www.bilibili.com/video/BV18zzMBKETV)》（1072 播放，2026-01）
-- fmnno《[爱希的夜晚游戏](https://www.bilibili.com/video/BV1W5xW63Er9)》（1025 播放，2026-11）
-- GinkgobilobaY《[【爱希】粉黑食堂#5 关东煮  粉黑竞演预热](https://www.bilibili.com/video/BV1eAtyzTEmk)》（1007 播放，2025-08）
-- rxpvovkcyfd《[爱希［歌曲：粉色泡泡糖】](https://www.bilibili.com/video/BV1n2omB1EdA)》（958 播放，2026-04）
-- 藕树w《[【MyGo/爱希】爱上你是我情非得已](https://www.bilibili.com/video/BV1EMV7eBEEq)》（916 播放，2024-06）
-- 过氧咕咕嘎《[【爱希】恋爱始于分手后 表白台词](https://www.bilibili.com/video/BV1N3T9zcE8y)》（807 播放，2025-06）
-- 白翎优《[【MyGO|爱希】隐居，然后当着制琴大师之面与粉毛大小姐大秀恩爱（15）](https://www.bilibili.com/video/BV1GLK96WEC1)》（800 播放，2026-06）
-- 某科学的对苯二酚《[【爱希】粉黑食堂 #13 冰糖葫芦](https://www.bilibili.com/video/BV175VU6NEqr)》（797 播放，2026-06）
-- 我桶某人《[【明日方舟 x Mygo/Ave Mujica】【爱希】粉与黑色的假日#1](https://www.bilibili.com/video/BV1kEnV6FE5N)》（758 播放，2026-10）
-- SeawardRip《[【爱希/MAD】《羞于启齿》--“看花飞高还是原地枯萎”](https://www.bilibili.com/video/BV1Vzx5zVEAy)》（751 播放，2025-10）
-- 魔法少女神川极乐《[【MyGO!二创】爱希的里世界冒险#SP](https://www.bilibili.com/video/BV1f2Y4zrEQG)》（422 播放，2025-08）
-- 応为《[【爱希MAD】以前乱剪的](https://www.bilibili.com/video/BV1qEDdBLEar)》（388 播放，2026-04）
-- 连合国秘书长ZSY《[【MyGO|(并非)爱希】两条倾斜的直线，总有一天交结](https://www.bilibili.com/video/BV1rfh5emEaW)》（381 播放，2024-06）
-- 谁是可燃冰《[爱希](https://www.bilibili.com/video/BV1NuWE6pEnf)》（287 播放，2026-11）
+**其他**
+
+- [《聊一聊爱希》](https://www.bilibili.com/video/BV1ptGmzXEEw)（比奇堡的比奇，1 万）
+- [《爱音和立希的亲密互动合集》](https://www.bilibili.com/video/BV1qGijexESB)（XCWすごい，1.7 万）
+- [《椎名立希跟千早爱音是不是仇人啊？…》](https://www.bilibili.com/video/BV1SS9tBcEpk)（玄冥二老板，1.3 万播放），标题问的是手游剧情里立希对爱音是不是双标到了极致
+
+**贴吧文**
+
+- 《【爱希】云翳遮蔽太阳之时》（mygo 吧，2024-01）
+- 《【爱希】潮湿的拼图》（mygo 吧，2024-02）
+- 《应当立希の秘密调查：当她误以为爱音是小楠娘》（2025-02）
+- 《暮春雨霁放晴时》（mygo爱希吧，2025-05）
+- 《爱希▏雪花与春日》（椎名立希吧，2026-01）
+
+**更多 B 站视频**（按播放排）
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【mygo/熟切】爱希又在打情骂俏...猫猫表情最丰富的一集！](https://www.bilibili.com/video/BV1St6aYLEFG) | NekOoYo | 31.6 万 | 2024-12 |
+| [爱希谈心却没共频？素世为何突然转念？](https://www.bilibili.com/video/BV19QB4YiE57) | 子非鱼kun | 14.4 万 | 2024-11 |
+| [【MyGO/爱希】我胖吗？](https://www.bilibili.com/video/BV1dy411a7us) | 叶垚 | 8.9 万 | 2024-06 |
+| [爱希tv之爱希户外违规使用起爆器并演唱迷星交](https://www.bilibili.com/video/BV16MmGBpEv6) | 小爱音音的 | 4.2 万 | 2025-12 |
+| [【MyGo/爱希】为什么乐队内禁止谈恋爱](https://www.bilibili.com/video/BV1vPBVYwEMB) | 镇东_Towneast | 3.3 万 | 2024-12 |
+| [有个简单的问题，什么是爱希？](https://www.bilibili.com/video/BV16K42117S8) | 是一个一个黄前前辈 | 2.9 万 | 2024-02 |
+| [【爱希】yonayonadance](https://www.bilibili.com/video/BV1iZPqeYE5M) | Htexzl | 2.3 万 | 2025-02 |
+| [好好好 素世带头嗑爱希？](https://www.bilibili.com/video/BV1hboTYxEfV) | 糖玉钗 | 2 万 | 2025-04 |
+| [【MyGO二创/爱希】吐真剂？与无法隐藏的爱意！](https://www.bilibili.com/video/BV1a2N1zjEDa) | 巴念之才良 | 2 万 | 2025-07 |
+| [『🎪MyGO!!!!!/欢乐向』🚨呐，你今天有在偷看我对吧......](https://www.bilibili.com/video/BV1WX7f69E3c) | 反人员地雷 | 2 万 | 2026-06 |
+| [【MyGO手书/爱希/描改】纱麻](https://www.bilibili.com/video/BV1cDGWzSEnY) | 赤赤川 | 8094 | 2025-07 |
+| [🍬爱音陪你磕爱希🥁](https://www.bilibili.com/video/BV1xLqVBgE9P) | 畕冝 | 6168 | 2025-12 |
+
+@[details](另有 29 条)
+
+| 作品 | 作者 | 播放 | 日期 |
+|---|---|---|---|
+| [【鼓手余命十日谭】爱希部分BGM1](https://www.bilibili.com/video/BV1VdizYvEXz) | ヰ世界芽组 | 4922 | 2024-12 |
+| [「爱希」救下队里粉毛吉他手后，她似乎不对劲起来了#3](https://www.bilibili.com/video/BV1fGRvBYEDm) | 是个复制壬 | 4611 | 2026-05 |
+| [【MyGO二创｜爱希向】爱希约会，但是Rikki要打工？#2 斜阳般温暖的你](https://www.bilibili.com/video/BV1k6NQzyEem) | 不足挂镰刀 | 4257 | 2025-06 |
+| [【Mygo/爱希】我们仍未知道那天爱音追了多远才追到立希](https://www.bilibili.com/video/BV1Zm4y157My) | QQ.COM | 3925 | 2023-09 |
+| [【爱希】Love You So](https://www.bilibili.com/video/BV1b9ad6xEpd) | 巴念之才良 | 3426 | 2026-09 |
+| [【mygo/爱希/误解向mad】爱音x立希  快进来乖乖接受爱堕！](https://www.bilibili.com/video/BV1qB4y1o7m8) | 重生之我在东软剪视频 | 2710 | 2023-10 |
+| [【爱希】](https://www.bilibili.com/video/BV1YUDpB1E9k) | 天才透子酱 | 2703 | 2026-04 |
+| [【爱希/MAD】其实都算是《有理想》](https://www.bilibili.com/video/BV13xyZBoEUK) | SeawardRip | 2238 | 2025-11 |
+| [【爱希】理理我嘛！！！（七夕快乐](https://www.bilibili.com/video/BV1D3h9zYECM) | 邪王睡不着 | 2111 | 2025-08 |
+| [【AI爱希】《情非得已》“难以忘记初次见你 一双迷人的眼睛”](https://www.bilibili.com/video/BV1JTs3zyEkt) | 捣鼓爱唱的八幡雫 | 2058 | 2025-10 |
+| [【爱希】雪后回声](https://www.bilibili.com/video/BV1teN967Ees) | 巴念之才良 | 1804 | 2026-07 |
+| [【MyGO｜爱希】隐居，然后与“老情人”重逢，然后被吃醋的粉毛大小姐一脚踹出生物圈（10）](https://www.bilibili.com/video/BV1kQDcBPEue) | 白翎优 | 1504 | 2026-04 |
+| [【MyGO/爱希】《她的猫》](https://www.bilibili.com/video/BV1Hy4y1P7H2) | 想给所有白毛一个家 | 1205 | 2023-10 |
+| [“爱希”踩脚一分钟（自用），颂乐人偶2＊](https://www.bilibili.com/video/BV1M9cJeaE6z) | 屑魔女XXX | 1191 | 2025-01 |
+| [【爱希】迷子特别回——说反话挑战](https://www.bilibili.com/video/BV1aS4p6HENz) | 糊涂穷奇 | 1076 | 2026-11 |
+| [【MyGO/爱希】 千早爱音&椎名立希 - 私はピアノ「如果没有你在身边，我只是孤身一人」](https://www.bilibili.com/video/BV18zzMBKETV) | Raana-Rimba | 1072 | 2026-01 |
+| [爱希的夜晚游戏](https://www.bilibili.com/video/BV1W5xW63Er9) | fmnno | 1025 | 2026-11 |
+| [【爱希】粉黑食堂#5 关东煮  粉黑竞演预热](https://www.bilibili.com/video/BV1eAtyzTEmk) | GinkgobilobaY | 1007 | 2025-08 |
+| [爱希［歌曲：粉色泡泡糖】](https://www.bilibili.com/video/BV1n2omB1EdA) | rxpvovkcyfd | 958 | 2026-04 |
+| [【MyGo/爱希】爱上你是我情非得已](https://www.bilibili.com/video/BV1EMV7eBEEq) | 藕树w | 916 | 2024-06 |
+| [【爱希】恋爱始于分手后 表白台词](https://www.bilibili.com/video/BV1N3T9zcE8y) | 过氧咕咕嘎 | 807 | 2025-06 |
+| [【MyGO｜爱希】隐居，然后当着制琴大师之面与粉毛大小姐大秀恩爱（15）](https://www.bilibili.com/video/BV1GLK96WEC1) | 白翎优 | 800 | 2026-06 |
+| [【爱希】粉黑食堂 #13 冰糖葫芦](https://www.bilibili.com/video/BV175VU6NEqr) | 某科学的对苯二酚 | 797 | 2026-06 |
+| [【明日方舟 x Mygo/Ave Mujica】【爱希】粉与黑色的假日#1](https://www.bilibili.com/video/BV1kEnV6FE5N) | 我桶某人 | 758 | 2026-10 |
+| [【爱希/MAD】《羞于启齿》--“看花飞高还是原地枯萎”](https://www.bilibili.com/video/BV1Vzx5zVEAy) | SeawardRip | 751 | 2025-10 |
+| [【MyGO!二创】爱希的里世界冒险#SP](https://www.bilibili.com/video/BV1f2Y4zrEQG) | 魔法少女神川极乐 | 422 | 2025-08 |
+| [【爱希MAD】以前乱剪的](https://www.bilibili.com/video/BV1qEDdBLEar) | 応为 | 388 | 2026-04 |
+| [【MyGO｜(并非)爱希】两条倾斜的直线，总有一天交结](https://www.bilibili.com/video/BV1rfh5emEaW) | 连合国秘书长ZSY | 381 | 2024-06 |
+| [爱希](https://www.bilibili.com/video/BV1NuWE6pEnf) | 谁是可燃冰 | 287 | 2026-11 |
 
 @[/details]
 
-- **更多专栏（按阅读排）**：里芙《[很黏立希的爱音](https://www.bilibili.com/read/cv29138159)》（阅读 19198）；無奈来着w《[【爱希】练习前的偶遇](https://www.bilibili.com/read/cv42402895)》（阅读 7914）；1ChRN《[［个人汉化］MyGO爱希同人漫画合集](https://www.bilibili.com/read/cv31706136)》（阅读 5411）；1ChRN《[情人节的爱音立希［个人汉化］](https://www.bilibili.com/read/cv31624227)》（阅读 3965）；好梦在何方nanoda《[【MyGO/爱希短篇】嘴臭一时爽，追妻（）](https://www.bilibili.com/read/cv28508544)》（阅读 3064）；草莓巧克力_Official《[【MyGo/爱希/授权转载】  用来修正吧！相合伞](https://www.bilibili.com/read/cv27685883)》（阅读 2965）；某科学的对苯二酚《[【爱希cb向】迟钝小狼狗就该被粉毛狗这样对待](https://www.bilibili.com/read/cv41076280)》（阅读 2006）；可不材《[MyGO 爱音&立希 动画外官方或官延的互动整理&指路](https://www.bilibili.com/read/cv25708527)》（阅读 1901）；海鸟之女园田鸥《[【Mygo！爱希】她改变了我](https://www.bilibili.com/read/cv26402730)》（阅读 1685）；海鸟之女园田鸥《[【爱希】你亲够了没啊？](https://www.bilibili.com/read/cv28022391)》（阅读 1149）；某科学的对苯二酚《[【爱希】经典爱音变成玩偶，但是爱希](https://www.bilibili.com/read/cv48923850)》（阅读 1094）；某科学的对苯二酚《[【爱希】冬天要注意保暖](https://www.bilibili.com/read/cv40307815)》（阅读 1009）。
+**更多专栏**（按阅读排）
 
-@[details](另有 15 条，同样按阅读排)
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [很黏立希的爱音](https://www.bilibili.com/read/cv29138159) | 里芙 | 19198 |
+| [【爱希】练习前的偶遇](https://www.bilibili.com/read/cv42402895) | 無奈来着w | 7914 |
+| [［个人汉化］MyGO爱希同人漫画合集](https://www.bilibili.com/read/cv31706136) | 1ChRN | 5411 |
+| [情人节的爱音立希［个人汉化］](https://www.bilibili.com/read/cv31624227) | 1ChRN | 3965 |
+| [【MyGO/爱希短篇】嘴臭一时爽，追妻（）](https://www.bilibili.com/read/cv28508544) | 好梦在何方nanoda | 3064 |
+| [【MyGo/爱希/授权转载】  用来修正吧！相合伞](https://www.bilibili.com/read/cv27685883) | 草莓巧克力_Official | 2965 |
+| [【爱希cb向】迟钝小狼狗就该被粉毛狗这样对待](https://www.bilibili.com/read/cv41076280) | 某科学的对苯二酚 | 2006 |
+| [MyGO 爱音&立希 动画外官方或官延的互动整理&指路](https://www.bilibili.com/read/cv25708527) | 可不材 | 1901 |
+| [【Mygo！爱希】她改变了我](https://www.bilibili.com/read/cv26402730) | 海鸟之女园田鸥 | 1685 |
+| [【爱希】你亲够了没啊？](https://www.bilibili.com/read/cv28022391) | 海鸟之女园田鸥 | 1149 |
+| [【爱希】经典爱音变成玩偶，但是爱希](https://www.bilibili.com/read/cv48923850) | 某科学的对苯二酚 | 1094 |
+| [【爱希】冬天要注意保暖](https://www.bilibili.com/read/cv40307815) | 某科学的对苯二酚 | 1009 |
 
-- 某科学的对苯二酚《[【爱希】假如立希只能通过熊猫玩偶说话](https://www.bilibili.com/read/cv46411574)》（阅读 965）
-- 海鸟之女园田鸥《[【爱希】守护者！！](https://www.bilibili.com/read/cv26287392)》（阅读 828）
-- 秋山__akiyama《[「爱希」被那个粉毛骗出门，结果只是为了约会？](https://www.bilibili.com/read/cv42618784)》（阅读 497）
-- 柚風《[【爱希】猎物](https://www.bilibili.com/read/cv35241481)》（阅读 489）
-- 柚風《[【爱希】童谣](https://www.bilibili.com/read/cv35241556)》（阅读 452）
-- 千风逆羽《[【爱希】只有你们不在的世界（2）](https://www.bilibili.com/read/cv40835031)》（阅读 438）
-- 千风逆羽《[【爱希cb向】只有你不在的世界（1）](https://www.bilibili.com/read/cv40786507)》（阅读 415）
-- 桜流兔BunnysAKurA《[可能是爱希的 By your side](https://www.bilibili.com/read/cv31151853)》（阅读 394）
-- 椎名家爱将《[《我喜欢你！》（爱希）](https://www.bilibili.com/read/cv41573670)》（阅读 338）
-- 若叶家大莫《[爱希if 23章之后《不曾发生之事》](https://www.bilibili.com/read/cv43171709)》（阅读 194）
-- 五更小楠《[【MyGO爱希】在宝可梦世界当街溜子是不是搞错了什么](https://www.bilibili.com/read/cv43689469)》（阅读 174）
-- 柚風《[【爱希】转角遇到爱](https://www.bilibili.com/read/cv43358430)》（阅读 142）
-- 柚風《[【爱希】九十秒情歌](https://www.bilibili.com/read/cv52738115)》（阅读 129）
-- 秋山__akiyama《[「爱希」夏夜、祭典与你眼中的花火](https://www.bilibili.com/read/cv42959335)》（阅读 56）
-- 椎名家千早《[【爱希爱】想和你告白](https://www.bilibili.com/read/cv52467221)》（阅读 17）
+@[details](另有 15 条)
+
+| 作品 | 作者 | 阅读 |
+|---|---|---|
+| [【爱希】假如立希只能通过熊猫玩偶说话](https://www.bilibili.com/read/cv46411574) | 某科学的对苯二酚 | 965 |
+| [【爱希】守护者！！](https://www.bilibili.com/read/cv26287392) | 海鸟之女园田鸥 | 828 |
+| [「爱希」被那个粉毛骗出门，结果只是为了约会？](https://www.bilibili.com/read/cv42618784) | 秋山__akiyama | 497 |
+| [【爱希】猎物](https://www.bilibili.com/read/cv35241481) | 柚風 | 489 |
+| [【爱希】童谣](https://www.bilibili.com/read/cv35241556) | 柚風 | 452 |
+| [【爱希】只有你们不在的世界（2）](https://www.bilibili.com/read/cv40835031) | 千风逆羽 | 438 |
+| [【爱希cb向】只有你不在的世界（1）](https://www.bilibili.com/read/cv40786507) | 千风逆羽 | 415 |
+| [可能是爱希的 By your side](https://www.bilibili.com/read/cv31151853) | 桜流兔BunnysAKurA | 394 |
+| [《我喜欢你！》（爱希）](https://www.bilibili.com/read/cv41573670) | 椎名家爱将 | 338 |
+| [爱希if 23章之后《不曾发生之事》](https://www.bilibili.com/read/cv43171709) | 若叶家大莫 | 194 |
+| [【MyGO爱希】在宝可梦世界当街溜子是不是搞错了什么](https://www.bilibili.com/read/cv43689469) | 五更小楠 | 174 |
+| [【爱希】转角遇到爱](https://www.bilibili.com/read/cv43358430) | 柚風 | 142 |
+| [【爱希】九十秒情歌](https://www.bilibili.com/read/cv52738115) | 柚風 | 129 |
+| [「爱希」夏夜、祭典与你眼中的花火](https://www.bilibili.com/read/cv42959335) | 秋山__akiyama | 56 |
+| [【爱希爱】想和你告白](https://www.bilibili.com/read/cv52467221) | 椎名家千早 | 17 |
 
 @[/details]
 
 - **更多 pixiv 作品（按收藏排）**：画失联《[Rikki总不好好吃饭？Anon亲自下厨给做英国美食](https://www.pixiv.net/artworks/139376897)》（收藏 1422）。
 
-- **更多 NGA 帖子（按发布时间排）**：《[【搬运】 【爱希】 大家聊了这么多呀，我先温故一下回層浮](https://bbs.nga.cn/read.php?tid=43223854)》（讨论帖，2025-02）；《[【mygo】【爱希】假如爱音是立希的"姐姐"](https://bbs.nga.cn/read.php?tid=42459640)》（同人文，2024-11）；《[【mygo】【爱音立希】千早爱音在讨要拥抱的样子](https://bbs.nga.cn/read.php?tid=41607658)》（同人文，约 3000 字，2024-09）；《[【MyGO】【同人】【爱希】灯笼草【已完结】](https://bbs.nga.cn/read.php?tid=41619146)》（同人文，2024-09）；《[【同人】 【mygo】 【爱希】 前路无归](https://bbs.nga.cn/read.php?tid=39548049)》（同人文，2024-03）；《[【同人】【MYGO】【爱希】云翳遮蔽太阳之时【2.10更新至后日谈4】](https://bbs.nga.cn/read.php?tid=39073372)》（同人文，2024-01）；《[【mygo氵】【超长警告】我今天就是要推爱希!](https://bbs.nga.cn/read.php?tid=37350969)》（讨论帖，2023-08）。
+**更多 NGA 帖子**（按发布时间排）
+
+| 作品 | 日期 |
+|---|---|
+| [【搬运】 【爱希】 大家聊了这么多呀，我先温故一下回層浮](https://bbs.nga.cn/read.php?tid=43223854)　讨论帖 | 2025-02 |
+| [【mygo】【爱希】假如爱音是立希的"姐姐"](https://bbs.nga.cn/read.php?tid=42459640)　同人文 | 2024-11 |
+| [【mygo】【爱音立希】千早爱音在讨要拥抱的样子](https://bbs.nga.cn/read.php?tid=41607658)　同人文，约 3000 字 | 2024-09 |
+| [【MyGO】【同人】【爱希】灯笼草【已完结】](https://bbs.nga.cn/read.php?tid=41619146)　同人文 | 2024-09 |
+| [【同人】 【mygo】 【爱希】 前路无归](https://bbs.nga.cn/read.php?tid=39548049)　同人文 | 2024-03 |
+| [【同人】【MYGO】【爱希】云翳遮蔽太阳之时【2.10更新至后日谈4】](https://bbs.nga.cn/read.php?tid=39073372)　同人文 | 2024-01 |
+| [【mygo氵】【超长警告】我今天就是要推爱希!](https://bbs.nga.cn/read.php?tid=37350969)　讨论帖 | 2023-08 |
 
 ---
 

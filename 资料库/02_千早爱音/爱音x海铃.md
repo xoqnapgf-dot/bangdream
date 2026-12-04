@@ -131,17 +131,22 @@ Ave Mujica 首演散场，爱音给立希报信：「她们摘下面具，成员
 
 - **B 站**：《【MyGO/爱海】雇佣兵的生活》（霜痕E，BV1NcKz6qEgh）、《《mygo/mujica》（假药）假如爱音在初中就认识海铃！》（Flowers_alle，BV1DoPazMESN）
 - **B 站（标题或标签里带「爱海」「海音」）**：
-  - [《[二创/爱海]八幡海铃想要抱抱》](https://www.bilibili.com/video/BV1ap3Bz3EUF)：MEKOUQI，WebGAL，1.9 万播放，标签同时有「爱海」「海音」，简介先打了 OOC 警告。
+  - [《［二创/爱海］八幡海铃想要抱抱》](https://www.bilibili.com/video/BV1ap3Bz3EUF)：MEKOUQI，WebGAL，1.9 万播放，标签同时有「爱海」「海音」，简介先打了 OOC 警告。
 
 @[bilibili](BV1ap3Bz3EUF "[二创/爱海]八幡海铃想要抱抱 · MEKOUQI")
 
   - [《千早爱音的堕落 #8 八幡海玲的堕落》](https://www.bilibili.com/video/BV1b3ZYYoEzS)：荞麦粉，5.2 万播放。这个系列的主线是爱素，这一集挂了「爱素」「爱海」两个标签，简介：「黑色的贝斯奏响死神的穹音，八幡海玲从不停留。」
   - [《迷途之下 #2 羽丘-爱海篇（上）》](https://www.bilibili.com/video/BV1kFVjzeELx)：维林诺之西，把 MyGO!!!!! 放进 Undertale 世界观的系列，9 千播放。
   - 冰川家日菜的《C团重组后的爱音和海玲》：[#0](https://www.bilibili.com/video/BV1nQjqzcEKY)（2025-05）到[#10（完结）](https://www.bilibili.com/video/BV1YYhFzUEVc)（2025-08），[#1](https://www.bilibili.com/video/BV1tE7WzgEgz)有 2.1 万播放，#10 挂「海音」「爱海」标签；后日谈[《爱音和海铃的15年后》#1](https://www.bilibili.com/video/BV14cjx6xEwM)、[#2](https://www.bilibili.com/video/BV1X4Nh6XEww)在 2026 年。简介自带提醒：黑暗世界观、反 C 团倾向、可能的 OOC、微 cp 向、冷门 CP。
-  - [《[爱希海]假如海玲留在无名乐队》](https://www.bilibili.com/video/BV1Ss7z6gEMT)（汇声慧色，同时挂「爱希」「爱海」）、[《齿轮心01/信任与不需要》](https://www.bilibili.com/video/BV1yBXyYgExZ)（mutedummy，作者自标「爱海向」，简介说看完颂乐人偶血压飙升，故作此文，第一次做二创）。
+  - [《［爱希海］假如海玲留在无名乐队》](https://www.bilibili.com/video/BV1Ss7z6gEMT)（汇声慧色，同时挂「爱希」「爱海」）、[《齿轮心01/信任与不需要》](https://www.bilibili.com/video/BV1yBXyYgExZ)（mutedummy，作者自标「爱海向」，简介说看完颂乐人偶血压飙升，故作此文，第一次做二创）。
 - **LOFTER**：帕瓦帕拉的《Serotonin》系列（2023-10，标签「海铃爱音」，序加壹共五篇，[序在这里](https://pawapara.lofter.com/post/2ba477f1d)）和《Frisky Town》系列。NGA 开山帖里有同名 ID 的人，说自己磕海音是从战吧的《一个不成熟的想法（排列组合）》和 Lofter 的《阶梯》开始的，称《阶梯》是爱音退队重组新乐队流派的始祖。
 - **图**：safebooru 上两个角色标签同时出现的有 176 张。
-- **贴吧文**：《千早爱音被八幡海铃给不自觉地拿下了》（mygo 吧，2024-04）、《【海铃爱音/一发艺】八月のIF》（2024-07）、《【海铃爱音/一发艺】失明的她和失聪的我旅个鬼的行啦！》（2024-09，海铃在前）
+
+**贴吧文**
+
+- 《千早爱音被八幡海铃给不自觉地拿下了》（mygo 吧，2024-04）
+- 《【海铃爱音/一发艺】八月のIF》（2024-07）
+- 《【海铃爱音/一发艺】失明的她和失聪的我旅个鬼的行啦！》（2024-09，海铃在前）
 - **pixiv「うみあの」**：TRS 的一件作品。
 
 ---

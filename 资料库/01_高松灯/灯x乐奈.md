@@ -186,7 +186,11 @@ B 站录屏下的评论：「面对小灯的直球攻势，猫猫选择了有力
 
 ![灯与乐奈 · coldcat.《ともらな》（pixiv）](https://embed.pixiv.net/artwork.php?illust_id=119021640 "pixiv · coldcat.《ともらな》")
 
-- **pixiv「ともらな」**：coldcat. 的《[ともらな](https://www.pixiv.net/artworks/119021640)》《[ともらな](https://www.pixiv.net/artworks/125866283)》《[ともらな](https://www.pixiv.net/artworks/127636039)》、《[チェック](https://www.pixiv.net/artworks/110656457)》《[食べたいもの](https://www.pixiv.net/artworks/120314743)》《[交換](https://www.pixiv.net/artworks/135479597)》《[タンポポ](https://www.pixiv.net/artworks/129481273)》《[👀](https://www.pixiv.net/artworks/138370192)》；ユリナメクジ 的🐧🐈️系列，《[膝の上で🐧🐈️](https://www.pixiv.net/artworks/111882832)》《[のびる…🐧🐈️](https://www.pixiv.net/artworks/125009145)》《[浮気しちゃダメ🐧🐈️](https://www.pixiv.net/artworks/115078843)》《[くすぐったいよ🐧🐈️](https://www.pixiv.net/artworks/112839593)》。
+**pixiv「ともらな」**
+
+- coldcat. 的《[ともらな](https://www.pixiv.net/artworks/119021640)》《[ともらな](https://www.pixiv.net/artworks/125866283)》《[ともらな](https://www.pixiv.net/artworks/127636039)》
+- 《[チェック](https://www.pixiv.net/artworks/110656457)》《[食べたいもの](https://www.pixiv.net/artworks/120314743)》《[交換](https://www.pixiv.net/artworks/135479597)》《[タンポポ](https://www.pixiv.net/artworks/129481273)》《[👀](https://www.pixiv.net/artworks/138370192)》
+- ユリナメクジ 的🐧🐈️系列，《[膝の上で🐧🐈️](https://www.pixiv.net/artworks/111882832)》《[のびる…🐧🐈️](https://www.pixiv.net/artworks/125009145)》《[浮気しちゃダメ🐧🐈️](https://www.pixiv.net/artworks/115078843)》《[くすぐったいよ🐧🐈️](https://www.pixiv.net/artworks/112839593)》
 - **pixiv 小说**：赤雪楓的〈生活與它的剩下〉，tag 里写着「高松燈 × 要樂奈」「ともらな」「百合」，见[作者的小说列表](https://www.pixiv.net/en/users/41699205/novels/MyGO!!!!!)。
 - **B 站**：《[（MYGO同人二创）陷入时空错乱的高松灯#2](https://www.bilibili.com/video/BV1ex4y1v7FX)》（向葉新生的晓畅，2024 年 4 月），简介写着「这集是灯猫，不过还是一如既往的杂食（甚至又藏了一点点爱睦），所以大家随便磕就好了」，tag 有灯猫、爱情、高甜、救赎。
 
@@ -212,7 +216,13 @@ B 站录屏下的评论：「面对小灯的直球攻势，猫猫选择了有力
 
 - **更多专栏（按阅读排）**：凌光映鉴《[（补档）【Deepseek】关于高松灯、要乐奈两人的人物关系及故事创造方面的讨论](https://www.bilibili.com/read/cv42534252)》（阅读 451）。
 
-- **更多 pixiv 作品（按收藏排）**：coldcat.《[🐱🎤💡🎸](https://www.pixiv.net/artworks/147603771)》（收藏 957）；LXIOS39《[🤤](https://www.pixiv.net/artworks/119248526)》（收藏 645）；空格kkkk《[猫灯 玩耍](https://www.pixiv.net/artworks/134462183)》（收藏 37）。
+**更多 pixiv 作品**（按收藏排）
+
+| 作品 | 作者 | 收藏 |
+|---|---|---|
+| [🐱🎤💡🎸](https://www.pixiv.net/artworks/147603771) | coldcat. | 957 |
+| [🤤](https://www.pixiv.net/artworks/119248526) | LXIOS39 | 645 |
+| [猫灯 玩耍](https://www.pixiv.net/artworks/134462183) | 空格kkkk | 37 |
 
 ---
 
